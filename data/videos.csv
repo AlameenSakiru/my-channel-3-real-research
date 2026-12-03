@@ -1,0 +1,931 @@
+channel_id,channel_name,family,subs,video_id,title,views,views_is_exact,views_text,age_text,age_days_est,age_days_lo,age_days_hi,published_exact,length_s
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,QtVQRxJIW8Q,How a Diesel Locomotive Works Explained (Taken Apart),528,1,528,15 hours ago,0.5,0.5,0.5,2026-12-02T13:00:00+00:00,556
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,vNTSlGa-sgk,Every European Train Signal Explained: Part 3,33220,1,33K,3 days ago,3.5,3.5,3.5,2026-11-29T13:00:32+00:00,675
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,jD5NFBGdZGc,Every US Railroad Sign Explained in 9 Minutes,10908,1,10K,6 days ago,6.5,6.5,6.5,2026-11-26T13:00:34+00:00,529
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,rzLJihXrphk,Every European Train Signal Explained: Part 2,29270,1,29K,9 days ago,9.4,9.4,9.4,2026-11-23T13:23:27+00:00,698
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,GCs_l4efUS4,Every European Train Signal Explained in 21 Minutes,97739,1,97K,12 days ago,12.4,12.4,12.4,2026-11-20T14:19:53+00:00,1280
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,MFXB1KkP3lw,Every US Freight Car Explained in 9 Minutes,35856,1,35K,2 weeks ago,15.2,15.2,15.2,2026-11-17T19:48:02+00:00,536
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,kqvgDV6AekQ,Every US Railroad Signal Explained in 9 Minutes,307987,1,307K,3 weeks ago,21.1,21.1,21.1,2026-11-11T22:31:30+00:00,580
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,dQIMNtXFEAA,Every Airport Light Color Explained,88653,1,88K,1 month ago,48.3,48.3,48.3,2026-10-15T17:49:03+00:00,279
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,EF7H_Mob7KQ,Every Utility Marking Color Explained,533,1,533,1 month ago,58.1,58.1,58.1,2026-10-05T21:48:04+00:00,285
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,Cym8njcfsfQ,Every US Power Grid Explained,1461,1,1.4K,4 months ago,150.2,150.2,150.2,2026-07-05T19:10:21+00:00,559
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,1310,fxqlthB0ZYI,Every US Strategic Reserve Explained,223,1,223,5 months ago,157.1,157.1,157.1,2026-06-28T21:38:25+00:00,261
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,3XI8DY_x1oQ,10 Vintage Tractors That Are Still Better Than Modern Equipment — Here’s Why,2781,1,2.7K,12 hours ago,0.3,0.3,0.3,2026-12-02T16:00:02+00:00,1195
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,GmKRK3viY3Q,Why These 10 Vintage Tractors Are Still The Kings of The Field,3420,1,3.4K,3 days ago,3.3,3.3,3.3,2026-11-29T16:00:32+00:00,1231
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,xp0-YMecTiw,10 Legendary High-Horsepower Plowing Tractors From the '60s & '70s,7809,1,7.8K,6 days ago,6.3,6.3,6.3,2026-11-26T16:00:38+00:00,1169
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,GpPtDnTmA2w,10 BEST Classic Tractors Ever Built for Plowing — Ranked!,3652,1,3.6K,9 days ago,9.3,9.3,9.3,2026-11-23T16:00:07+00:00,1165
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,MptA7sOH3bw,Classic Tractors Ranked: 10 TOUGHEST Old Tractors for Heavy Plowing,5708,1,5.7K,12 days ago,12.3,12.3,12.3,2026-11-20T16:00:04+00:00,1193
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,ARmRItByecw,10 Legendary Tractors That Plowed America's Fields,13926,1,13K,2 weeks ago,15.3,15.3,15.3,2026-11-17T16:00:39+00:00,1130
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,QYhkNsbH2YM,Farmall vs. John Deere: Who REALLY Built the Better Tractor?,5535,1,5.5K,2 weeks ago,17.3,17.3,17.3,2026-11-15T16:00:03+00:00,1148
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,21tPtrh7S9Q,Red vs. Green: Who Built the Better Plowing Tractor?,7153,1,7.1K,2 weeks ago,20.3,20.3,20.3,2026-11-12T16:00:38+00:00,1163
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,cpfav22Q3YY,10 Classic Tractors With Serious Torque — Which Had the Most Guts?,26950,1,26K,3 weeks ago,22.3,22.3,22.3,2026-11-10T16:00:19+00:00,1186
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,ahplt57STOg,Classic Tractors Ranked: 10 BEST Vintage Tractors for Real Farm Work,3323,1,3.3K,3 weeks ago,24.3,24.3,24.3,2026-11-08T16:00:01+00:00,1050
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,ni9Jj_UhER8,Are These the 10 Best Plowing Tractors for Family Farms?,3241,1,3.2K,3 weeks ago,26.3,26.3,26.3,2026-11-06T16:00:09+00:00,1152
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,MK6eltLZ5bo,Everyone Remembers John Deere… But What About These Tractors?,4822,1,4.8K,4 weeks ago,28.3,28.3,28.3,2026-11-04T16:00:38+00:00,1112
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,VOs5ebTPK2g,"Built Tough, Then Forgotten: 10 Great American Tractors",17023,1,17K,1 month ago,31.3,31.3,31.3,2026-11-01T16:00:07+00:00,1206
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,KGOVVL-uECg,10 Bulletproof Tractors Anyone Can Rebuild in Their Barn,1536,1,1.5K,1 month ago,34.3,34.3,34.3,2026-10-29T16:00:10+00:00,1141
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,V8JIgzf0Y7Y,10 Greatest John Deere Two-Cylinder Tractors of All Time,3764,1,3.7K,1 month ago,37.3,37.3,37.3,2026-10-26T16:00:10+00:00,1127
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,kDJNsqPmp5g,Are These the 10 Greatest American Tractors Ever?,8700,0,8.7K,1 month ago,44.5,30,59,,1137
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,iBgKePW6O1o,10 Most Underrated Classic Tractors Farmers Still Love Today,9400,0,9.4K,1 month ago,44.5,30,59,,1150
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,qc5xYeK429Y,Only 10 American Tractors From the 60s Truly Mattered,82000,0,82K,1 month ago,44.5,30,59,,1116
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,KzQDtsOTMVU,10 Underrated Classic Tractors That Deserved Far More Respect From American Farmers,13000,0,13K,1 month ago,44.5,30,59,,1186
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,B5K-jTHN1II,These 10 Classic Tractors Had The Most Unbelievable Torque,20000,0,20K,1 month ago,44.5,30,59,,1207
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,BJLu6HXmg78,The 10 Greatest Plowing Tractors in History,45000,0,45K,1 month ago,44.5,30,59,,1149
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,IvafzTGVfS0,Classic Tractors Ranked: 10 Legendary Old Tractors Built to Plow,8900,0,8.9K,1 month ago,44.5,30,59,,1181
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,aH504K6Rd-Y,Ranking the 10 Greatest American Tractors from the 1960s,38000,0,38K,2 months ago,74.5,60,89,,1152
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,8bNJPLHjOGY,Which John Deere Two-Cylinder is Actually the Best?,34000,0,34K,2 months ago,74.5,60,89,,1151
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,CYFG_9ZBiJ4,Classic Tractors Ranked: 10 Greatest American Farm Tractors of the 1970s,16000,0,16K,2 months ago,74.5,60,89,,1170
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,aW2HlZindBs,The Most Iconic John Deere Two-Cylinders of All Time,2200,0,2.2K,2 months ago,74.5,60,89,,1132
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,AHu6jlSReW0,Only 10 John Deere Two-Cylinders Matter. Here They Are,190000,0,190K,2 months ago,74.5,60,89,,1126
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,7Xq-yv7sxlM,Classic Tractors Ranked: 10 BEST Old Tractors Ever Built for Farming,4400,0,4.4K,2 months ago,74.5,60,89,,1178
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,bdZJfOFP7vY,Classic Tractors Ranked: 10 BEST Old Tractors for Plowing Any Farm,71000,0,71K,2 months ago,74.5,60,89,,1170
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,6290,GrKY_mlORnk,"Classic Tractors Ranked: The Greatest John Deere, Farmall & Ford Models Ever Made",8300,0,8.3K,2 months ago,74.5,60,89,,1160
+UC1R5T3pGSEF_TVhSw_2czHg,Architecture Uncovered,engineering,2,bJl4v6Oliwg,Secrets Hidden Inside Ancient Egyptian Tombs | Mysteries of the Pharaohs,84,1,84,7 days ago,7.4,7.4,7.4,2026-11-25T14:00:14+00:00,302
+UC1R5T3pGSEF_TVhSw_2czHg,Architecture Uncovered,engineering,2,3rMkRCpYTiI,China's Mega Structures Are Beyond Imagination! 😱 | World's Greatest Engineering Wonders,77,1,77,11 days ago,11.4,11.4,11.4,2026-11-21T15:00:19+00:00,302
+UC1R5T3pGSEF_TVhSw_2czHg,Architecture Uncovered,engineering,2,EVK8hrvK5ww,China Is UNREAL! 🇨🇳 10 Mega Structures That Look IMPOSSIBLE,155,1,155,2 weeks ago,16.4,16.4,16.4,2026-11-16T15:10:19+00:00,595
+UC1R5T3pGSEF_TVhSw_2czHg,Architecture Uncovered,engineering,2,AHLeiXZ7CHg,Peshawar to D.I. Khan Motorway 🇵🇰 | Pakistan’s Mega Infrastructure Project Explained,544,1,544,2 weeks ago,18.4,18.4,18.4,2026-11-14T14:20:25+00:00,421
+UC1R5T3pGSEF_TVhSw_2czHg,Architecture Uncovered,engineering,2,Guw-B0koxnU,Jeddah Tower: The $1 Billion Mega Project That Will Reach 1 KM Into the Sky!,249,1,249,3 weeks ago,22.4,22.4,22.4,2026-11-10T15:00:24+00:00,302
+UC1R5T3pGSEF_TVhSw_2czHg,Architecture Uncovered,engineering,2,5Ffh3e0VXro,Burj Khalifa: How Was the World's Tallest Building Built? | Full Documentary,74,1,74,3 weeks ago,26.4,26.4,26.4,2026-11-06T15:00:38+00:00,301
+UC1R5T3pGSEF_TVhSw_2czHg,Architecture Uncovered,engineering,2,6ffUA3TT_Q0,The Great Wall of China: How Was It Really Built? | Full Documentary,123,1,123,3 weeks ago,27.7,27.7,27.7,2026-11-05T08:01:38+00:00,301
+UC1R5T3pGSEF_TVhSw_2czHg,Architecture Uncovered,engineering,2,HRrX0BXDVc8,How Were the Egyptian Pyramids Built? | Secrets of Ancient Engineering,168,1,168,4 weeks ago,29.3,29.3,29.3,2026-11-03T17:00:17+00:00,301
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,uPeDyeYLkbQ,The Solar System as We Know It Today. An Epic Journey,72000,0,72K,3 weeks ago,24.0,21,27,,9347
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,tB_R94UUB4Y,Black Holes Are Not What We Thought | Webb's New Discovery,170000,0,170K,1 month ago,44.5,30,59,,933
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,lOwptylnV4I,How Ants Captured the Earth?,59000,0,59K,1 month ago,44.5,30,59,,2273
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,fzXUd2Zo6s0,Jupiter Is Not What We Thought | Juno’s Latest Discoveries,2400000,0,2.4M,2 months ago,74.5,60,89,,1058
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,QV98FwIrofY,The Voyagers. A Journey Millions of Years Long,97000,0,97K,4 months ago,134.5,120,149,,3135
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,Bi82vuAMzps,The Milky Way Is Stranger Than We Thought,170000,0,170K,6 months ago,194.5,180,209,,8099
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,LxmSQgA2gqE,What Lies Within 300 Light-Years of Earth?,233000,0,233K,8 months ago,254.5,240,269,,2181
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,TsTkT346Iwg,When Earth Was a Different World. A Journey into the Past,269000,0,269K,9 months ago,284.5,270,299,,5502
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,RsAS7i4L_K8,What Was the Earth like before Dinosaurs? The Era of Monsters,859000,0,859K,11 months ago,344.5,330,359,,1733
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,Rye7274tKlA,The Most DESTRUCTIVE System Ever Discovered,217000,0,217K,1 year ago,547.0,365,729,,1178
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,Z_AEEg5VhA4,Journey Beyond the Solar System with Voyagers,553000,0,553K,1 year ago,547.0,365,729,,8202
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,EcQus5hG0Kg,Io — the Moon That Wasn’t Supposed to Exist,428000,0,428K,1 year ago,547.0,365,729,,1599
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,ycM4NJYEniM,The Emptiness of the Universe. Immersing Deep Space,2100000,0,2.1M,2 years ago,912.0,730,1094,,9956
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,4SMtx8jm97Q,Andromeda's Disaster. What Does the Galaxy Closest to Us Conceal?,742000,0,742K,2 years ago,912.0,730,1094,,1331
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,3Qgf0hzC1qs,The Mysterious World of Kepler-452 b. In Search of Extraterrestrial Life,862000,0,862K,2 years ago,912.0,730,1094,,1410
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,NdgYW2DJVOY,Journey to Enormous Stars: Space Monsters Unveiled,1000000,0,1M,2 years ago,912.0,730,1094,,5356
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,LVA-jm85MO4,What Was Discovered Beyond the Milky Way?,409000,0,409K,2 years ago,912.0,730,1094,,1313
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,qDhP6lUO_AY,Anomalies in the Universe. Immersion in Deep Space,6500000,0,6.5M,3 years ago,1277.0,1095,1459,,11122
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,RjpkCaSp0CQ,What Did the Ancient Mars Look Like? Geography of the Red Planet,688000,0,688K,3 years ago,1277.0,1095,1459,,1420
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,TwIPj8GtHo0,The Prehistoric Earth. A Journey to the Past,1200000,0,1.2M,3 years ago,1277.0,1095,1459,,5063
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,KbWo0IqKVwE,The Most ANOMALOUS PLANETS Ever Discovered,255000,0,255K,3 years ago,1277.0,1095,1459,,1139
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,NSB8nKVTqxE,Life After Dinosaurs: The Ice Age and Beyond,1600000,0,1.6M,3 years ago,1277.0,1095,1459,,1787
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,-PhaQikfzmA,What Did NASA Discover under Titan’s Thick Atmosphere?,541000,0,541K,3 years ago,1277.0,1095,1459,,1219
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,N9qZFD1NkhI,A Journey around the Milky Way,3600000,0,3.6M,3 years ago,1277.0,1095,1459,,5781
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,VrnNrQijDgU,A Journey into the Orion Nebula,409000,0,409K,3 years ago,1277.0,1095,1459,,912
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,qOpYYPzVOG4,What Lies Beyond the Solar System? Long Episode,2800000,0,2.8M,3 years ago,1277.0,1095,1459,,1700
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,YcmJP5p6kvA,A Journey to the Edge of the Solar System,4400000,0,4.4M,4 years ago,1642.0,1460,1824,,9389
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,OUjGozptI_k,James Webb Detected Light of Remote Objects at the Edge of the Universe,290000,0,290K,4 years ago,1642.0,1460,1824,,910
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,HbPItEgPBZc,What Did NASA Discover in Latest Photos from Pluto?,6900000,0,6.9M,4 years ago,1642.0,1460,1824,,954
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,824000,OVOE0FCZpHw,A Spaceship Capable of Reaching the Edge of the Universe,84000,0,84K,4 years ago,1642.0,1460,1824,,670
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,3fprbm5kC_E,The Strange History of Denver International Airport,100,1,100,1 day ago,1.5,1.5,1.5,2026-12-01T12:30:21+00:00,1296
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,5WBiofmbo0E,The Abandoned Mining Town Hidden Deep in Alaska's Wilderness,318,1,318,13 days ago,13.5,13.5,13.5,2026-11-19T13:00:01+00:00,1228
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,3VgeGQvX4fM,The Largest Abandoned Factory in America – Detroit's Industrial Giant,1215,1,1.2K,2 weeks ago,18.3,18.3,18.3,2026-11-14T16:35:25+00:00,1306
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,uQkLt41BCKc,The Abandoned Luxury Hotel That Once Hosted America's Elite – Hotel Pennsylvania,13889,1,13K,3 weeks ago,27.1,27.1,27.1,2026-11-05T21:59:52+00:00,1291
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,OBA-W304ofU,The Fall of America's Honeymoon Capital - The Poconos,373,1,373,1 month ago,31.3,31.3,31.3,2026-11-01T16:00:17+00:00,1283
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,imz4UPxBPkU,The Abandoned Skyscraper That Once Dominated The South - Memphis' Lost Queen,22450,1,22K,1 month ago,35.2,35.2,35.2,2026-10-28T20:13:23+00:00,1256
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,MDQ_PeWlRvw,The Giant Train Station America Left Behind - Buffalo Central Station,49425,1,49K,1 month ago,41.9,41.9,41.9,2026-10-22T01:24:44+00:00,1272
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,JR1D-WD_R84,The Rise and Fall of Rocky Point Park – Rhode Island’s Lost Amusement Park,462,1,462,1 month ago,51.4,51.4,51.4,2026-10-12T13:45:36+00:00,1181
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,7iFHSerqliQ,10 Places New Orleans Lost Forever After Hurricane Katrina,164,1,164,1 month ago,58.1,58.1,58.1,2026-10-05T22:14:41+00:00,1236
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,ZjXm-EA7MQI,The Abandoned Smallpox Hospital That New York Never Demolished,314,1,314,2 months ago,62.1,62.1,62.1,2026-10-01T21:06:10+00:00,1268
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,h6FpXKcjKpI,The Lost Indianapolis Mental Hospital Buried Beneath a Neighborhood,58665,1,58K,2 months ago,64.3,64.3,64.3,2026-09-29T16:00:45+00:00,964
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,-mAaquTj05s,The 20-Story Abandoned Hospital in Downtown New Orleans,233,1,233,2 months ago,66.3,66.3,66.3,2026-09-27T17:41:16+00:00,1233
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,iJwFQhvRtW8,Pennsylvania’s Abandoned Highway to Nowhere,1082,1,1K,2 months ago,67.3,67.3,67.3,2026-09-26T16:23:03+00:00,441
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,7W--6X1ke60,How Portland Lost Its Biggest Mall,512,1,512,2 months ago,69.2,69.2,69.2,2026-09-24T18:04:00+00:00,724
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,faUIw1Ycvqo,The Rise and Fall of Pabst Brewery: Milwaukee’s Abandoned Empire,332,1,332,2 months ago,69.8,69.8,69.8,2026-09-24T05:27:27+00:00,758
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,cVIxGzu6MX4,How Nashville Left Memphis Behind,1700,0,1.7K,2 months ago,74.5,60,89,,899
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,oY68DnhDwiQ,"Cincinnati Built an Entire Subway, Then NEVER Used It",224,0,224,2 months ago,74.5,60,89,,781
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,5kHRokrJRWk,"What is Happening to St. Louis, and Can it Come Back?",3600,0,3.6K,2 months ago,74.5,60,89,,968
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,471,d1RvRxkbWXs,The Rise and Fall of Ocean View Park — Virginia’s Lost Seaside Amusement Wonderland,13000,0,13K,2 months ago,74.5,60,89,,970
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,ANYZz6k4Hw4,Impossible Engineering | The Most Unbelievable Megaprojects in the World | 4K Travel Documentary,239,1,237,5 days ago,5.6,5.6,5.6,2026-11-27T09:58:00+00:00,1849
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,5PbtgH5ebb4,Unseen China | The Most Insane Engineering Wonders You Have to See | 4K Documentary,185,1,185,8 days ago,8.6,8.6,8.6,2026-11-24T10:15:53+00:00,1862
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,7gTCOwhGVog,Unseen Technologies | The Reality Of China’s Robot Workforce: What You Need To Know | 4K Documentary,174,1,174,12 days ago,12.6,12.6,12.6,2026-11-20T10:00:10+00:00,1839
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,DNRDyayMFDo,China’s INSANE Megastructures That Shouldn’t Exist | 4K Documentary,318,1,318,2 weeks ago,15.6,15.6,15.6,2026-11-17T09:57:17+00:00,1805
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,QT7t14srg2A,Living in India: The Reality You Don't See | 4K Documentary,416,1,416,2 weeks ago,19.4,19.4,19.4,2026-11-13T14:07:19+00:00,1899
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,xw8WUUFu7bs,15 World's Most Dangerous Markets Where One Mistake Could Cost Your Life | 4K Travel,224,1,224,3 weeks ago,22.6,22.6,22.6,2026-11-10T09:33:57+00:00,1765
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,5N4WPKOZHHo,The Most Mysterious Tribes on Earth Whose Bodies Science Still Can't Explain | 4K Documentary,819,1,819,3 weeks ago,27.6,27.6,27.6,2026-11-05T09:40:57+00:00,1804
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,Dg7XSVGrYg0,"It May Be Hard to Believe, But People Actually Live in These Houses | 4K Documentary",4976,1,4.9K,1 month ago,30.6,30.6,30.6,2026-11-02T09:52:24+00:00,1807
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,gTFiEim3oDI,Unseen China | 15 Insane Structures That Amaze the World | 4K Documentary,302,1,302,1 month ago,34.6,34.6,34.6,2026-10-29T09:20:40+00:00,1856
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,oC-uaX4I4gk,Earth’s Deadliest Hotels You Should Never Dare to Stay In | 4K Documentary,441,1,441,1 month ago,36.6,36.6,36.6,2026-10-27T09:06:18+00:00,1841
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,hWDj8zvflm0,15 Biggest Trees on Earth That Are Bigger Than You Imagine | 4K Documentary,1163,1,1.1K,1 month ago,39.6,39.6,39.6,2026-10-24T08:54:38+00:00,1809
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,NMTV4RxAYv8,Unseen Wonders | World's Most Beautiful Places on Earth You Can't See on TV | 4K Documentary,2093,1,2K,1 month ago,41.6,41.6,41.6,2026-10-22T10:31:11+00:00,1803
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,TKm3yJkQfL4,Hidden APPALACHIA | Why So Few Americans Live In the Oldest Mountains on Earth | 4K Documentary,198,1,198,1 month ago,43.9,43.9,43.9,2026-10-20T01:54:37+00:00,1798
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,25gcTvWXy9g,"Real Life in the 15 Worst URBAN HELLS on Earth: Brutal Poverty, Toxic Cities & Impossible Lives | 4K",329,1,329,1 month ago,47.7,47.7,47.7,2026-10-16T08:18:13+00:00,1830
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,z4sXvkeAxuo,Natural Wonders | The World's Most Beautiful Places That Shouldn't Exist | 4K Travel Documentary,1100,0,1.1K,1 month ago,44.5,30,59,,1866
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,ZsSY18h6uWU,"Living in Falkland Islands | How 3,600 People Run a Modern Society at the Edge of the World | 4K",339,0,339,1 month ago,44.5,30,59,,1836
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,Dl28oCNMGAA,Living in Alaska | How People Survive Long Winters at the Edge of America | 4K Documentary,286,0,286,1 month ago,44.5,30,59,,1837
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,94p2Aad4Tlw,Living in Norway | How People Live in the World's Richest and Most Beautiful Country | Travel 4K,381,0,381,1 month ago,44.5,30,59,,1805
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,F726n0Qoy_8,Unseen China 2050: Inside the World’s Most Advanced Mega Projects Shaping the Future | Documentary,1600,0,1.6K,2 months ago,74.5,60,89,,1787
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,wkV94PKO5tQ,The World’s Most Unlivable Cities Where You Can Barely Breathe | 4K Documentary,495,0,495,2 months ago,74.5,60,89,,1871
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,ab7pOC1MXfY,Unseen Antarctica | How People Live in the Coldest Place on Earth | 4K Documentary,222,0,222,2 months ago,74.5,60,89,,1820
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,1m47xLYgSvs,Impossible Places | Inside World’s Most Lonely Dangerous Hotels | 4K Travel,411,0,411,2 months ago,74.5,60,89,,1806
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,C4ZearCN-sk,Indonesia Erupts | What Is This Country Hiding That No One Talks About? 4K Documentary,151,0,151,2 months ago,74.5,60,89,,1776
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,TO5Kd5HkGSk,Unseen China: The World’s Most Advanced Technologies | 4K Documentary,333,0,333,2 months ago,74.5,60,89,,1794
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,wjReqEB4cHo,Unseen China: Lost Civilizations You Won’t Believe Ever Existed | 4K Documentary,254,0,254,2 months ago,74.5,60,89,,1805
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,oet9q_NvlWc,World’s Most Dangerous Tribes | Inside Communities Hidden From the Modern World | 4K Documentary,607,0,607,2 months ago,74.5,60,89,,1792
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,_u-5R1rzSZs,Impossible Places | Abandoned Cities You Won’t Believe Actually Exist | 4K Documentary,293,0,293,2 months ago,74.5,60,89,,1795
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,8ykYMWfm3mY,Natural Wonders | One-in-a-Billion Moments in Nature You’ve Never Seen on TV | 4K Documentary,421,0,421,2 months ago,74.5,60,89,,1861
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,BehjWTo_sG4,Impossible Places: How People Live in the World’s Most Extreme Homes | 4K Documentary,299,0,299,2 months ago,74.5,60,89,,1753
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,19400,RHzQdqiDJ24,Imposssible Places | The World’s Most Dangerous Homes You Won’t Believe Actually Exist,286,0,286,2 months ago,74.5,60,89,,1749
+UC2_sQgiZipOOv1-bmADy2qg,Sage,railroads,785,kMc9FMTlA7s,Seconds From Disaster - Kursk: Russia’s Nuclear Submarine Nightmare | 1080p,170,1,170,3 months ago,111.5,111.5,111.5,2026-08-13T13:07:37+00:00,2820
+UC2_sQgiZipOOv1-bmADy2qg,Sage,railroads,785,Vl3yCmSZ7lA,Seconds From Disaster - Plane Crash in Queens,29372,1,29K,4 years ago,1601.3,1601.3,1601.3,2022-07-15T17:00:25+00:00,2835
+UC2_sQgiZipOOv1-bmADy2qg,Sage,railroads,785,36p1jdfvkGA,Seconds From Disaster - Fukushima Disaster,26264,1,26K,6 years ago,2286.8,2286.8,2286.8,2020-08-29T04:15:17+00:00,2687
+UC2_sQgiZipOOv1-bmADy2qg,Sage,railroads,785,XMuqmm0ym7U,Seconds From Disaster - Jonestown Cult Suicide,58305,1,58K,6 years ago,2304.3,2304.3,2304.3,2020-08-11T17:05:15+00:00,2700
+UC2_sQgiZipOOv1-bmADy2qg,Sage,railroads,785,SVqNsvm-YMQ,Seconds From Disaster - Paris Train Crash,139338,1,139K,6 years ago,2305.3,2305.3,2305.3,2020-08-10T17:00:35+00:00,2805
+UC2_sQgiZipOOv1-bmADy2qg,Sage,railroads,785,Usk-FU7FlXk,Seconds From Disaster - The Forgotten Bomb,24759,1,24K,6 years ago,2383.4,2383.4,2383.4,2020-05-24T15:30:03+00:00,2693
+UC2_sQgiZipOOv1-bmADy2qg,Sage,railroads,785,EGYr4XuCEOI,Seconds From Disaster - Attack On Pearl Harbor,62333,1,62K,6 years ago,2383.9,2383.9,2383.9,2020-05-24T02:40:02+00:00,2704
+UC2_sQgiZipOOv1-bmADy2qg,Sage,railroads,785,uDshn2Gk3K8,Seconds From Disaster - Bismarck,45008,1,45K,6 years ago,2384.9,2384.9,2384.9,2020-05-23T02:59:59+00:00,2684
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,8Njz4slIl40,You Wouldn't Survive One Day in the 1800s (Here's Why),185,1,185,6 months ago,187.4,187.4,187.4,2026-05-29T14:00:19+00:00,175
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,HTVIt7hI3LM,Life in the 1800s America – How People Really Lived Before the Modern World,4454,1,4.4K,1 year ago,381.2,381.2,381.2,2025-11-16T19:32:43+00:00,7535
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,GfNSlBKsfGY,The Disturbing Origins of Halloween,20,1,20,1 year ago,415.2,415.2,415.2,2025-10-13T18:38:03+00:00,2597
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,j0k_yetORNs,Life on 1800s (VLOG),179,1,179,1 year ago,491.5,491.5,491.5,2025-07-29T12:26:59+00:00,145
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,z_MUhpLn-AA,Why Did Ancient Egypt Fall,292,1,292,1 year ago,522.4,522.4,522.4,2025-06-28T13:30:56+00:00,1154
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,TYVvZ8Yp1Ws,50 Shocking Facts About Ancient Rome You’ve Never Heard Before,98,1,98,1 year ago,524.1,524.1,524.1,2025-06-26T21:15:01+00:00,3617
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,AQa5AbJE1EA,Life in the 1800s: 50 Shocking Facts You Won’t Believe,16108,1,16K,1 year ago,526.2,526.2,526.2,2025-06-24T18:21:42+00:00,3591
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,LuDYpj0fyOU,Life in the 1800s America 🤯 10 Shocking Facts They Didn’t Teach You in School,4913,1,4.9K,1 year ago,605.6,605.6,605.6,2025-04-06T09:59:54+00:00,826
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,5biJtOwbeUI,What Life Was REALLY Like in 1800s America? #history,18012,1,18K,1 year ago,641.1,641.1,641.1,2025-03-01T21:30:03+00:00,267
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,yIt65QHeTnw,🔴 Top 10 Bloodiest Dictators in History 🔴,655,1,655,1 year ago,662.3,662.3,662.3,2025-02-08T17:08:08+00:00,518
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,KVX8fGFsw2o,The Disturbing Origins Of Halloween,1055,1,1K,2 years ago,775.6,775.6,775.6,2024-10-18T10:34:26+00:00,197
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,0iITI1GT40w,Accidental Time Travelers: The People Who Came Back From The Future,91,1,91,2 years ago,783.3,783.3,783.3,2024-10-10T16:32:23+00:00,569
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,6YEX2eC2Ojo,Life in the 1800s: How People REALLY Lived,33000,0,33K,2 years ago,912.0,730,1094,,253
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,lRRAl0QjpQ8,The Horrific Boyd Massacre: An American History Tragedy,326,0,326,2 years ago,912.0,730,1094,,515
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,XJTNM7ZM7V8,10 Astonishing Facts About the Ottoman Empire You Didn't Know!,161,0,161,2 years ago,912.0,730,1094,,83
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,oVQaHI4Kxhk,America's Most Ridiculous Political Scandals,62,0,62,2 years ago,912.0,730,1094,,108
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,kmHL00bllTg,History Facts You Won't Believe Are True,61,0,61,2 years ago,912.0,730,1094,,214
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,AZRA40IJhJQ,Uncovering the Shocking Secrets of Cleopatra: 10 Mind-Blowing Facts You Didn't Know!,8500,0,8.5K,2 years ago,912.0,730,1094,,76
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,1000,JFeGhL7I7mY,Ancient Egyptian Eyeliner: More Than Just Beauty!,569,0,569,2 years ago,912.0,730,1094,,146
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,gqNSYwodbnw,"Queen Victoria’s Hock, Blue Nun’s Bust: Inside Riesling’s Rise, Fall, Revival",1000,0,1K,10 hours ago,0.0,0,0,,2904
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,l5jpK6FDVRo,"Andre Mack Takes Amelia Inside Urban Wine: Hobo, Ashes & Diamonds, Red Hook",1200,0,1.2K,1 day ago,1.0,1,1,,2887
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,mrbI6dXlUB8,Tasting 1791 Van der Constance After a 4am Harvest at Klein Constantia,1500,0,1.5K,2 days ago,2.0,2,2,,2976
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,uuXH_hpmbCc,"Inside Ancient Alexandria: Hypatia, the Library, and the Day Knowledge Burned",2500,0,2.5K,3 days ago,3.0,3,3,,2871
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,rsd81Zc8ldw,"Inside Glasgow's Curious Icons: Duke of Wellington Cone, St Mungo, and Mackintosh",2000,0,2K,4 days ago,4.0,4,4,,1509
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,0kKKNMYVFbM,"Whitby to Robin Hood's Bay: Eco Hideaway, Chapel Kitchen & Sea Wall Home",2400,0,2.4K,5 days ago,5.0,5,5,,2856
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,JQTkFaYwGP8,Inside Sao Paulo's Helicopter City: Juan Hamilton Over the Wall of Shame,2200,0,2.2K,6 days ago,6.0,6,6,,3187
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,Mzh54kJ4xxE,Mokihinui River: Rafting the Wild Gorge Before the 85 m Dam,1700,0,1.7K,8 days ago,8.0,8,8,,2526
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,fHhdaseIxBc,"Greenwich to Amazon: Mari, Samai and Shaman Kuri Kindi Build a Jungle Home",3000,0,3K,10 days ago,10.0,10,10,,2784
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,7S_dQoLOosU,Deep in Tennessee Woods with Outlaw Moonshiner Mike and His Sweet Corn Shine,2100,0,2.1K,11 days ago,11.0,11,11,,1248
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,vxs6o-1OF2k,"Ecuador's Cloud Forest Comeback: Mindo Tourism, Yungiya Bears and Otonga Reserve",2500,0,2.5K,13 days ago,13.0,13,13,,3107
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,urISbjxWMv8,"Pierogi Fest Babushkas, Throwed Rolls, and Texas Unicycle Football",1800,0,1.8K,2 weeks ago,17.0,14,20,,1408
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,ddigz38aFPw,"Exploring the South Downs - Hidden History, Stunning Views and Sheep Chasing!",2700,0,2.7K,2 weeks ago,17.0,14,20,,1304
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,qRmKL22km0A,"Ithaca to Lefkada: Odysseus Palace, Submarine Cave and Eglouvi Lentils",2700,0,2.7K,2 weeks ago,17.0,14,20,,2561
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,RWE4T0UnPWs,"Oregon Uncovered: Florence Sandboarding, Tom Horning's Tsunami Warnings, Matsutake Gold",1900,0,1.9K,2 weeks ago,17.0,14,20,,2597
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,gVn_mWanpYo,"Niagara Falls Signposts Home: Snow Geese, Kenya Flamingos, Rome's Starling Ballet",1100,0,1.1K,2 weeks ago,17.0,14,20,,1538
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,8VwkSNOxNJY,Ants on Broadway vs Rats - Inside Nature's City Cleanup Crew,1700,0,1.7K,3 weeks ago,24.0,21,27,,3087
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,uVZi8bnS428,Behind the Scenes on a Luxury Baltic Cruise Ship - Entertainment & Adventure,909,0,909,3 weeks ago,24.0,21,27,,2613
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,VawfGZJLtO0,Lake District Adventures - Record-Breaking Scenery and Unique Challenges,2500,0,2.5K,3 weeks ago,24.0,21,27,,1182
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,AHd88PgvIHM,B&B Guests Can't Reach It: Eileen's La Marche Road Ban,2600,0,2.6K,3 weeks ago,24.0,21,27,,2820
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,SWnK-Gm7Unk,Jason & Tammy’s Almeria Villa Deal and Linda & Brian’s €105k Alicante Win,1600,0,1.6K,3 weeks ago,24.0,21,27,,2613
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,748000,J_er7ZBjOS4,"Inside Corinthia London's Hamilton Penthouse: Royal Dog, £1,000 Sheets & Carson Cart",2400,0,2.4K,4 weeks ago,31.0,28,34,,2800
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,rDJfbJsx0Dc,WHATEVER HAPPENED TO THE ATLANTIC COAST EXPRESS,4,1,4,10 days ago,10.3,10.3,10.3,2026-11-22T16:00:06+00:00,2018
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,Mcl8W2ZYyDY,HOW ALDWYCH TUBE STATION CLOSED IN 1994 AND NEVER QUITE DIED,7,1,7,13 days ago,13.2,13.2,13.2,2026-11-19T20:10:47+00:00,1718
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,WK9k5Ihxrkk,THE LOST RAILWAY STATION BRITAIN BUILT FOR ONE HOLIDAY CAMP,20,1,20,2 weeks ago,18.4,18.4,18.4,2026-11-14T14:31:05+00:00,1551
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,PFk36vdjUVU,WHEN BRITAIN'S DUKES HAD THEIR OWN PRIVATE RAILWAYS,5,1,5,3 weeks ago,22.9,22.9,22.9,2026-11-10T02:44:46+00:00,1620
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,jjuS9aEElJw,NOTTINGHAM VICTORIA 1967: THE GRAND STATION BRITAIN LOST,56,1,56,1 month ago,32.3,32.3,32.3,2026-10-31T17:45:21+00:00,1815
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,Nqoz7GNjdjo,WHY BRITAIN'S FIRST ELECTRIC MAIN LINE WAS ABANDONED IN 1981,44,1,44,1 month ago,35.3,35.3,35.3,2026-10-28T17:15:22+00:00,1365
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,Ys1kryNxbzs,THE NIGHT A BORDER VILLAGE STOPPED THE WAVERLEY ROUTE'S LAST TRAIN,43,1,43,1 month ago,38.3,38.3,38.3,2026-10-25T17:30:38+00:00,1561
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,opHQoi2TXm4,WHAT HAPPENED TO THE RAILWAY UNDER LADYBOWER RESERVOIR?,12,1,12,1 month ago,39.3,39.3,39.3,2026-10-24T16:30:23+00:00,1550
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,_X3lGfTTOu0,8 LOST RAILWAYS BRITAIN IS FINALLY BRINGING BACK,40,1,40,1 month ago,40.3,40.3,40.3,2026-10-23T16:15:27+00:00,1544
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,e_cX8jVC0f0,LONDON'S FORGOTTEN RAILWAY FOR THE DEAD,32,1,32,1 month ago,41.7,41.7,41.7,2026-10-22T06:40:55+00:00,1580
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,3,7CEdgsYAlb0,WHAT'S LEFT OF ALL 92 MILES OF THE GREAT CENTRAL MAIN LINE,83,1,83,1 month ago,42.3,42.3,42.3,2026-10-21T17:35:30+00:00,1549
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,dyhe8QMNMB8,9 Texas Places That Look Like They Belong in the Caribbean,20,1,20,8 hours ago,0.2,0.2,0.2,2026-12-02T20:05:53+00:00,1332
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,X20QfwSdez0,10 California Cities You'll Wish You Moved to Sooner,104,1,104,1 day ago,1.1,1.1,1.1,2026-12-01T20:50:31+00:00,1447
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,i3mBuUpnPMw,10 Beautiful Mountain Towns That Are Still Surprisingly Cheap,754,1,754,2 days ago,2.1,2.1,2.1,2026-11-30T20:39:04+00:00,1474
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,uP0ZTWQ5ccA,7  Texas Towns Where Finished Homes Are Rotting With No Buyers (2026),557,1,557,3 days ago,3.2,3.2,3.2,2026-11-29T20:21:14+00:00,955
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,XqrlQNsDP8Q,"10 Cheapest States in America Where $1,000 a Month Still Goes Far",293,1,293,4 days ago,4.2,4.2,4.2,2026-11-28T20:21:56+00:00,1567
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,LGbypuM3nUM,10 Freest States in America—Where the Government Actually Leaves You Alone,479,1,479,5 days ago,5.1,5.1,5.1,2026-11-27T20:56:06+00:00,1387
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,Y1ylwcW57Wk,10 Appalachian Towns Most Americans Never Get to See,522,1,522,6 days ago,6.1,6.1,6.1,2026-11-26T20:27:44+00:00,1538
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,by5OnpOwfHM,11 Most Dangerous Places in Arizona You Should Avoid (2026),272,1,272,7 days ago,7.1,7.1,7.1,2026-11-25T20:39:01+00:00,1577
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,3ziizLWX8og,9 Arizona Towns About to Boom - Buy Before Everyone Finds Out,29931,1,29K,8 days ago,8.2,8.2,8.2,2026-11-24T20:19:44+00:00,1352
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,VLDeBCBa41k,8 Arizona Towns Where Finished Homes Are Rotting With No Buyers (2026),555,1,555,9 days ago,9.1,9.1,9.1,2026-11-23T20:24:25+00:00,1296
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,Z_BqrywzAZo,6 Florida Places That Look Like the Caribbean — But Almost No One Talks About,256,1,256,10 days ago,10.1,10.1,10.1,2026-11-22T20:38:47+00:00,920
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,d__uZBPH0m8,10 Florida Towns Where Finished Homes Are Rotting With No Buyers (2026),6554,1,6.5K,11 days ago,11.1,11.1,11.1,2026-11-21T20:39:57+00:00,1536
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,j9UBT7WJ9Xg,Why These 10 U.S. States Are So Empty,385,0,385,12 days ago,12.0,12,12,,1557
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,lSKDSpn2HpE,10 Most Challenging States To Live In Right Now,434,0,434,2 weeks ago,17.0,14,20,,1629
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,VfpW1CnG7Gs,10 Most Challenging States To Live In Right Now,1000,0,1K,2 weeks ago,17.0,14,20,,1570
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,DannJJHyWPw,8 Towns You Can Retire on $1666 a month in the Southern US,321,0,321,2 weeks ago,17.0,14,20,,1331
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,MRcYZh_eFmc,9 Weirdest Arizona Towns in the Middle of Nowhere,1000,0,1K,2 weeks ago,17.0,14,20,,1347
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,-SapHAzBk_0,10 Florida Towns People Regret Moving To (Don’t Make the Same Mistake),469,0,469,2 weeks ago,17.0,14,20,,1601
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,rK_52sdL6KA,10 Affordable New Mexico Towns Retirees Wish They'd Found Sooner,4600,0,4.6K,2 weeks ago,17.0,14,20,,1775
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,T4b72Rcsz1o,10 California Cities Where Home Prices Are CRASHING 2026,90,0,90,3 weeks ago,24.0,21,27,,1703
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,TcQol7qsJMQ,16 Underrated Arizona Towns Retirees Are Discovering Before Everyone Else,1400,0,1.4K,3 weeks ago,24.0,21,27,,2420
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,-9bcNqPISlE,The Unexpected 8 States Behind Trump's 2026 Midterm Defeat,57,0,57,3 weeks ago,24.0,21,27,,1248
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,twIBe4_rUI4,10 Creepiest Small Towns in America Even Locals Say Stay Away,120,0,120,3 weeks ago,24.0,21,27,,1688
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,rWlvKmhjAew,"50 Hidden Towns, One in Every State, Where Houses Are So Cheap It Feels Like a Scam",456,0,456,4 weeks ago,31.0,28,34,,8270
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,ULxz7bqobpk,Off-Grid in Florida: 8 Counties Where You Can Still Do It,320,0,320,1 month ago,44.5,30,59,,1207
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,AcrYkqIVfDE,14 U.S. Towns Where You Can Live Off Grid and Be Left Alone,249,0,249,1 month ago,44.5,30,59,,2257
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,VoQpAuBWIR4,I Studied 900 Small Towns. These 17 Changed How I See America.,894,0,894,1 month ago,44.5,30,59,,2801
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,u-SWWGMsgJo,14 Texas Towns Where Houses Are Shockingly Cheap 2027,273,0,273,1 month ago,44.5,30,59,,2274
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,-4ncJB4F8k0,8 States Quietly Becoming the New Florida & Texas,127,0,127,1 month ago,44.5,30,59,,1353
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,641,DWw8uXk9WGo,9 Freest States Where the Government Actually Leaves You Alone,207,0,207,1 month ago,44.5,30,59,,1455
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,cw1B3U9NEnQ,Every Worst Airport in the World Explained,58954,1,58K,3 weeks ago,23.5,23.5,23.5,2026-11-09T13:00:21+00:00,966
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,CVibF79l0yg,Every Flight That Crashed on Halloween Explained,13001,1,13K,1 month ago,32.5,32.5,32.5,2026-10-31T12:00:26+00:00,963
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,SF_Dy5d5Pmo,Every Worst Airship Disaster Explained in 14 Minutes,15612,1,15K,1 month ago,37.5,37.5,37.5,2026-10-26T12:00:28+00:00,838
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,4_9Od06D1mY,Every Worst Disaster Investigators Still Can't Explain,6428,1,6.4K,1 month ago,42.5,42.5,42.5,2026-10-21T12:00:25+00:00,1119
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,irV0jVX7V0E,Every Worst Disaster That Already Defined 2026,9076,1,9K,1 month ago,48.5,48.5,48.5,2026-10-15T12:00:14+00:00,1052
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,ryXBHqbE5sk,Every Worst Soviet & Russian Space Disaster Explained,2578,1,2.5K,1 month ago,54.5,54.5,54.5,2026-10-09T12:00:23+00:00,1052
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,iS2GmLHfn1Y,Every Worst Plane Crash Caught on Camera Explained in 14 Minutes,15671,1,15K,2 months ago,61.5,61.5,61.5,2026-10-02T12:00:35+00:00,855
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,G7XEiua5KFI,Every Worst Airline Explained in 15 Minutes,10782,1,10K,2 months ago,65.5,65.5,65.5,2026-09-28T12:00:20+00:00,878
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,YceqZHF2hkg,Every Time a Plane Flipped Upside Down Explained in 15 Minutes,19644,1,19K,2 months ago,70.5,70.5,70.5,2026-09-23T12:00:18+00:00,913
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,M3zmM-WHjtM,Every Worst BOEING vs. AIRBUS Disaster Explained in 15 Minutes,13291,1,13K,2 months ago,75.5,75.5,75.5,2026-09-18T12:00:18+00:00,928
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,whmtiMf-uvE,Every Worst Plane Crash Someone Survived Explained in 16 Minutes,7976,1,7.9K,2 months ago,82.5,82.5,82.5,2026-09-11T12:00:21+00:00,991
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,xbisAfeZuPA,Every Worst Storm Ship Disaster Explained in 14 Minutes,19244,1,19K,2 months ago,88.5,88.5,88.5,2026-09-05T12:00:36+00:00,867
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,V2uljx9T5_k,Every Worst U.S. Navy Submarine Disaster Explained in 16 Minutes,9446,1,9.4K,3 months ago,94.5,94.5,94.5,2026-08-30T12:00:11+00:00,942
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,MTb0dR_23MY,Every Worst U.S. Helicopter Accident Explained in 16 Minutes,5412,1,5.4K,3 months ago,100.5,100.5,100.5,2026-08-24T12:00:23+00:00,951
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,3z6jNOEOfHA,Every Worst Typhoon Ship Disaster Explained in 16 Minutes,5232,1,5.2K,3 months ago,106.5,106.5,106.5,2026-08-18T12:00:26+00:00,946
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,0Pm3nchbR6U,The Tenerife Disaster: The Deadliest Crash in Aviation History,9400,0,9.4K,3 months ago,104.5,90,119,,760
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,RuUyLt8AIDo,Every Ship Swallowed by a Hurricane Explained in 15 Minutes,9500,0,9.5K,3 months ago,104.5,90,119,,914
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,ChMVZNigGXQ,Every Worst Turkish Airlines Aviation Disaster Explained in 14 Minutes,9300,0,9.3K,3 months ago,104.5,90,119,,868
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,HLK55AlQjBY,Every Worst Airbus A310 Crash Explained in 15 Minutes,19000,0,19K,4 months ago,134.5,120,149,,928
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,I9ccu4RX9Vs,Every Budget Airline Disaster Explained in 16 Minutes,10000,0,10K,4 months ago,134.5,120,149,,957
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,pGYyEt3tCzg,Every Worst Dam Disaster Explained in 15 Minutes,5700,0,5.7K,4 months ago,134.5,120,149,,917
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,0BirRL4X6C8,Every Worst Airbus A300 Crash Explained in 14 Minutes,8900,0,8.9K,4 months ago,134.5,120,149,,858
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,NoekxsBAXFs,Every Worst Container Ship Disaster Explained in 15 Minutes,6500,0,6.5K,4 months ago,134.5,120,149,,884
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,5ROHYgi-NRk,Every Worst European Airport Ground Disaster Explained in 14 Minutes,14000,0,14K,4 months ago,134.5,120,149,,866
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,ToOUsAk6YxU,Aviation Miracles That Shouldn't Have Happened,14000,0,14K,4 months ago,134.5,120,149,,1033
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,RcfhqVv7cX8,Nine Maritime Disasters That Exposed Cruise Industry Failures,4100,0,4.1K,4 months ago,134.5,120,149,,957
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,obQeg4kuf0Q,Every UPS Delivery That Turned Into Aviation Disaster,11000,0,11K,4 months ago,134.5,120,149,,882
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,DpvtHMWUYPU,These Airports Terrify Even the Most Experienced Pilots,15000,0,15K,5 months ago,164.5,150,179,,843
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,Xdn2OEtJMBs,The Plane Crashes that Forced Aviation to Change,13000,0,13K,5 months ago,164.5,150,179,,917
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,80000,SswQTkNdVqA,Every Formula 1 Crash That Forced the Sport to Change,3500,0,3.5K,5 months ago,164.5,150,179,,900
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,rm9PHxp2dJ8,What We Would See If We Drained the Edmund Fitzgerald,38994,1,38K,4 days ago,4.3,4.3,4.3,2026-11-28T16:21:38+00:00,847
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,pt_xci857Ek,What Lies at the Deepest Point of Every Great Lake?,1488,1,1.4K,7 days ago,7.0,7.0,7.0,2026-11-25T23:57:19+00:00,1428
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,LGveKB-ZLTY,America's Most Violent Lakes: The Dark History of the Edmund Fitzgerald,857,1,857,1 month ago,34.3,34.3,34.3,2026-10-29T17:37:55+00:00,1368
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,wO2LC9ntNF8,The Ancient Discovery Divers Found Under Lake Huron,7292,1,7.2K,1 month ago,45.1,45.1,45.1,2026-10-18T20:30:12+00:00,1588
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,A8dLpND37lM,The Terrifying Mountain Hidden Beneath Lake Superior,201543,1,201K,2 months ago,72.6,72.6,72.6,2026-09-21T08:58:36+00:00,700
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,CKebef9fTu8,Why Lake Erie Still Terrifies Scientists,5419,1,5.4K,3 months ago,100.1,100.1,100.1,2026-08-24T20:46:33+00:00,1682
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,C-808EQZciE,Lake Erie Is Hiding Something Nobody Talks About,4734,1,4.7K,4 months ago,136.2,136.2,136.2,2026-07-19T19:30:24+00:00,1822
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,4aXk3vwjsqM,Why The Government Made This Great Lakes Island Illegal To Visit,84401,1,84K,5 months ago,169.2,169.2,169.2,2026-06-16T19:37:51+00:00,1519
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,dN_u5AVTKg4,What's Left of the Edmund Fitzgerald?,60141,1,60K,5 months ago,181.1,181.1,181.1,2026-06-04T21:30:08+00:00,1582
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,NssWmgLvGpo,Why the Government Made the Edmund Fitzgerald Off-Limits,143033,1,143K,7 months ago,231.1,231.1,231.1,2026-04-15T20:30:02+00:00,1982
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,Utzmj4Hb_Lo,The Terrifying Truth About How Bad The Drake Passage Really Is,50779,1,50K,7 months ago,237.1,237.1,237.1,2026-04-09T20:30:06+00:00,1929
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,YhGDvqrLq7Q,The Unexplainable Shipwrecks Of the Great Lakes,5454,1,5.4K,8 months ago,264.1,264.1,264.1,2026-03-13T20:55:47+00:00,1439
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,1ZboEn0Zp8g,Why The Great Lakes Are Deadlier Than The Bermuda Triangle,3707,1,3.7K,9 months ago,278.0,278.0,278.0,2026-02-27T23:39:10+00:00,1112
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,mAHziuVgZwc,Why Engineers Said the Mackinac Bridge Was Impossible,36959,1,36K,9 months ago,289.2,289.2,289.2,2026-02-16T20:15:04+00:00,1715
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,PfuIPGF_HZk,The Real Reason Ships Sink in the Great Lakes,327028,1,327K,9 months ago,298.9,298.9,298.9,2026-02-07T01:57:39+00:00,1849
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,wZRQtW8AxfY,How The Government Ruined The Great Lakes,5000,0,5K,10 months ago,314.5,300,329,,877
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,QmOJxUHHv9M,What We Would Find If We Drained The Great Lakes,187000,0,187K,10 months ago,314.5,300,329,,2040
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,NrXXuGulpIo,Why Ships Fall Through The Water (Instead of Sinking),5500,0,5.5K,10 months ago,314.5,300,329,,1038
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,t2fXyowNYE8,The 'White Squall': Why Lake Tornadoes Are Deadlier Than Land,7900,0,7.9K,10 months ago,314.5,300,329,,1260
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,GrSScfM3d7A,The Day The Great Lakes Froze Instantly: The White Hurricane,26000,0,26K,10 months ago,314.5,300,329,,2371
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,0q99KzP0wQM,The 'Three Sisters': The Phenomenon That Sinks Giant Ships,94000,0,94K,10 months ago,314.5,300,329,,3014
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,oySyCeXFIu8,Why Lake Erie is the Deadliest of Them All,501000,0,501K,10 months ago,314.5,300,329,,3676
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,cVic7P-o_bI,What's Really Killing People On The Appalachian Trail?,850,0,850,10 months ago,314.5,300,329,,4242
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,xGrgOZ8fFjw,Why The Great Lakes Are Deadlier Than The Ocean,210000,0,210K,10 months ago,314.5,300,329,,3612
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,X-be9gGbGag,Why Lake Michigan Is Still America's Most Dangerous Lake,1700,0,1.7K,10 months ago,314.5,300,329,,3633
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,0C5dIOOQpAc,5 Disturbing Shipwreck Disasters in the Great Lakes,2600,0,2.6K,10 months ago,314.5,300,329,,3023
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,VIHkIJ3mSes,Do people underestimate the Great Lakes?,2200,0,2.2K,10 months ago,314.5,300,329,,9135
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,f4pA33jlLIo,The Disturbing Legends of the Appalachian Mountains,11000,0,11K,11 months ago,344.5,330,359,,3004
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,Ms6RUsHVxEM,The Mysterious Ghost Ships Of The Great Lakes,1100,0,1.1K,11 months ago,344.5,330,359,,2694
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,7850,s7EuoqnqfvM,Why the Great Lakes Became Linked to UFO Stories,629,0,629,11 months ago,344.5,330,359,,3593
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,KIY_uVVUk-4,All of Physics Explained in 16 Minutes With One Cup of Tea,4,1,4,16 hours ago,0.5,0.5,0.5,2026-12-02T12:40:48+00:00,966
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,Q01OmAUGmOg,"What Is Gravity, Really? A Clock 33 cm Higher Explains It",132,1,132,2 days ago,2.3,2.3,2.3,2026-11-30T16:13:04+00:00,817
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,ohCUmmOtzQE,"In 2029, an Asteroid Will Pass Closer Than Our TV Satellites",179,1,179,7 days ago,7.7,7.7,7.7,2026-11-25T06:32:00+00:00,1196
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,Bj-d5w8iFs0,Why the Silence of Space Means Humanity Is in Danger,150,1,150,8 days ago,8.5,8.5,8.5,2026-11-24T11:14:15+00:00,1367
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,dWRB0_hvxzM,"Why Don't Rockets Fly Straight Up? The 28,000 km/h Answer",149,1,149,10 days ago,10.1,10.1,10.1,2026-11-22T22:01:07+00:00,1042
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,M6JgqP_30Y8,"What Is a Black Hole? 3 Hours to the Edge, Then 12.8 Seconds",165,0,165,2 weeks ago,17.0,14,20,,635
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,q_fquIWwEPc,A Message to Voyager 1 Now Takes a Full Day,58,0,58,2 weeks ago,17.0,14,20,,452
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,EPUrqJ0bmGc,Why Is Boiling Water Stuck at 100°C?,171,0,171,2 weeks ago,17.0,14,20,,341
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,515X5GSobXc,Why Is July Summer When Earth Is 5 Million km Farther Away?,192,0,192,3 weeks ago,24.0,21,27,,401
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,CQC6thEuhkQ,Why Do Astronauts Float With Almost 90% Gravity?,1200,0,1.2K,1 month ago,44.5,30,59,,450
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,KXzvkpClhIk,What Is El Niño? (And Why 2027 Could Be Hot),263,0,263,1 month ago,44.5,30,59,,458
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,MVBjlx_FTh8,Why Is Ice Slippery? A 170-Year-Old Mystery,49,0,49,1 month ago,44.5,30,59,,367
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,swQXxyrnuIU,Why Test Tubes Don't Crack in Fire (But Your Glass Does),1300,0,1.3K,1 month ago,44.5,30,59,,439
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,37,mFMT72WTshQ,"Welcome to Quantayo | Physics, Made Clear",23,0,23,1 month ago,44.5,30,59,,13
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,Hy9-BHorr4M,"THE MESSINA TRAGEDY: Europe's Worst Earthquake in Recorded History, Then the Sea Came",26820,1,26K,1 day ago,1.6,1.6,1.6,2026-12-01T10:08:08+00:00,3628
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,TV54Y-JqgXI,"THE SAKURAJIMA TRAGEDY: Told It Was Safe, Then Japan's Greatest Eruption of the 20th Century",29317,1,29K,4 days ago,4.6,4.6,4.6,2026-11-28T10:13:25+00:00,3761
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,JgjQy75JNOs,"THE AKHENATEN HISTORY - The City Tutankhamun Abandoned, Erased From History for 3,000 Years",39055,1,39K,8 days ago,8.6,8.6,8.6,2026-11-24T10:13:19+00:00,3706
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,CEuUDLRG7dU,THE WALL OF WATER - The Worst Dam Disaster in American History (JOHNSTOWN FLOOD),65884,1,65K,11 days ago,11.6,11.6,11.6,2026-11-21T10:13:19+00:00,4077
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,COq0SFjEaIA,"THE LOST VOLCANO TRAGEDY: The Most Powerful Eruption in 1,000 Years, Bigger Than Krakatoa (SAMALAS)",118394,1,118K,2 weeks ago,15.6,15.6,15.6,2026-11-17T10:13:20+00:00,3564
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,H_ZvrnlISN8,"THE MEGATSUNAMI TRAGEDY: The Wave That Hit Europe 8,200 Years Ago | Full Documentary (DOGGERLAND)",1263181,1,1.2M,2 weeks ago,18.6,18.6,18.6,2026-11-14T10:13:16+00:00,3454
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,iMN3wk5l02I,THE WINTER OF 1709 TRAGEDY: One Night Froze Versailles and Louis XIV's Kingdom | Full Documentary,646947,1,646K,3 weeks ago,22.6,22.6,22.6,2026-11-10T10:13:23+00:00,3669
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,hyfl0d9gJTI,THE POMPEII TRAGEDY: The Town Vesuvius Buried Alive in Eighteen Hours | Full Documentary,852385,1,852K,3 weeks ago,25.6,25.6,25.6,2026-11-07T10:13:33+00:00,3463
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,iuiAO0qeLdg,"THE MOUNT PELÉE TRAGEDY: The Town Told It Was Safe, Erased in Three Minutes | Full Documentary",2356310,1,2.3M,4 weeks ago,29.6,29.6,29.6,2026-11-03T10:13:20+00:00,3460
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,Cva1N7NattA,"THE GALVESTON HURRICANE - The Richest City in Texas, Erased in One Night | Full Documentary",72381,1,72K,1 month ago,32.6,32.6,32.6,2026-10-31T10:13:35+00:00,3606
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,zlln2TxupLA,"THE KRAKATOA TRAGEDY: The Island That Exploded, but the Sea Was Worse | Full Documentary",1272392,1,1.2M,1 month ago,35.6,35.6,35.6,2026-10-28T10:13:18+00:00,3438
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,GlVc12asbxE,THE ALEXANDRIA TSUNAMI TRAGEDY: The Wave That Left Ships on the Rooftops | Full Documentary,723276,1,723K,1 month ago,39.6,39.6,39.6,2026-10-24T10:13:16+00:00,3418
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,lmXVcN9M0lA,"Antioch Earthquake 526 AD, the Bible City Where Christians Got Their Name, Gone in Seconds",5639,1,5.6K,1 month ago,43.6,43.6,43.6,2026-10-20T10:13:03+00:00,3532
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,pJzym_ijGkg,"Troy's Last Night and the Real Story of the Trojan Horse, Before The Odyssey",8097,1,8K,1 month ago,46.6,46.6,46.6,2026-10-17T10:07:06+00:00,3134
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,Zq41Z-Sxhmo,"Before Noah's Flood, the World's Last Seven Days and the City That Laughed at the Ark",31000,0,31K,1 month ago,44.5,30,59,,3719
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,CXR-Z1or8YA,THE REAL ATLANTIS TRAGEDY: The Greek City That Became a Legend | Full Documentary (HELIKE),374000,0,374K,1 month ago,44.5,30,59,,2836
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,yIqe4C9o1iY,THE SODOM AND GOMORRAH TRAGEDY: What Really Happened When Lot's Wife Looked Back | Full Documentary,422000,0,422K,1 month ago,44.5,30,59,,3096
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,-u9oIHMqooU,"THE HERCULANEUM TRAGEDY: Pompeii's Forgotten Neighbor, Buried in One Night | Full Documentary",385000,0,385K,1 month ago,44.5,30,59,,3060
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,gLWzvJ_xNQk,"Santorini 1600 BC, the Town That Read the Warning and Escaped the Volcano",33000,0,33K,2 months ago,74.5,60,89,,3601
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,EmswavacjQU,"THE LISBON TRAGEDY: The richest city in Europe, gone in one morning | Full Documentary",3800000,0,3.8M,2 months ago,74.5,60,89,,2995
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,kz1IElp2AXE,"THE GREAT FIRE OF LONDON: One Bakery, Four Days, a City Gone",8200,0,8.2K,2 months ago,74.5,60,89,,995
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,AsMycLeQI-s,The Entire History of the Colosseum,13000,0,13K,2 months ago,74.5,60,89,,1183
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,NNCZjOsP4Gs,"THE FALL OF VENICE: 1,100 Years of Glory, Ended Without a Fight",7900,0,7.9K,3 months ago,104.5,90,119,,1214
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,5nEN9DAegOs,"What Babylon Really Looked Like 2,600 Years Ago",17000,0,17K,3 months ago,104.5,90,119,,1174
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,n_qVfFE0510,What Ephesus Really Looked Like in the 1st Century,33000,0,33K,4 months ago,134.5,120,149,,1066
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,wn8-c66n1M8,Petra 9 BC–106 AD: The City That Lost Its Treasure Without a War,5400,0,5.4K,4 months ago,134.5,120,149,,1150
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,42ZAFOLJmpM,"THE TRAGEDY OF PORT ROYAL: The Pirate Capital of the World, Swallowed by the Sea",10000,0,10K,4 months ago,134.5,120,149,,1136
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,fTA8tsF2tFg,THE TRAGEDY OF NEW YORK: The Fire That Burned a Quarter of the City (1776),4900,0,4.9K,4 months ago,134.5,120,149,,1123
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,eo42XRSFpXQ,What America's First Capital Really Looked Like in 1800,13000,0,13K,4 months ago,134.5,120,149,,1176
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,68300,q5UglrRrIHs,"THE TRAGEDY OF SAN FRANCISCO: The Paris of the West, Gone in Three Days",3000,0,3K,5 months ago,164.5,150,179,,1155
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,XQ-KkKX2n1w,"Australia 50,000 Years Ago, When Giant Beasts Ruled the Outback | Prehistoric Documentary",66,1,66,16 hours ago,0.5,0.5,0.5,2026-12-02T12:08:36+00:00,9904
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,js7vJcbmq50,When Giant Insects Ruled the Planet 300 Million Years Ago | Prehistoric Documentary,904,1,904,1 day ago,1.5,1.5,1.5,2026-12-01T12:51:23+00:00,11562
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,84Fv1QA1SeM,Earth 20 Million Years Ago: The Forgotten Age of Giant Mammals,796,1,796,2 days ago,2.5,2.5,2.5,2026-11-30T12:53:51+00:00,12748
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,NX2ImDgfLks,"The Entire Story of Allosaurus, the King Before T. Rex | Prehistoric Documentary",627,1,627,3 days ago,3.4,3.4,3.4,2026-11-29T13:40:25+00:00,10161
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,5XIDD9lLrs4,The Tiny Humans Who Lived on a Lost Island | Prehistoric Documentary,845,1,845,4 days ago,4.6,4.6,4.6,2026-11-28T09:46:46+00:00,9872
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,xTtW1ww6ARI,"Göbekli Tepe, the Ancient Mystery Older Than the Pyramids | Full Documentary",156,1,156,7 days ago,7.5,7.5,7.5,2026-11-25T12:39:28+00:00,9975
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,IYzSpUoPEtk,When Earth Was So Hot the North Pole Had No Ice | Prehistoric Documentary,2529,1,2.5K,9 days ago,9.5,9.5,9.5,2026-11-23T12:39:51+00:00,10904
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,JcML9p3mGEs,The Mesozoic Era and the Rise and Fall of the Dinosaurs,1198,1,1.1K,10 days ago,10.5,10.5,10.5,2026-11-22T12:14:04+00:00,10908
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,pVqExKIDlwk,Why the Biggest Shark That Ever Lived Disappeared | Prehistoric Documentary,728,1,728,11 days ago,11.5,11.5,11.5,2026-11-21T12:31:13+00:00,11977
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,A4yLvtzhjB4,What Really Wiped Out the Giant Beasts of the Ice Age | Prehistoric Documentary,280,1,280,12 days ago,12.5,12.5,12.5,2026-11-20T11:19:47+00:00,10900
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,wuKngJQ8mnk,The Entire Story of Triceratops | Dinosaur Documentary,3929,1,3.9K,2 weeks ago,14.6,14.6,14.6,2026-11-18T10:33:08+00:00,8444
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,1UO3a8sjF6s,What Really Happened on the Last Day of the Dinosaurs | Prehistoric Documentary,1032,1,1K,2 weeks ago,16.5,16.5,16.5,2026-11-16T12:13:34+00:00,7864
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,A26szeklJR4,The Entire Story of the First Birds | Prehistoric Documentary,728,1,727,2 weeks ago,20.4,20.4,20.4,2026-11-12T13:13:42+00:00,8867
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,408iwCbTGg0,The Entire Story of Tyrannosaurus Rex | Dinosaur Documentary,5374,1,5.3K,3 weeks ago,21.4,21.4,21.4,2026-11-11T13:30:12+00:00,8277
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,HkFb7fhiPK8,"Why the Neanderthals Disappeared, and Why Part of Them Never Did | Prehistoric Documentary",1121,1,1.1K,3 weeks ago,22.4,22.4,22.4,2026-11-10T13:45:04+00:00,10853
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,2EduLvb42NE,The Entire Story of the First Dinosaurs | Prehistoric Documentary,2600,0,2.6K,3 weeks ago,24.0,21,27,,9409
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,mr98jgbG3yY,"The First Mammals, The Incredible Story of Our Tiny Ancestors | Prehistoric Documentary",677,0,677,3 weeks ago,24.0,21,27,,8742
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,7gnPyld-3MM,"The Ordovician Period, When Giant Shelled Squid Ruled the Oceans | Prehistoric Documentary",655,0,655,3 weeks ago,24.0,21,27,,8832
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,NG7yURM5dJI,How Life on Earth Began Nearly 4 Billion Years Ago | Prehistoric Documentary,553,0,553,3 weeks ago,24.0,21,27,,9028
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,5XS_ymIHelU,The Entire Story of How Animals Evolved to See | Prehistoric Documentary,744,0,744,4 weeks ago,31.0,28,34,,9552
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,5PE8cXxwHvA,"Argentinosaurus, the Heaviest Animal Ever to Walk the Earth | Prehistoric Documentary",1800,0,1.8K,4 weeks ago,31.0,28,34,,10264
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,Q9C3VWVoqsU,The Cretaceous Period and the Asteroid That Ended It All | Prehistoric Documentary,2100,0,2.1K,1 month ago,44.5,30,59,,9742
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,3mh7lAo6gQo,The Permian Period: When Sabre-Toothed Monsters Ruled Before the Dinosaurs,889,0,889,1 month ago,44.5,30,59,,7356
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,9oZg_qTryGc,"The Entire Story of Gondwana, Earth’s Forgotten Supercontinent",1600,0,1.6K,1 month ago,44.5,30,59,,7796
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,Vl29HYByTPw,The Entire Story of the First Animals on Earth | Prehistoric Documentary,3800,0,3.8K,1 month ago,44.5,30,59,,7866
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,cPqHMZDMlOk,The Jurassic Period and the Rise of the Giant Dinosaurs | Prehistoric Documentary,1200,0,1.2K,1 month ago,44.5,30,59,,8339
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,PwzjMWY_skQ,Rodinia The Lost Supercontinent That Came Before Pangea,662,0,662,1 month ago,44.5,30,59,,8198
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,RUwL-x1hbW0,The Cambrian Explosion and the Rise of Earth’s First Monsters | Prehistoric Documentary,2800,0,2.8K,1 month ago,44.5,30,59,,8813
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,eqhlCeZg8D0,The COMPLETE Story of Titanoboa: The Biggest Snake That Ever Lived | Full Documentary,326,0,326,1 month ago,44.5,30,59,,8782
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,1010,M1XrrvlCFEE,The Triassic Period: When Giant Reptiles Ruled Before the Dinosaurs | Prehistoric Documentary,1000,0,1K,1 month ago,44.5,30,59,,9444
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,pRhwQNYh5B0,"Nobody's Buying These Car - Classic Cars Under $5,500",597,1,597,9 hours ago,0.2,0.2,0.2,2026-12-02T19:00:06+00:00,2031
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,InI9IY8NpEw,"Old Classic Cars Nobody Bothered to Save – All Under $6,500!",1078,1,1K,1 day ago,1.1,1.1,1.1,2026-12-01T21:00:15+00:00,1269
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,yks4NK00a1E,"Nobody Wants These Old Cars – Selling Under $6,000!",802,1,802,1 day ago,1.2,1.2,1.2,2026-12-01T19:00:30+00:00,1315
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,JPPKv1OXmRc,"Unwanted Old Classic Cars – Incredible Deals Under $5,000!",661,1,661,2 days ago,2.1,2.1,2.1,2026-11-30T21:00:27+00:00,1260
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,_Dar1eMbk6Y,"Nobody Wants These Old Cars – Selling Under $4,500!",1596,1,1.5K,2 days ago,2.2,2.2,2.2,2026-11-30T19:00:20+00:00,1415
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,AVY8dm3Usyc,"Forgotten Muscle Cars for Sale – All Under $3,800!",2637,1,2.6K,3 days ago,3.1,3.1,3.1,2026-11-29T21:00:17+00:00,1218
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,I57ROzCsw5g,"Old Classic Cars Nobody Bothered to Save – All Under $3,750!",2757,1,2.7K,3 days ago,3.2,3.2,3.2,2026-11-29T19:00:35+00:00,1495
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,RbjQBFOuj9o,"Classic Cars Slowly Forgotten by Their Owners – Under $4,400!",1491,1,1.4K,4 days ago,4.1,4.1,4.1,2026-11-28T21:00:30+00:00,1452
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,ZALHN6yrZyE,"Old Classic Cars Too Loved to Let Go – Under $6,000!",587,1,587,4 days ago,4.2,4.2,4.2,2026-11-28T19:00:10+00:00,1504
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,pzglH26qB60,"Nobody Wants These Old Cars – Selling Under $4,500!",5129,1,5.1K,5 days ago,5.1,5.1,5.1,2026-11-27T21:00:33+00:00,1465
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,gZtxWUlyYps,Forgotten American Classic Cars – Cheap Finds Under $5K!,1430,1,1.4K,5 days ago,5.2,5.2,5.2,2026-11-27T19:00:38+00:00,1420
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,V1mLlsw6D3o,"Forgotten Classic Cars Owners Left Behind – Under $2,5K!",1605,1,1.6K,6 days ago,6.1,6.1,6.1,2026-11-26T21:00:30+00:00,1409
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,91wn_QrPY4I,"Classic Cars Still Worth Holding On To – All Under $7,800!",956,1,956,6 days ago,6.2,6.2,6.2,2026-11-26T19:00:03+00:00,1416
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,sKB8T72lwTY,"Classic Cars Still Loved by Their Owners – Affordable Finds Under $6,5K!",934,1,934,7 days ago,7.1,7.1,7.1,2026-11-25T21:00:24+00:00,1353
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,RCQKT6C17Bk,"Classic Cars People Walked Away From – Cheap Finds Under $3,6K!",535,1,535,7 days ago,7.2,7.2,7.2,2026-11-25T19:00:37+00:00,1192
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,LAHmuKcU1R4,Classic Cars Owners Walked Away From – All Under $4K!,1800,0,1.8K,8 days ago,8.0,8,8,,1560
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,7OT-PWcW34I,"Forgotten Classic Cars That Need a Second Chance – Under $4,5K!",877,0,877,8 days ago,8.0,8,8,,1396
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,JNNjPToAFrQ,"Classic Cars for Sale Under $3,500 – Nobody Seems to Want These!",1700,0,1.7K,9 days ago,9.0,9,9,,1468
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,RMErErQdscY,"Classic Cars Nobody Wants Anymore – Under $4,000!",2600,0,2.6K,9 days ago,9.0,9,9,,1247
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,_W46a8EZf1k,"Classic Cars Nobody Wants Anymore – Under $3,500!",1400,0,1.4K,10 days ago,10.0,10,10,,1228
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,pfDqXRHPiuY,"Classic Cars for Sale Under $5,000 – Nobody Seems to Want These!",1700,0,1.7K,10 days ago,10.0,10,10,,1471
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,8H1CKIAcBRg,"Old Cars Left Behind – Affordable Finds Under $5,500!",1200,0,1.2K,11 days ago,11.0,11,11,,1298
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,Eb5REYs-kZg,Classic Cars People Gave Up On – Cheap Deals Under $5K!,950,0,950,11 days ago,11.0,11,11,,1285
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,xFVPXhoXhs0,"Classic Cars Nobody Seems to Want – Cheap Deals Under $7,500!",1000,0,1K,12 days ago,12.0,12,12,,1275
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,ouTyQbJAa_4,"Unwanted Classic Cars Selling Cheap – Under $5,500 Right Now!",1100,0,1.1K,12 days ago,12.0,12,12,,1330
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,w6J9lgtqO-A,"Nobody Is Buying These Classic Cars – Priced Under $6,500!",805,0,805,13 days ago,13.0,13,13,,1495
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,MtpQ-3hCQak,"Classic Cars Nobody Wants Selling Under $5,800 Right Now",1000,0,1K,13 days ago,13.0,13,13,,1357
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,rIfOUzVdd78,"Nobody Wants These Classic Project Cars – Under $4,600 Right Now!",571,0,571,2 weeks ago,17.0,14,20,,1530
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,MdDYs0_SAwM,"Forgotten Classic Project Cars – Selling Under $5,000 Right Now!",663,0,663,2 weeks ago,17.0,14,20,,1313
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,1100,WJ_A9HeIxvg,"Nobody Wants These Classic Cars – Selling Cheap Under $7,000!",536,0,536,2 weeks ago,17.0,14,20,,1464
+UCLqJ_abkifcs981Dgp93FwQ,Stone Age Stories,old_trades_machines,3,i5CmXDsB7TE,Tandoo Discovers GIANT Mysterious Footprints!  Who's Hiding in the Jungle? | Stone Age Story,0,1,0,2 weeks ago,14.4,14.4,14.4,2026-11-18T13:19:02+00:00,447
+UCLqJ_abkifcs981Dgp93FwQ,Stone Age Stories,old_trades_machines,3,GhTIWwalwmE,How Did Ancient Humans Survive Freezing Winters? | History Documentary,2,1,2,2 weeks ago,15.3,15.3,15.3,2026-11-17T16:33:51+00:00,402
+UCLqJ_abkifcs981Dgp93FwQ,Stone Age Stories,old_trades_machines,3,xMNO78JciUs,How Were Stone Age Tools Made? 🪨 | Amazing Ancient Inventions | Stone Age Story,2,1,2,2 weeks ago,16.4,16.4,16.4,2026-11-16T14:38:56+00:00,440
+UCLqJ_abkifcs981Dgp93FwQ,Stone Age Stories,old_trades_machines,3,Hf-OSUtsVAU,Where Did Cavemen Sleep at Night,2,1,2,2 weeks ago,17.4,17.4,17.4,2026-11-15T13:30:51+00:00,376
+UCLqJ_abkifcs981Dgp93FwQ,Stone Age Stories,old_trades_machines,3,LhF069MwjpA,How Did Cavemen Hunt Giant Animals Like Woolly Mammoths? | Stone Age Story,9,1,9,2 weeks ago,18.4,18.4,18.4,2026-11-14T14:38:09+00:00,361
+UCLqJ_abkifcs981Dgp93FwQ,Stone Age Stories,old_trades_machines,3,kYTK9hTArRk,How Did Ancient Humans Discover Fire? | Stone Age Story,13,1,13,2 weeks ago,19.3,19.3,19.3,2026-11-13T17:09:33+00:00,375
+UCM9J3WnVHzGobg_lvJosrsg,The Farthest Reach,exploration_survival,0,N1UiTDrREgs,The Endurance Shipwreck: How Shackleton Got Every Man Home,34,1,34,5 days ago,5.2,5.2,5.2,2026-11-27T19:27:41+00:00,1100
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,eZJf5wLXGsE,Creative Sewing with Old Clothes | You Won't Believe What I Made!,67000,0,67K,2 days ago,2.0,2,2,,613
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,pTbVzCoujd0,Don’t Throw Away Old Shirts ♻️ 5 ideas to upcycle your clothes (instead of shopping),39000,0,39K,9 days ago,9.0,9,9,,3331
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,ZbU1f7BSx6U,Don't throw your old shirt ♻️ Just cut a circle and see the amazing result for everyone!,17000,0,17K,2 weeks ago,17.0,14,20,,414
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,AYRPk6qRM3g,"I bought large, warm scarves for next to nothing and cut them up straight away. Made 10 gifts",57000,0,57K,3 weeks ago,24.0,21,27,,778
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,f3IJvIOVHaQ,My Husband Wanted to Throw Away This Old Shirt ♻️ But Look What I Made! Upcycling Idea,39000,0,39K,1 month ago,44.5,30,59,,708
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,-4XYLx_el5Y,12 BEST AND FASTEST IDEAS FROM OLD T-SHIRTS! EASY AND SIMPLE - AMAZING RECYCLING!,34000,0,34K,1 month ago,44.5,30,59,,4598
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,aLzNiODyydw,Don't throw your old T-shirt ♻️ Just cut a circle and see the amazing result for everyone!,155000,0,155K,1 month ago,44.5,30,59,,509
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,k_eO2Eo-w2c,"Recycle Your Old Clothes into 13 Stylish Skirts! Don't throw shawls, scarves, jeans, tableclothes...",62000,0,62K,1 month ago,44.5,30,59,,5888
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,kDNu58TYAjY,I Turned Mama’s Old Tablecloth Into a MASTERPIECE! 😱 Very Easy Amazing Upcycling Idea,15000,0,15K,1 month ago,44.5,30,59,,457
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,EZ8MXdmuksI,9 BEST VERY EASY OLD CLOTHES REUSE IDEAS ♻️ Make new clothes at zero cost ‼️,58000,0,58K,2 months ago,74.5,60,89,,4257
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,cnC_v5LI9FY,Don't Throw Old Shirts! I Transformed My Husband's Shirt into A Chic Top ♻️ DIY Recycling,64000,0,64K,2 months ago,74.5,60,89,,933
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,DLONuYordDs,7 BEST VERY EASY OLD CLOTHES REUSE IDEAS ♻️ Make new clothes at zero cost ‼️,112000,0,112K,2 months ago,74.5,60,89,,4097
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,GrTQp6C40KQ,I Turned Grandma’s Old Lace Tablecloth Into a MASTERPIECE! 😱 | Amazing Upcycling & Recycling Idea,146000,0,146K,2 months ago,74.5,60,89,,630
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,bsna_Q7dc68,9 Best and Fast Recycle Old Scarves ♻️ Very Easy Blouse Sewing Ideas,41000,0,41K,3 months ago,104.5,90,119,,4132
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,fb1LYrIDIx0,Don’t Throw Away Your Old Scarf! ♻️ Just 3 Sttich in 5 Minutes and See This Genius Upcycle Idea,15000,0,15K,3 months ago,104.5,90,119,,302
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,JnrE28hjhj4,5+ BEST VERY EASY OLD CLOTHES REUSE IDEAS ♻️ Make new clothes at zero cost ‼️,41000,0,41K,3 months ago,104.5,90,119,,2083
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,yL7_S0yj-dQ,I Turned Grandma’s Old Scarf Into a Stunning Blouse! 😱 NO SEWING & 2 Ways to Wear!,11000,0,11K,3 months ago,104.5,90,119,,576
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,GvCMAxt-LIM,7 Best and Fast Recycle Old Scarves ♻️ Very Easy Blouse Sewing Ideas,157000,0,157K,3 months ago,104.5,90,119,,3226
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,uuM1u9dJjRY,Don’t Throw Away Your Old Scarf! ♻️ Just Cut a Plus! No Sewing Genius Upcycle Idea,37000,0,37K,4 months ago,134.5,120,149,,327
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,1WqX2BNRIMY,DON’T THROW AWAY OLD SOCKS! Turn Them Into 5 Genius Recycling Ideas ♻️ No Sewing Machine!,227000,0,227K,4 months ago,134.5,120,149,,1701
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,8Ul8cNVtWro,"I Upcycled My Husband's Old T-Shirt in 2 Minutes! ✂️ No Sewing, Just Scissors!",7400,0,7.4K,4 months ago,134.5,120,149,,164
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,5My-J62Gg6c,3 Best and Fast Recycle Old Shawls ♻️ Very Easy Cutting Stitching Reuse Ideas,12000,0,12K,4 months ago,134.5,120,149,,1358
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,8Ve20FIBX7E,Don’t Throw Away Old Shawls! ♻️ Look What Amazing New Easy Upcycling Idea for All Size,12000,0,12K,5 months ago,164.5,150,179,,408
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,i0AfEIfYqJk,13 Best and Fast Recycle Old Scarves ♻️ Very Easy Blouse Sewing Ideas,44000,0,44K,5 months ago,164.5,150,179,,5837
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,kwHXbl_U5yM,My Mom Was Going to Throw Away This Old Scarf ♻️ But I Turned It Into a 9-Way Blouse! Upcycle Idea,15000,0,15K,5 months ago,164.5,150,179,,616
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,b-LNYvD1ysw,3 Best and Fast Recycle Old Scarves ♻️ Very Easy Blouse Sewing Ideas,28000,0,28K,5 months ago,164.5,150,179,,1597
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,aLZfGTFWdWk,Don’t Throw Away Your Old Scarf! ♻️ Just Cut a Plus and See This Genius Upcycle Idea,393000,0,393K,6 months ago,194.5,180,209,,403
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,kpHPmEm7CmA,90-Year-Old Grandma Would Never Trash These Clothes! 5 Genius Upcycling Transformation,12000,0,12K,6 months ago,194.5,180,209,,2011
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,dzKRSiwwKFg,"I saw an Asian woman buying men's shirts, altering them, and selling them for 10 times the price",21000,0,21K,6 months ago,194.5,180,209,,628
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,178000,G31v1jpPOB8,5 BEST VERY EASY OLD CLOTHES REUSE IDEAS / Make new clothes at zero cost,176000,0,176K,6 months ago,194.5,180,209,,2135
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,_Xsv4yxA2Z0,Why The Baltimore Bridge Collapse Was 44 Years In The Making,80,1,80,1 day ago,1.2,1.2,1.2,2026-12-01T19:00:11+00:00,2016
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,Poa7RYW0vjg,The Teton Dam Collapse And Every Failure That Warned Us,151,1,151,3 days ago,3.2,3.2,3.2,2026-11-29T18:30:31+00:00,1888
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,HRh9NxswPsM,What Really Destroyed Space Shuttle Columbia,379,1,379,6 days ago,6.1,6.1,6.1,2026-11-26T21:31:05+00:00,1896
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,YhKalDWGuo8,The SL-1 Reactor Had Just One Rod Between It And Disaster,38,1,38,8 days ago,8.2,8.2,8.2,2026-11-24T19:00:03+00:00,588
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,EKkvPARhDeg,How Hydrogen Blew Up Fukushima's Reactor Buildings,51,1,51,11 days ago,11.2,11.2,11.2,2026-11-21T19:00:11+00:00,543
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,5g3Ty5gAzQo,Hydrogen Engine: How It Works,250,1,250,13 days ago,13.2,13.2,13.2,2026-11-19T19:00:02+00:00,553
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,mIQJGiS2sLM,6 Engineering Disasters Explained: The Full Story Of Each,305,1,305,2 weeks ago,15.2,15.2,15.2,2026-11-17T19:00:05+00:00,3617
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,GJdaACWUL4I,The Titan Sub Cracked 11 Months Before It Imploded,107,1,107,2 weeks ago,17.6,17.6,17.6,2026-11-15T10:19:13+00:00,580
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,gQ5j9aC7NlQ,How Texas Came 4 Minutes From A Total Blackout,617,1,617,3 weeks ago,23.1,23.1,23.1,2026-11-09T20:26:39+00:00,570
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,ET8CGiDjsMY,Why Challenger's Engineers Begged NASA Not To Launch,108,1,108,3 weeks ago,25.2,25.2,25.2,2026-11-07T19:47:58+00:00,594
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,V6hM1WrsNUI,What Really Happened At Three Mile Island?,187,1,187,4 weeks ago,28.1,28.1,28.1,2026-11-04T21:43:44+00:00,651
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,zjVbSaQDq2c,Why Did Deepwater Horizon Explode?,262,1,262,1 month ago,31.1,31.1,31.1,2026-11-01T20:45:05+00:00,568
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,WWsYGRNH01M,Why Did Apollo 13's Oxygen Tank Explode?,324,1,324,1 month ago,33.0,33.0,33.0,2026-10-30T22:49:21+00:00,558
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,P5BFfrWKkck,Was Hydrogen Really To Blame For The Hindenburg?,195,1,195,1 month ago,34.0,34.0,34.0,2026-10-29T23:30:28+00:00,563
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,sZn1OakrDUQ,Why The Hoover Dam Could Stop Making Power,441,1,441,1 month ago,36.1,36.1,36.1,2026-10-27T20:43:40+00:00,567
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,yC0ABQ26XsA,Tesla's Giant Battery Was Faster Than Any Power Plant,78,0,78,1 month ago,44.5,30,59,,577
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,EpvLDzV5x8Q,Toyota Solid State Battery: How It Really Works,370,0,370,1 month ago,44.5,30,59,,561
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,HSbrsG8S40o,Hydrogen vs Electric Cars: Which One Actually Wins?,138,0,138,1 month ago,44.5,30,59,,576
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,1ARlyLhubAc,Why Carbon Fiber Is Stronger Than Steel But Still Breaks,39,0,39,1 month ago,44.5,30,59,,591
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,-09AtwCjnJ4,How Does A Coal Power Plant Work,100,0,100,1 month ago,44.5,30,59,,596
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,-q_HlfGAzuk,Hydrogen Fuel Cell: How It Works,1000,0,1K,1 month ago,44.5,30,59,,553
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,5x4SNSQM3ps,How Does A Gas Turbine Engine Work,419,0,419,1 month ago,44.5,30,59,,590
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,qd_j8KOse2A,How Is Titanium Made,365,0,365,1 month ago,44.5,30,59,,549
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,HxXGbueSi5E,How Is Plastic Made From Crude Oil,422,0,422,2 months ago,74.5,60,89,,624
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,cHgfhFMNZVo,How Are Solar Panels Made,81,0,81,2 months ago,74.5,60,89,,289
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,RhNizRy1n_I,How Does A Steam Turbine Work? Blades Faster Than Sound,124,0,124,2 months ago,74.5,60,89,,264
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,Bx8lxPOrFaI,How Does A Redox Flow Battery Work,400,0,400,2 months ago,74.5,60,89,,263
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,kLhpApO-35c,Why Lithium Batteries Are Dying: The Rise of the Gravity Tower,50,0,50,2 months ago,74.5,60,89,,250
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,sFE3ewIjrBc,How Does A Fuel Cell Truck Work,98,0,98,2 months ago,74.5,60,89,,294
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,3920,mXhEVZNQSXk,Why A Hydrogen Fuel Cell Car Needs A Battery,95,0,95,2 months ago,74.5,60,89,,293
+UCNagZuUCYdiNP43sEJo-iqw,THE DIG MAN,cities_architecture,8,t4TL9wUH1YU,New York’s Greatest Lost Architectural Wonders | The Legendary Buildings Destroyed for Progress,21,1,21,2 weeks ago,19.5,19.5,19.5,2026-11-13T13:00:19+00:00,284
+UCNagZuUCYdiNP43sEJo-iqw,THE DIG MAN,cities_architecture,8,sCSw9Fb2ayk,"Life 4,000 Years Ago: How Did Ancient People Spend Their Day? | THE DIG MAN",34,1,34,3 weeks ago,25.5,25.5,25.5,2026-11-07T13:00:23+00:00,193
+UCNagZuUCYdiNP43sEJo-iqw,THE DIG MAN,cities_architecture,8,iLF8Dn1K1Z0,SOON ON THIS WEEK .....,4,1,4,3 weeks ago,25.7,25.7,25.7,2026-11-07T08:14:12+00:00,11
+UCNagZuUCYdiNP43sEJo-iqw,THE DIG MAN,cities_architecture,8,_cVk5vycxbg,The Lost Library of Alexandria 📜 | What Really Happened? | THE DIG MAN,17,1,17,3 weeks ago,26.2,26.2,26.2,2026-11-06T18:52:01+00:00,187
+UCNagZuUCYdiNP43sEJo-iqw,THE DIG MAN,cities_architecture,8,0w4VrmULlKs,Why Did the World's Greatest Civilizations Suddenly Collapse?,49,1,49,4 weeks ago,29.6,29.6,29.6,2026-11-03T10:00:37+00:00,238
+UCNagZuUCYdiNP43sEJo-iqw,THE DIG MAN,cities_architecture,8,I0f9oBq2yo0,The Fall of the Maya: Secrets Behind Their Great Cities' Desertion,48,1,48,1 month ago,31.3,31.3,31.3,2026-11-01T17:52:49+00:00,602
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,6d9LrEjjGFY,A Town Built on a Volcano,13000,0,13K,10 hours ago,0.0,0,0,,2807
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,OnRKpSAHnx8,I Drove My Dad's Car Off a Cliff,59000,0,59K,8 days ago,8.0,8,8,,1851
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,gLrr5Ab8l_M,Inside the Town with the Rarest World Wonder,196000,0,196K,1 month ago,44.5,30,59,,2193
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,orCZGoIxDBA,Inside the World's Most Attractive City,258000,0,258K,1 month ago,44.5,30,59,,1851
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,LHc6RlQgZB4,Inside America's Last Whaling Community (24/7 Sunlight),437000,0,437K,2 months ago,74.5,60,89,,2962
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,E3l_7Y8OJ2I,I Ran With the Bulls (Big Mistake),3700000,0,3.7M,2 months ago,74.5,60,89,,2376
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,Hor02IHUArE,Inside The HOTTEST Town on Earth (127°F),145000,0,145K,3 months ago,104.5,90,119,,3279
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,XYjoQV4X5vo,Inside the COLDEST Train in America (-40°F),292000,0,292K,4 months ago,134.5,120,149,,1141
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,9sQPUt9e6JE,I Lived On The Cheapest Street of the Richest City,137000,0,137K,5 months ago,164.5,150,179,,1280
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,OcntwWlIeTc,Inside The World's Smallest Island Town,275000,0,275K,5 months ago,164.5,150,179,,1969
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,QWT9RwCCato,Inside the World's Most Attractive Country (During a Storm),1600000,0,1.6M,6 months ago,194.5,180,209,,1528
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,GWiyjmo7FcI,Inside the COLDEST Town on Earth (-75°F),446000,0,446K,6 months ago,194.5,180,209,,2627
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,hzkVHWVFMyk,I Crossed Europe with $0,49000,0,49K,7 months ago,224.5,210,239,,1188
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,aDH41Q_7xMo,I Crossed the World's Most Attractive Country with $0 (Ep.2),280000,0,280K,7 months ago,224.5,210,239,,1117
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,b86q9dbJFNs,I Crossed the World's Most Attractive Country With $0,1100000,0,1.1M,7 months ago,224.5,210,239,,845
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,bKKoZyfqLbc,A Baby Picked My March Madness Bracket (Again),94000,0,94K,8 months ago,254.5,240,269,,903
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,zAa6ei5w5LA,Inside the World's Most Attractive Country,562000,0,562K,8 months ago,254.5,240,269,,1012
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,uCTcqKUXRxQ,A Baby Picked My March Madness Bracket,133000,0,133K,8 months ago,254.5,240,269,,561
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,OKaBVFlyLPw,I Lived in Brazil's Most Dangerous Town,249000,0,249K,8 months ago,254.5,240,269,,1683
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,751xxhxr85M,I Lived in America's CREEPIEST Town,13000,0,13K,9 months ago,284.5,270,299,,901
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,v3q-S2l4adw,"I Spent $1,000 in the World's Cheapest City",839000,0,839K,9 months ago,284.5,270,299,,1491
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,WPmcHBPc9_c,How I Won The Olympics without Competing,6600,0,6.6K,9 months ago,284.5,270,299,,765
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,ewhlEAv_gZM,I Tried New Hobbies for 30 Days,14000,0,14K,10 months ago,314.5,300,329,,1422
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,yYwDeDyWO8U,I Tried Living on the Worlds Richest Island,226000,0,226K,10 months ago,314.5,300,329,,1108
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,G2rw3ytuk_c,I Tested the Worlds Longest Flights,74000,0,74K,10 months ago,314.5,300,329,,1177
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,fKfTHlNcQ-E,"I Lived in a $30,000,000 Villa With Strangers",245000,0,245K,11 months ago,344.5,330,359,,1316
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,9JDQaiIYH0g,I Broke Spotify Wrapped,179000,0,179K,11 months ago,344.5,330,359,,459
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,etHWZ196k9A,"I Drove 2,136 Miles With My Dad",3000,0,3K,1 year ago,547.0,365,729,,570
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,101000,jLKHcPgUzXE,I Moved to LA with Nothing,16000,0,16K,1 year ago,547.0,365,729,,392
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,7rbQihblFTc,Gold Fever,16144,1,16K,1 day ago,1.3,1.3,1.3,2026-12-01T17:00:17+00:00,645
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,x6DwG-dqD2Q,The Diggings,16037,1,16K,1 day ago,1.3,1.3,1.3,2026-12-01T17:00:16+00:00,837
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,HDqLgxzqQX0,This Land of Gold and Hope: Americans Push Out ‘Foreigners’,7432,1,7.4K,1 day ago,1.3,1.3,1.3,2026-12-01T17:00:09+00:00,453
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,RgMiWMpyjbs,Official Trailer | Crime and Punishment in America | A New Documentary by Lynn Novick,240030,1,240K,3 weeks ago,23.3,23.3,23.3,2026-11-09T17:00:23+00:00,152
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,o9a2UnEVIcw,Fort Sumter,20634,1,20K,1 month ago,33.3,33.3,33.3,2026-10-30T16:15:01+00:00,176
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,YDxn9jjWuUU,Sherman's March,174000,0,174K,1 month ago,44.5,30,59,,670
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,TKRSzPnnkN8,George McClellan Takes Command of the Union Army,9800,0,9.8K,1 month ago,44.5,30,59,,226
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,Fq6rDSUM8Ms,The Battle of Cold Harbor,26000,0,26K,1 month ago,44.5,30,59,,297
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,AW_Kw2bvGfU,The Battle of Gettysburg,36224,1,36K,1 month ago,33.3,33.3,33.3,2026-10-30T16:15:00+00:00,521
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,wwPhNiscD2E,Ernest Hemingway Wins the Nobel Prize for Literature 1954,6000,0,6K,1 month ago,44.5,30,59,,264
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,JO3sBsZUya8,The Battle of Oriskany,29000,0,29K,1 month ago,44.5,30,59,,264
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,3NCTvA58EGg,Native Sovereignty After the American Revolution,3300,0,3.3K,1 month ago,44.5,30,59,,198
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,xx9RJxJGeaM,Meet Joseph Brant,8100,0,8.1K,1 month ago,44.5,30,59,,269
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,2OQCt6Q9hGk,Willie May's Catch | BASEBALL,95000,0,95K,2 months ago,74.5,60,89,,143
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,ypungml0K_8,Pennsylvania's Constitution,3000,0,3K,2 months ago,74.5,60,89,,93
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,EUBgw4kvd70,Baseball Premieres On PBS,29000,0,29K,2 months ago,74.5,60,89,,99
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,yxVYMCgAFBE,The Signing of the Constitution,3700,0,3.7K,2 months ago,74.5,60,89,,92
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,BMPaqAGcCnU,9/11 and Major League Baseball,3000,0,3K,2 months ago,74.5,60,89,,118
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,pJyy9yPkLj0,UNUM Voice: Will Sommer on Propaganda and Disinformation,4900,0,4.9K,3 months ago,104.5,90,119,,244
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,128000,YiZECiOqQwU,UNUM Voice: Kara Swisher on Propaganda,1900,0,1.9K,3 months ago,104.5,90,119,,129
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,Of8Sy44jgy0,The ENTIRE History of North Korea,2,1,2,5 hours ago,0.0,0.0,0.0,2026-12-02T23:16:38+00:00,621
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,ORdspZz28-A,The Wild West: Why It Was The Most Dangerous Era In History,148,1,148,1 day ago,1.0,1.0,1.0,2026-12-01T23:18:47+00:00,668
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,CPsHXDNdUxs,The Untold History of the American Mafia ,201,1,201,2 days ago,2.0,2.0,2.0,2026-11-30T23:12:05+00:00,664
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,1DZTQZymgdo,The ENTIRE History of California | From Native Lands to the Golden State,112,1,112,3 days ago,3.0,3.0,3.0,2026-11-29T23:36:08+00:00,730
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,EDiyai9B5Jk,How Brazil Became a Country | The Complete History,26,1,26,4 days ago,4.2,4.2,4.2,2026-11-28T20:22:26+00:00,649
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,Z5SrowZg5D4,World War 2: The Entire History Explained ,16,1,16,5 days ago,4.9,4.9,4.9,2026-11-28T01:19:11+00:00,679
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,S_xXanN_7uU,The Entire History of UAE Explained ,64,1,64,7 days ago,7.0,7.0,7.0,2026-11-25T23:37:30+00:00,674
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,XtGq6mu4E1A,The Entire History of France |(100BC - 2026AD),57,1,57,8 days ago,8.1,8.1,8.1,2026-11-24T22:44:51+00:00,712
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,yg7QNdGyqI8,The ENTIRE History of LOS ANGELES in 12 Minutes ,97,1,97,9 days ago,9.0,9.0,9.0,2026-11-23T23:46:16+00:00,685
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,c8vPJAwypCo,The ENTIRE History of Mexico (1200 BC – 2026),228,1,228,10 days ago,10.0,10.0,10.0,2026-11-22T23:35:53+00:00,728
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,vIoLHO8XTLs,The ENTIRE History of the World in One Video,96,1,96,11 days ago,11.0,11.0,11.0,2026-11-21T23:14:53+00:00,714
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,R31Tuba8PAs,Entire History of Luxembourg in Just 10 Minutes ,305,1,305,12 days ago,12.0,12.0,12.0,2026-11-20T23:18:07+00:00,644
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,8_vhMWyfjAw,The Entire History of Switzerland ,86,1,86,13 days ago,13.0,13.0,13.0,2026-11-19T23:31:12+00:00,595
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,RkqujE24VlU,The Entire History of Germany in Just 12 minutes,191,1,191,2 weeks ago,17.0,17.0,17.0,2026-11-15T23:15:40+00:00,748
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,m8ioL6AbUuo,Vatican City: The Entire History in Just 12 minutes ,116,1,116,3 weeks ago,21.1,21.1,21.1,2026-11-11T22:04:16+00:00,736
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,FREMCK_t51c,How 4 Years Tore America Apart: The Civil War Explained,164,0,164,3 weeks ago,24.0,21,27,,638
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,XjZbL4o1Hro,"China: 4,000 Years in One Video",394,0,394,3 weeks ago,24.0,21,27,,684
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,p9YEfwwqmXA,Why Britain Ruled the World and Couldn't Keep It | 43AD - 1997AD,260,0,260,3 weeks ago,24.0,21,27,,643
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,cXcTg6sszd0,The Entire History of the Soviet Union in 12 Minutes,209,0,209,3 weeks ago,24.0,21,27,,716
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,21DAuVWO6ew,"Russia: 1,000 Years of History in 10 Minutes",1000,0,1K,4 weeks ago,31.0,28,34,,628
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,DWHfn34b3FM,The Entire History of Egypt in 12 Fast Minutes | 3100BC-30BC,100,0,100,4 weeks ago,31.0,28,34,,649
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,x8Qa3wsI7k0,The Entire History of WW2 in Only 12 Fast Minutes | 1939-1945,98,0,98,1 month ago,44.5,30,59,,751
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,JqUUS5sErYE,"How Japan Passed 16,000 Years and Become a Superpower",736,0,736,1 month ago,44.5,30,59,,679
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,YQNoKWz6GlA,"Iran vs The World: 3,000 Years of Survival Explained only 8 minutes ",167,0,167,1 month ago,44.5,30,59,,454
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,4nGBsa3xz_Q,What If Rome Never Fell? The World That Almost Was,358,0,358,1 month ago,44.5,30,59,,661
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,10,rT7QnHj_jD0,Every Turning Point That Made America a Global Superpower,71,0,71,1 month ago,44.5,30,59,,706
+UCVhXTV91Ig_M0gi45yqradA,Once Upon a Map,places_geography,511,ydgBeBQAaGE,Why Do These Weird Borders Exist? 🗺️ The Strangest Borders in the World,0,1,0,10 hours ago,0.2,0.2,0.2,2026-12-02T18:00:13+00:00,333
+UCVhXTV91Ig_M0gi45yqradA,Once Upon a Map,places_geography,511,Te8xVTGTzXY,Who Lives on the Most Remote Island on Earth? 🏝️ Tristan da Cunha,27,1,27,2 weeks ago,14.3,14.3,14.3,2026-11-18T17:00:31+00:00,330
+UCVhXTV91Ig_M0gi45yqradA,Once Upon a Map,places_geography,511,warG7B8KZqs,Who Owns This No Man’s Land? 0 Countries Claim It 🏜️ Bir Tawil,559,1,559,1 month ago,35.3,35.3,35.3,2026-10-28T17:00:20+00:00,303
+UCVhXTV91Ig_M0gi45yqradA,Once Upon a Map,places_geography,511,Akn9Qx9XGJI,Who Really Owns Antarctica? 🇦🇶 And What Happens in 2048,51,0,51,1 month ago,44.5,30,59,,314
+UCVhXTV91Ig_M0gi45yqradA,Once Upon a Map,places_geography,511,Vw6MEBYJw_s,Top 5 Safest Countries to Hide in World War 3 🌍☢️,128,0,128,1 month ago,44.5,30,59,,368
+UCY7TP0qDPCfs9UkwfVUADLA,MYSTERY VAULT,true_crime_control,9,ar7gh_ktT8w,We saw it! the 1961 terrifying ALIENS abduction!,10,1,10,13 days ago,13.1,13.1,13.1,2026-11-19T21:06:16+00:00,652
+UCY7TP0qDPCfs9UkwfVUADLA,MYSTERY VAULT,true_crime_control,9,ZRdwb8Uhx4g,5 UNSOLVED MYSTERIES That STILL BAFFLE the World!,34,1,34,2 weeks ago,14.3,14.3,14.3,2026-11-18T15:49:26+00:00,420
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,7ZoqKu_I2MU,Why Railroads Don't Tear Down Their Old Bridges,12334,1,12K,1 day ago,1.2,1.2,1.2,2026-12-01T18:00:34+00:00,697
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,BfM-Rb2mN08,Why You Can't Take the Rocks Beside Railroad Tracks,3872,1,3.8K,3 days ago,3.2,3.2,3.2,2026-11-29T18:00:18+00:00,714
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,iD0BR6siNkM,Why Wrecked Freight Cars Sit in Fields for Months,12737,1,12K,5 days ago,5.2,5.2,5.2,2026-11-27T18:00:37+00:00,645
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,q1svZ-eSFmc,Why Amtrak Kept Running When Every US Flight Was Grounded,361,1,361,7 days ago,7.2,7.2,7.2,2026-11-25T18:00:27+00:00,538
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,tEyCeU_7vUM,Why Union Pacific Never Retired This Steam Locomotive,551,1,551,9 days ago,9.2,9.2,9.2,2026-11-23T18:00:20+00:00,626
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,3S9UoHocnt8,Why Railroad Bridges Have Extra Rails Down the Middle,180727,1,180K,11 days ago,11.2,11.2,11.2,2026-11-21T18:00:12+00:00,496
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,eAc_hw_7DDE,Why Railroads Don't Pick Up Their Old Spikes,141713,1,141K,13 days ago,13.2,13.2,13.2,2026-11-19T18:00:25+00:00,591
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,4lBIB633tA4,Why Brand-New Cars Ride in Rusty-Looking Freight Cars,118424,1,118K,2 weeks ago,15.2,15.2,15.2,2026-11-17T18:00:21+00:00,534
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,pCwDLgYj5Fc,Why Railroads Hang Their Heaviest Loads in Mid-Air,8215,1,8.2K,2 weeks ago,17.2,17.2,17.2,2026-11-15T18:00:22+00:00,532
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,wLYyQC-wUc8,Why So Many Amtrak Trains Can't Go Faster Than 79,21050,1,21K,2 weeks ago,19.2,19.2,19.2,2026-11-13T18:00:29+00:00,525
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,DO2TZhz8mhU,Why Freight Cars Roll Downhill With Nobody Aboard,1138,1,1.1K,3 weeks ago,21.2,21.2,21.2,2026-11-11T18:00:17+00:00,610
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,ea4gHnw7BPU,Why Railroads Leave Old Ties Lying by the Tracks,388151,1,388K,3 weeks ago,23.2,23.2,23.2,2026-11-09T18:00:06+00:00,562
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,ViZXj_WepkY,Railroads Doubted the Diesel. Then One Toured America,647,1,647,3 weeks ago,25.2,25.2,25.2,2026-11-07T18:00:10+00:00,537
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,-BG1pWMzadI,Why Nobody Has to Clean the Graffiti Off Freight Cars,9831,1,9.8K,3 weeks ago,27.2,27.2,27.2,2026-11-05T18:00:24+00:00,518
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,nCwZ2pXGaC4,Why Thousands of Freight Cars Sit Parked for Years,1046,1,1K,4 weeks ago,29.2,29.2,29.2,2026-11-03T18:00:11+00:00,528
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,yUyKbt61QkM,Why Amtrak Has to Wait for Freight Trains,47000,0,47K,1 month ago,44.5,30,59,,515
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,RzVrJVuCUy4,Why Some Bike Trails Are Still Legally Railroads,578,0,578,1 month ago,44.5,30,59,,515
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,Xqoft17lfAw,How Did a 6 MPH Curve Kill Nearly 100 People?,200,0,200,1 month ago,44.5,30,59,,522
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,4CdBspC9kRo,Why Is America Building a Brand-New Steam Locomotive?,24000,0,24K,1 month ago,44.5,30,59,,539
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,meVIKvh7X9E,Why Electric Freight Trains Load Without Overhead Wires,1200,0,1.2K,1 month ago,44.5,30,59,,460
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,Z50VcsVQjjo,How a Song Made a Tragedy Legendary - Casey Jones Story,528,0,528,1 month ago,44.5,30,59,,482
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,6G_dTaaRh3I,What Were the Small Wheels on the Front of Steam Locomotives For?,636,0,636,1 month ago,44.5,30,59,,483
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,GXvzX8xYmVM,Why This Freight Train Is Made of Truck Trailers,1600,0,1.6K,1 month ago,44.5,30,59,,463
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,muiy6Li9jrw,Why Railroads Leave Rails Lying in the Grass?,185000,0,185K,1 month ago,44.5,30,59,,483
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,epLRQtMH_gU,What It’s ACTUALLY Like to Work on the Railroad,977,0,977,1 month ago,44.5,30,59,,517
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,KU_11niRTWI,Why Railroads Park Thousands of Working Locomotives,4600,0,4.6K,1 month ago,44.5,30,59,,519
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,Kek5FAnKImw,Canada Built a Locomotive With No Diesel. It Hauls Coal,762,0,762,1 month ago,44.5,30,59,,509
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,fwVO1GVswRQ,Why the World's Largest Rail Yard in is the Middle of Nowehre,1200,0,1.2K,1 month ago,44.5,30,59,,503
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,YT9B4MPH2Ko,Why Wet Leaves Can Stop a Train,1100,0,1.1K,1 month ago,44.5,30,59,,492
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,2260,-EHO6K0T16M,Why CSX Is Cutting Jobs After Record Revenue,562,0,562,1 month ago,44.5,30,59,,504
+UCeE3t_OyGo8eU6ab6uoos_Q,Atlas of Ruins,archaeology_mysteries,51,JOVPVDC_pJs,ANCIENT ROME | Ruins of an Empire Across Three Continents | 4K Documentary,855,1,855,3 days ago,3.5,3.5,3.5,2026-11-29T12:30:37+00:00,14189
+UCeE3t_OyGo8eU6ab6uoos_Q,Atlas of Ruins,archaeology_mysteries,51,1hhU14aH35s,FORGOTTEN KINGDOMS | Great Empires History Almost Erased | 4K Documentary,5935,1,5.9K,6 days ago,6.5,6.5,6.5,2026-11-26T12:30:12+00:00,14216
+UCeE3t_OyGo8eU6ab6uoos_Q,Atlas of Ruins,archaeology_mysteries,51,-MTl4-yWoZs,ANCIENT MEGALITHS | Giant Stones Moved by Unknown Hands | 4K Documentary,284,1,284,10 days ago,10.5,10.5,10.5,2026-11-22T12:30:21+00:00,14223
+UCeE3t_OyGo8eU6ab6uoos_Q,Atlas of Ruins,archaeology_mysteries,51,ZDHiXF0pak0,"LOST EMPIRES OF THE AMERICAS | Maya, Aztec and Inca Cities Lost in Time | 4K Documentary",1142,1,1.1K,13 days ago,13.5,13.5,13.5,2026-11-19T12:30:08+00:00,14210
+UCeE3t_OyGo8eU6ab6uoos_Q,Atlas of Ruins,archaeology_mysteries,51,iCYHKLbUTN8,SUNKEN CITIES | Drowned Worlds Beneath the Sea | 4K Documentary,274,1,274,2 weeks ago,17.5,17.5,17.5,2026-11-15T12:30:27+00:00,14221
+UCeE3t_OyGo8eU6ab6uoos_Q,Atlas of Ruins,archaeology_mysteries,51,hSnfFReIZt8,"ANCIENT EGYPT | Temples, Tombs and Secrets of the Pharaohs | 4K Documentary",2858,1,2.8K,2 weeks ago,20.5,20.5,20.5,2026-11-12T12:30:02+00:00,14217
+UCeE3t_OyGo8eU6ab6uoos_Q,Atlas of Ruins,archaeology_mysteries,51,cLizTMSUmLk,"LOST CIVILIZATIONS | Ancient Cities Swallowed by Jungle, Sand and Sea | 4K Documentary",4021,1,4K,3 weeks ago,24.5,24.5,24.5,2026-11-08T12:30:03+00:00,14223
+UCeE3t_OyGo8eU6ab6uoos_Q,Atlas of Ruins,archaeology_mysteries,51,nUP5Th9u95A,ANCIENT MYSTERIES | Ancient Sites Science Still Can't Explain | 4K Documentary,1992,1,1.9K,3 weeks ago,27.5,27.5,27.5,2026-11-05T12:30:21+00:00,14218
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,GoObeV6sEfw,"1 Village Inside Oman, Inside the UAE: The World's Strangest Border Puzzle",4,1,4,14 hours ago,0.4,0.4,0.4,2026-12-02T14:30:22+00:00,797
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,avkRIxLfRBo,The Railway That Cut Germany Into Five Pieces,25,1,21,1 day ago,1.4,1.4,1.4,2026-12-01T14:30:39+00:00,715
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,G9zcVXlIXIU,The Golf Course Where a Bad Shot Leaves the Country,354,1,354,2 days ago,2.4,2.4,2.4,2026-11-30T14:30:19+00:00,671
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,7Phyid_GVpk,The Country That Belonged to Nobody — Neutral Moresnet,80,1,80,3 days ago,3.4,3.4,3.4,2026-11-29T14:30:05+00:00,752
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,j7EXoUxeTyc,"The Field Inside Three Borders — 162 Enclaves, Two Countries",11,1,11,4 days ago,4.4,4.4,4.4,2026-11-28T14:30:13+00:00,672
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,uooGBlRx1bY,The Restaurant That Changed Countries Without Moving,56,0,56,5 days ago,5.0,5,5,,731
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,uMfwTH-Tc_4,"One Town, Two Countries — and Crossing the Street Costs You an Hour",126,0,126,6 days ago,6.0,6,6,,694
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,OPU0SyKALjg,"Saint Martin — One Island, Two Countries, and a Border That Moved 16 Times",32,0,32,7 days ago,7.0,7,7,,730
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,xXGW5wQXbTs,Büsingen am Hochrhein — The German Village Trapped Inside Switzerland,22,0,22,8 days ago,8.0,8,8,,728
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,qcpDgq6do4A,Campione d'Italia — The Italian Town Trapped Inside Switzerland,63,0,63,9 days ago,9.0,9,9,,715
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,RnRTgWtvHCc,South Africa — The Country With Three Capitals,2,0,2,10 days ago,10.0,10,10,,754
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,oO0R6HYewZ0,Ceuta and Melilla — Spain's Two Cities in Africa,3,0,3,11 days ago,11.0,11,11,,764
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,jgaPgKbXYkA,Kaliningrad — The Piece of Russia Stranded Between Poland and Lithuania,54,0,54,12 days ago,12.0,12,12,,747
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,skhhWWox8rE,The Northwest Angle — The American Town You Can Only Reach Through Canada,6,0,6,12 days ago,12.0,12,12,,724
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,1T_eltGC1sU,Bir Tawil — The Land No Country Wants,8,0,8,2 weeks ago,17.0,14,20,,735
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,vPA0p4mq408,Why Nobody Lives in the Middle of Australia,37,0,37,2 weeks ago,17.0,14,20,,742
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,1oFiJbJcSOI,"The Volcano Island That Cost 26,000 Men | Iwo Jima 1945",18,0,18,2 weeks ago,17.0,14,20,,754
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,BIcaWQJ-TP8,The Night Enemies Sang Together | Christmas Truce 1914,25,0,25,2 weeks ago,17.0,14,20,,667
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,KF3JvNdmJkY,The British Rock With A Runway For A Border | Gibraltar,32,0,32,2 weeks ago,17.0,14,20,,729
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,fYViPijAJa0,The Spanish Town Trapped Inside France | Llívia,17,0,17,2 weeks ago,17.0,14,20,,701
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,mK1TM0iBZ2Y,The American Town You Can Only Reach Through Canada | Point Roberts,112,0,112,2 weeks ago,17.0,14,20,,679
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,fQcvnjczwXc,Why This Piece Of Russia Is Stuck Between Poland And Lithuania | Kaliningrad,40,0,40,3 weeks ago,24.0,21,27,,780
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,11fWZaHh7DI,Why This Corner Of America Is Only Reachable Through Canada | Northwest Angle,23,0,23,3 weeks ago,24.0,21,27,,784
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,YNI9BEbmXew,Why One Town Is 30 Pieces Of Two Countries | Baarle,196,0,196,3 weeks ago,24.0,21,27,,701
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,mtM_Ma0k33Q,Why Afghanistan Has a Finger Pointing at China | Wakhan,536,0,536,3 weeks ago,24.0,21,27,,781
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,17,p75jfnYFQ8s,"The Night 62 Dams Broke | Banqiao, China 1975",42,0,42,3 weeks ago,24.0,21,27,,689
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,NPhrZyc-p6I,America's Pirate Kingdom They Don't Teach You About,55000,0,55K,13 hours ago,0.0,0,0,,809
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,om50bYMBs0s,The History Of Islam In America They Don’t Teach You About,77000,0,77K,9 days ago,9.0,9,9,,855
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,2AOvV3oAwvc,The Murder America Couldn't Prosecute,95000,0,95K,2 weeks ago,17.0,14,20,,662
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,0KtZ1_OwTeg,How One Pickpocket Changed Policing Forever,576000,0,576K,3 weeks ago,24.0,21,27,,732
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,g5bTgU9EHhs,The Unhinged Ladies Who Terrorized Greedy Merchants,376000,0,376K,1 month ago,44.5,30,59,,648
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,8ljmXvI_9tk,The American Caste System They Don't Teach You About,1500000,0,1.5M,2 months ago,74.5,60,89,,1076
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,Hr9iU-7juQY,Is Everything You Learned About Him a Lie?,185000,0,185K,3 months ago,104.5,90,119,,751
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,TswgbpCndzQ,America’s White Slavery Crisis They Don’t Teach You About,315000,0,315K,4 months ago,134.5,120,149,,764
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,Uw3C_hkt8PE,How America Spun Its Native Genocide,463000,0,463K,5 months ago,164.5,150,179,,915
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,zBTiktaBECg,George Washington's Secret Weapon was Queer,200000,0,200K,5 months ago,164.5,150,179,,763
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,XAIFN2IYI7s,George Washington’s Obsession They Don’t Teach You About,1300000,0,1.3M,5 months ago,164.5,150,179,,858
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,jn6QKQclgUo,Why The Founding Fathers Were Obsessed with This Muslim Ruler,1300000,0,1.3M,7 months ago,224.5,210,239,,701
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,HCuLx5Q1uvo,The Black Deportation Scheme They Don't Teach You About,651000,0,651K,8 months ago,254.5,240,269,,1167
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,0jMb0qehajA,The (Literal) Fight for Free Speech They Don't Teach You,116000,0,116K,8 months ago,254.5,240,269,,670
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,DIPdSYJHxMU,The Other American Colonies They Don't Teach You About,546000,0,546K,9 months ago,284.5,270,299,,837
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,Yr5Hv_DuedY,The Working Class Uprising They Don't Teach You About,633000,0,633K,10 months ago,314.5,300,329,,639
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,_i5ovjNvwww,The Forgotten War They Don’t Teach You About,731000,0,731K,11 months ago,344.5,330,359,,913
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,mCnNBf9VajI,The Thanksgiving Story They Don't Teach You About,689000,0,689K,1 year ago,547.0,365,729,,661
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,L2XCbqRi6s0,The Hidden Black Society They Don’t Teach You About,1100000,0,1.1M,1 year ago,547.0,365,729,,742
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,kn1z6rwPlEQ,The Founding Father They Don't Teach You About,720000,0,720K,1 year ago,547.0,365,729,,649
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,79i9txkyi7w,The Forgotten American Plague They Don’t Teach You About,310000,0,310K,1 year ago,547.0,365,729,,763
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,bqmPuRwX2UI,The Colonial Mean Girl Who Almost Ended America,362000,0,362K,1 year ago,547.0,365,729,,720
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,cgtWakZ7ys0,The Slavery Lawsuits They Didn't Teach You In School,371000,0,371K,1 year ago,547.0,365,729,,707
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,DIKssndQDPY,Why Early America Needed This Unhinged Hero,225000,0,225K,1 year ago,547.0,365,729,,729
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,-QnKnTbFfjY,How America Decided Who Gets Water And Who Doesn’t,42000,0,42K,1 year ago,547.0,365,729,,787
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,tOEnk3K6FEE,The Toxic Dumping Scandal They Don't Teach You About,142000,0,142K,1 year ago,547.0,365,729,,920
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,FHykbH4Vy8w,The Disturbing History of America's Highways,124000,0,124K,1 year ago,547.0,365,729,,705
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,xo7Ye9PU0R4,Is Now (Finally) The Time To Make Weekends Longer?,49000,0,49K,1 year ago,547.0,365,729,,678
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,T-8EAM9ZZLA,Why Did Black Soldiers Fight for the British in the Revolutionary War?,47000,0,47K,2 years ago,912.0,730,1094,,672
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,752000,z6RP2S1TR-M,What Does it Mean to be a Federally Recognized Tribe?,271000,0,271K,2 years ago,912.0,730,1094,,958
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,kW5tWrDRJCU,Gandy Dancers: The Railroad Gangs Who Lined Track by Hand,8,1,8,11 hours ago,0.3,0.3,0.3,2026-12-02T17:00:37+00:00,1729
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,53X2UJ7zZCI,"The Rag and Bone Man: £25 a Day in 1954, £2 a Load in 1958",75,1,75,1 day ago,1.0,1.0,1.0,2026-12-02T00:00:01+00:00,1749
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,c2dKBxl9Siw,The Movie Projectionist: The 22-Minute Reel Change,24,1,24,2 days ago,2.3,2.3,2.3,2026-11-30T17:00:01+00:00,1915
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,Ba-K0XyVaC4,The Whaleman: Three Years at Sea for a Share of the Oil,34,1,34,3 days ago,3.3,3.3,3.3,2026-11-29T17:00:01+00:00,1640
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,3nC1tousFoc,"Mudlarks: Scavenging the Thames Mud for Coal, Rope and Copper",116,1,116,4 days ago,4.3,4.3,4.3,2026-11-28T17:00:15+00:00,1533
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,mQFhm_370Sc,Lowell Mill Girls: Farm Daughters Who Ran America's First Factory Town,136,1,136,5 days ago,5.3,5.3,5.3,2026-11-27T17:00:07+00:00,1609
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,b1sVEydsU-Q,The Sawmill Hand: Why Old Sawmills Were Death Traps,213,1,209,6 days ago,6.3,6.3,6.3,2026-11-26T17:00:22+00:00,1580
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,oZHCjl2bY-A,The Locomotive Fireman: Shoveling Coal Through Every Mile of the Run,113,1,113,7 days ago,7.3,7.3,7.3,2026-11-25T17:00:12+00:00,1812
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,c2WBs9EJUlQ,"Breaker Boys: 20,000 Children in Pennsylvania's Coal Breakers",129,1,129,8 days ago,8.3,8.3,8.3,2026-11-24T17:00:08+00:00,1973
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,adUU1D_sRuk,Powder Monkeys: Boys Who Ran Gunpowder in Nelson's Navy,165,1,163,9 days ago,9.3,9.3,9.3,2026-11-23T17:00:25+00:00,1424
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,tnBqiGtHFLk,"The Radium Girls: Lip, Dip, Paint and the Fight for Justice",11,1,11,10 days ago,10.3,10.3,10.3,2026-11-22T17:00:10+00:00,1403
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,o52FQ8Uiw_8,Pure Finders: Why London Tanners Paid 8 Pence for a Pail of Dog Dung,43,1,43,11 days ago,11.3,11.3,11.3,2026-11-21T17:00:24+00:00,1573
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,_sqodIzD1wI,Toshers: Hunting Treasure in London's Sewers for 6 Shillings a Day,38,1,38,12 days ago,12.3,12.3,12.3,2026-11-20T17:00:36+00:00,1447
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,A9qs2Avc3Is,Steeplejacks: 262 Feet Above Bolton for a 10 Shilling Bet,443,1,443,13 days ago,13.3,13.3,13.3,2026-11-19T17:00:29+00:00,1373
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,TmhcornbxB8,The Newsboy: One Cent Papers and a City of Sellers,9,1,9,2 weeks ago,14.3,14.3,14.3,2026-11-18T17:00:02+00:00,1928
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,aG7uOx3IXpQ,The Lector: Paid to Read Aloud to Cigar Rollers,13,0,13,2 weeks ago,17.0,14,20,,1890
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,f9UNh9IhL9U,The Elevator Operator: The Job Killed by a Button,21,0,21,2 weeks ago,17.0,14,20,,1938
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,OV9GZqCFCwo,The Telegraph Operator: The First Job at the Speed of Light,65,0,65,2 weeks ago,17.0,14,20,,2026
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,qgdEJLb4DHY,High Climbers: Loggers Who Topped 200-Foot Trees Without Harnesses,1300,0,1.3K,2 weeks ago,17.0,14,20,,1716
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,0bEKnIlefmw,The Bleach Packer: The Chemical Job That Wrecked Victorian Lungs,374,0,374,2 weeks ago,17.0,14,20,,1223
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,BGR_v6tQAg0,Leech Gatherers: Paid to Stand in Ponds as Prices Soared,10,0,10,2 weeks ago,17.0,14,20,,736
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,TPO5fZkrGTo,The Match Girls: Phossy Jaw and the 1888 Strike,30,0,30,3 weeks ago,24.0,21,27,,900
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,6QiIzGpnemw,Costermongers: The Street Traders and Criers of Victorian London,48,0,48,3 weeks ago,24.0,21,27,,987
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,r05fFHqY8H4,The Railroad Brakeman: 415 Railroad Employees Killed in 1891,176,0,176,3 weeks ago,24.0,21,27,,2190
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,km2beY8t4lg,The Milkman: How a Daily Doorstep Job Vanished,113,0,113,3 weeks ago,24.0,21,27,,2024
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,sUQvIy2B62w,Rat Catchers of Victorian London: Jack Black and the Royal Claim,73,0,73,3 weeks ago,24.0,21,27,,1904
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,g17kcMYJd54,Pinsetters: The Boys Who Reset Bowling Pins by Hand,144,0,144,3 weeks ago,24.0,21,27,,1645
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,BYDVp0pXxwo,Climbing Boys: The Brutal Truth About Victorian Chimney Sweeps,210,0,210,3 weeks ago,24.0,21,27,,2176
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,ffWIYJNPoCg,The Night Watchman: Walking the Dark City Before Police and Alarms,59,0,59,4 weeks ago,31.0,28,34,,2060
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,16,_UncgYeQWRc,Human Computers: The Women Who Did the Math Before Machines,51,0,51,4 weeks ago,31.0,28,34,,2419
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,fodBgWvncvc,"LADAKH: The Hidden World Above 4,500 Meters | Cold Desert Mystery",1081,1,1K,1 day ago,1.4,1.4,1.4,2026-12-01T13:40:09+00:00,902
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,nAqnGu3yvH0,Deep Sea Creatures That Will Haunt Your Sleep | Still Unexplored,2370,1,2.3K,11 days ago,11.4,11.4,11.4,2026-11-21T13:49:02+00:00,1004
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,twPW0m7P4dI,Arctic Ocean: The Hidden Abyss Beneath the Ice,6724,1,6.7K,3 weeks ago,26.5,26.5,26.5,2026-11-06T11:33:15+00:00,1841
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,yNgFicxeaQk,CONGO RAINFOREST : The World's Last Hidden Wilderness,13665,1,13K,1 month ago,59.5,59.5,59.5,2026-10-04T12:30:06+00:00,987
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,vjJ7nFqC1IY,"KERALA: God's Own Country — The Complete Story | Backwaters, History, Culture & The Kerala Model",211813,1,211K,2 months ago,72.5,72.5,72.5,2026-09-21T12:45:47+00:00,1386
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,wPHpoRK6LBg,HIMALAYA: The Roof of the World — Full Documentary,378087,1,378K,3 months ago,91.5,91.5,91.5,2026-09-02T12:20:08+00:00,1007
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,mrXDXwoaqmQ,Congo River: The World's Deepest and Most Mysterious River | Secrets of Africa Explained,588074,1,588K,3 months ago,119.4,119.4,119.4,2026-08-05T13:36:09+00:00,1108
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,eJdmWxh8w_o,Southern Ocean: Earth's Biggest Secret Hiding at the Bottom of the World,625551,1,625K,4 months ago,142.5,142.5,142.5,2026-07-13T12:08:26+00:00,962
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,7Ps48fvQreo,Antarctica: The Hidden World Beneath the Ice ❄️🌍,369528,1,369K,5 months ago,166.4,166.4,166.4,2026-06-19T13:25:08+00:00,1734
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,TrCRdImXXdM,NILE RIVER The World's Most Mysterious And Dangerous River ,1423331,1,1.4M,6 months ago,183.5,183.5,183.5,2026-06-02T11:00:19+00:00,1056
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,87pyW_BlC5M,Dark Mystery of AMAZON Rainforest [documentary in Hindi],198110,1,198K,6 months ago,204.5,204.5,204.5,2026-05-12T11:31:29+00:00,1084
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,8I7AkOm-zTk,The Terrifying Truth of the Pacific Ocean 😨 | 95% of It Is Still Unexplored,690024,1,690K,7 months ago,216.4,216.4,216.4,2026-04-30T13:15:00+00:00,1988
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,7SUndf7ZkKA,Gujarat Earthquake: The disaster that changed thousands of lives,7941,1,7.9K,7 months ago,231.5,231.5,231.5,2026-04-15T12:00:15+00:00,317
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,qtm1mxY5f9I,इस देश में कभी रात ही नहीं होती  24 घंटे सिर्फ दिन ही दिन रहता है || जहां सूरज कभी डूबता ही नहीं!,2808,1,2.8K,7 months ago,238.4,238.4,238.4,2026-04-08T13:31:04+00:00,367
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,N6fmx5Mrx3U,Kya Wormhole se Time Travel Possible Hai 🤔,1392,1,1.3K,8 months ago,246.5,246.5,246.5,2026-03-31T12:45:01+00:00,303
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,VK_rSfZVY0I,Sahara Desert: Extreme Heat Explained 🥵 ,7700,0,7.7K,8 months ago,254.5,240,269,,531
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,I0yOKn5arS0,"Indian Ocean: Trade, Mystery & Power ",1000000,0,1M,8 months ago,254.5,240,269,,408
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,h0xWnBpeu6Y,"Amazon River: The Biggest River, the Biggest Danger? || Amazon River: Life, Danger and Future",343000,0,343K,9 months ago,284.5,270,299,,428
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,4cGxiv9cznc,Vasco-da-Gama se azaadi tak: Bharat ki sabse dardnaak kahani 🇮🇳,6200,0,6.2K,10 months ago,314.5,300,329,,421
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,LQ-EMRpSvHU,“भविष्य में Earth कैसी होगी? | धरती का अंत और इंसान की आख़िरी कहानी”,3200,0,3.2K,10 months ago,314.5,300,329,,269
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,evcb-Ts2JCA,Are We Alone in the Universe? | The Full Truth from Roswell to Alien Contact,2000,0,2K,11 months ago,344.5,330,359,,381
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,UU_K6rYFFvU,"अटलांटिक महासागर कितना विशाल है? चौंकाने वाले तथ्य | अटलांटिक महासागर | रहस्य, इतिहास और विज्ञान",1000000,0,1M,11 months ago,344.5,330,359,,422
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,i1kNgIIEXPE,PART 3 |डायनासोर का अंत और इंसानों की उत्पत्ति कैसे हुई | पृथ्वी में जीवन की शुरुवात कैसे हुई थी ? ,1300,0,1.3K,11 months ago,344.5,330,359,,385
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,eHEySLi_mL8,APRT 2 शुरुआत: पृथ्वी कैसे बनी और जीवन कैसे आया ? How the Earth was formed and how life came about,653,0,653,11 months ago,344.5,330,359,,326
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,DT0q8m66h4Y,"जब कुछ भी नहीं था तब कैसे हुआ Big Bang और कैसे जन्म लिया सूरज, ग्रहों और पूरे Solar System ने?",1000,0,1K,11 months ago,344.5,330,359,,274
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,20300,t2i5Bih1jXg,Time Travel सच में possible है? Relativity बताती है जवाब!,1400,0,1.4K,11 months ago,344.5,330,359,,185
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,RA9i_nAr3vY,Threading the Needle on Cleveland’s Cuyahoga River,310,1,310,6 days ago,6.2,6.2,6.2,2026-11-26T19:36:52+00:00,54
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,B8X5g6FLKPg,Mesabi Miner and Saginaw on the St. Marys River,145,1,145,8 days ago,8.2,8.2,8.2,2026-11-24T20:19:43+00:00,56
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,JmKdQxgiGOo,750 Feet Below Lake Superior | The Wreck of the Henry Steinbrenner,183,1,183,11 days ago,11.2,11.2,11.2,2026-11-21T18:23:42+00:00,90
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,EYtaiGo6wzA,At the Edmund Fitzgerald Wreck Site with John U. Bacon,1575,1,1.5K,2 weeks ago,19.2,19.2,19.2,2026-11-13T18:14:55+00:00,117
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,PZSKJdrakw8,The Edmund Fitzgerald & The Inland Seas (Trailer),899,1,899,3 weeks ago,26.0,26.0,26.0,2026-11-06T23:15:31+00:00,161
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,xTOXGK4DKwI,The Edmund Fitzgerald & The Inland Seas – Full PBS Documentary,100960,1,100K,3 weeks ago,26.2,26.2,26.2,2026-11-06T18:01:32+00:00,6842
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,EZKE62R1n50,"Duluth, Minnesota: Gateway to Lake Superior | Culture Quest",10920,1,10K,8 months ago,260.2,260.2,260.2,2026-03-17T19:26:58+00:00,3467
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,gZg2o4kifgQ,DULUTH | City by the Inland Sea,209,0,209,8 months ago,254.5,240,269,,168
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,wuBlAJdlkw0,ICELAND: A Culture Shaped by the Land | Full Episode | Culture Quest,20000,0,20K,8 months ago,254.5,240,269,,3480
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,q_8c8y8Veuk,ICELAND: A Culture Shaped by the Land | Culture Quest | episode preview,86,0,86,9 months ago,284.5,270,299,,202
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,67Yp9Kzh4K4,"Nevada Road Trip: Art, Artisans & the Wild West | Culture Quest",11000,0,11K,9 months ago,284.5,270,299,,3482
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,DMTksPsShok,Nevada Road Trip Trailer | Culture Quest,1200,0,1.2K,9 months ago,284.5,270,299,,125
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,XuBPwnkMPtI,"Broome, Western Australia | Pearling & Indigenous Culture on the Kimberley Coast",33000,0,33K,9 months ago,284.5,270,299,,3506
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,X_2soJRmUu8,"Broome, Western Australia | Culture Quest Season 2 Trailer",221,0,221,9 months ago,284.5,270,299,,125
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,dSPwRvih17A,Culture Quest Season 2 | Official Trailer | Emmy-Winning PBS Travel Series,501,0,501,9 months ago,284.5,270,299,,188
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,JaAQmNds0pE,Beautiful Viking ship Polaris leaving Duluth port our onto Lake Superior,7600,0,7.6K,1 year ago,547.0,365,729,,57
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,2NshZzd4DVI,"Incredible High School Rodeo practice below mountains in Elko, NV",293,0,293,1 year ago,547.0,365,729,,58
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,DGeTH4gbeZ8,Stunning Sunset,87,0,87,1 year ago,547.0,365,729,,30
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,3oGDXxU6tc4,Epic 2024 at Culture Quest,35000,0,35K,1 year ago,547.0,365,729,,192
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,FjSVEio9HhA,Riding up iconic lift bridge with ship going underneath,1200,0,1.2K,1 year ago,547.0,365,729,,91
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,Q5a1ihipWbk,"Awesome tiny helicopter ride with no doors, Western Australia",29000,0,29K,1 year ago,547.0,365,729,,116
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,KlCL_4EilFk,Giant ship on Lake Superior threading the needle as it comes into port!,2300,0,2.3K,2 years ago,912.0,730,1094,,52
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,MA_WQX_gZzY,"Asgeir: ""A Dreaming Child,"" at Harpa Concert Hall, Reykjavik",6300,0,6.3K,2 years ago,912.0,730,1094,,200
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,w9L2GKeRAj8,"Brooding sunrise over Lake Superior, Duluth MN",109,0,109,2 years ago,912.0,730,1094,,39
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,08POIPwb9ig,"Stunning remote beach, Western Australia",47,0,47,2 years ago,912.0,730,1094,,52
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,thKtuVBV5xE,Incredible meal in Iceland!,42,0,42,2 years ago,912.0,730,1094,,39
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,LL8vQs4onsU,Incredible tides in Northwestern Australia,173,0,173,2 years ago,912.0,730,1094,,34
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,WKsX3c6EkCk,"Incredible view from top of glacier covered volcano, Iceland",253,0,253,2 years ago,912.0,730,1094,,65
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,P6xM8zHQS1k,Beautiful flight in 4 seater plane up coast of Western Australia.,44,0,44,2 years ago,912.0,730,1094,,57
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,15000,e9NohrsbXnU,Inspiring story from Ukraine war,60,0,60,2 years ago,912.0,730,1094,,90
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,Z7M0XpQUMcU,Abbacadabra music video 2003,31,1,31,2 weeks ago,15.0,15.0,15.0,2026-11-18T00:10:33+00:00,289
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,Xf9hhsIhAdg,Apollo Astronauts Tribute Documentary 2001,2,1,2,2 weeks ago,15.0,15.0,15.0,2026-11-18T00:08:09+00:00,823
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,mS7-gkz8w-k,Reno Sparks Gospel Mission 1999,2,1,2,2 weeks ago,15.0,15.0,15.0,2026-11-18T00:05:45+00:00,707
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,2UikaABaN7A,First Baptist Church of Reno - Generations Building Together 2005,0,1,0,2 weeks ago,15.0,15.0,15.0,2026-11-18T00:01:29+00:00,643
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,d8aTDHwdbH4,Via Dolorosa music video 2005,0,1,0,2 weeks ago,15.0,15.0,15.0,2026-11-18T00:00:14+00:00,301
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,e7cVk2JxY9Q,Sing We Now of Christmas 2003,21,1,21,2 weeks ago,15.0,15.0,15.0,2026-11-17T23:51:44+00:00,3980
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,Ua4KswjVD_Q,Nic at Night 2005,26,1,26,2 weeks ago,16.8,16.8,16.8,2026-11-16T04:28:09+00:00,3845
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,9tRUChOh26w,Acorns to Oaks 2004,37,1,37,2 weeks ago,16.9,16.9,16.9,2026-11-16T03:07:30+00:00,2444
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,hxO11b-ZAH0,When Love Came Down 2002,3,1,3,2 weeks ago,16.9,16.9,16.9,2026-11-16T01:37:24+00:00,3577
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,vv1fqaHlJOw,Welcome to Our World 2000,12,1,12,2 weeks ago,16.9,16.9,16.9,2026-11-16T01:33:34+00:00,3924
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,RfTlnQBH6nM,GT & The Halo Express 1995,67,1,67,2 weeks ago,16.9,16.9,16.9,2026-11-16T01:24:36+00:00,3207
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,MHvLIOtGtnY,From Heaven's Throne 1993,7,1,7,2 weeks ago,17.9,17.9,17.9,2026-11-15T02:21:04+00:00,2670
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,wIstew1jDrQ,The Great Late Potentate - December 1990,76,1,76,2 weeks ago,17.9,17.9,17.9,2026-11-15T01:38:48+00:00,2155
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,KY1RH64dGs8,Silver Bells 2006,16,1,16,2 weeks ago,18.0,18.0,18.0,2026-11-15T00:35:12+00:00,241
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,BL_s37vHaZE,Christmas Time Is Here 2006,52,1,52,2 weeks ago,18.0,18.0,18.0,2026-11-15T00:34:22+00:00,229
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,SWk9f59WYXc,Fire of Hope 2005 Reno Christian Fellowship,71,0,71,1 month ago,44.5,30,59,,4041
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,bHbXo17E-Bs,Who Am I   Casting Crowns,24,0,24,2 months ago,74.5,60,89,,291
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,YyxVyvU3Hls,"I Am Nevada, by Lee Greenwood",4,0,4,2 months ago,74.5,60,89,,221
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,nEZiCA6jo34,Family Picnic July 1995,57,0,57,2 months ago,74.5,60,89,,1798
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,MxW0YV04qjc,Learning About Light with Aiden,10,0,10,3 years ago,1277.0,1095,1459,,264
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,huPCJ65o7Ag,Aiden’s Clay Classroom #1,23,0,23,3 years ago,1277.0,1095,1459,,564
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,K-egYnamdaI,"Andy & Sally Crank Wedding, July 16, 1994",111,0,111,5 years ago,2007.0,1825,2189,,3787
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,plFeCxfqJy8,"Ana & Sally Interview November 18, 1999",18,0,18,5 years ago,2007.0,1825,2189,,155
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,xsCcv9E5vzo,Grandkids in Wednesday's Child Public Service Promo 1998,52,0,52,5 years ago,2007.0,1825,2189,,1294
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,lG1Kd9aeAVQ,"Noah & Wesley Crank December 25, 2000",27,0,27,5 years ago,2007.0,1825,2189,,763
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,1MUhTTiwljM,O'Brien Middle School 1995,702,0,702,5 years ago,2007.0,1825,2189,,54
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,84Iwx6q-F_k,Zack Cribb & Quilt Story 2001,6,0,6,5 years ago,2007.0,1825,2189,,132
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,qwvfo6NE9PU,Zack Cribb Story 2001,17,0,17,5 years ago,2007.0,1825,2189,,1126
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,2aEOp9onBEM,"John & Ana Cribb Wedding - July 30, 1988",150,0,150,5 years ago,2007.0,1825,2189,,4000
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,5,rUFpAwN240k,Ted & Lillian Hosfeldt 50th Anniversary,13,0,13,5 years ago,2007.0,1825,2189,,462
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,kP2TT6D2ucE,Incredible Afghan Mechanic! 3 Old Scrap Pieces Turned into a Powerful New Gear with Old Machines!,10087,1,10K,19 hours ago,0.6,0.6,0.6,2026-12-02T09:32:26+00:00,2204
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,4FxIG1j54K0,Wow! Afghan Mechanic Turns a Thick Iron Plate into a Brand-New Giant Gear Using Old Machines!,4037,1,4K,2 days ago,2.6,2.6,2.6,2026-11-30T09:29:26+00:00,2147
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,4kz3_kR_tr0,How Skilled Mechanic Turns a Small Shaft Block into a Perfect Zero Meter Gear Using Old Machines!,4079,1,4K,3 days ago,3.6,3.6,3.6,2026-11-29T09:34:57+00:00,2428
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,SshzzFkiDCA,How a Tons of Iron Block Became a Perfect Zero Meter Ferrari Gear! Incredible Mechanical Skills!,30768,1,30K,4 days ago,4.6,4.6,4.6,2026-11-28T09:39:18+00:00,2621
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,RYGtt4jG-mY,Unbelievable Gear Making Process | Skilled Afghan Mechanic Builds a Massive Gear!,7310,1,7.3K,6 days ago,6.6,6.6,6.6,2026-11-26T10:44:58+00:00,2816
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,EKqCoTTmpbo,The Mechanical Skills! Transforming One Thick Rusty Steel Shaft into Three Perfect Zero Meter Gears!,4959,1,4.9K,8 days ago,8.6,8.6,8.6,2026-11-24T10:19:28+00:00,2017
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,2uUSFaYAt5E,From Scrap Pipe to Brand-New Gear! Restoring a Completely Worn-Out Internal Ring Gear with NewTeeth!,6246,1,6.2K,9 days ago,9.6,9.6,9.6,2026-11-23T09:30:37+00:00,2184
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,7TJxlT8Zr0s,Incredible Mechanical Skills! Turning a Massive Steel Shaft into a Giant Gear Using Old Machines!,5506,1,5.5K,10 days ago,10.6,10.6,10.6,2026-11-22T09:35:53+00:00,3288
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,_BJQ68DMpQ4,Amazing Old Workshop Skills! Manufacturing a Perfect Mold Component from a Rusty Steel Shaft!,19278,1,19K,11 days ago,11.6,11.6,11.6,2026-11-21T09:30:06+00:00,2059
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,eeMV1_jLFAs,How We Turned a Thick Round Steel Plate into a Giant Brand-New Zero Meter Gear Using Old Machines!,4520,1,4.5K,13 days ago,13.6,13.6,13.6,2026-11-19T09:52:51+00:00,1994
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,65--C7I6nus,Amazing Workshop Skills! Bringing a Broken Giant Gear Back to Life with Scrap Pipe!,6939,1,6.9K,2 weeks ago,14.6,14.6,14.6,2026-11-18T09:45:59+00:00,2541
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,7cHZqN-cenQ,50 Years Old Machines Still Make Magic! Manufacturing Two Brand-New Gears with Incredible Skills!,5395,1,5.3K,2 weeks ago,15.6,15.6,15.6,2026-11-17T09:32:47+00:00,2081
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,iNhKJMX7cSA,Amazing Brass Biscuit Roller Restoration! Old Scrap to Brand-New with CNC Design!,1238,1,1.2K,2 weeks ago,16.7,16.7,16.7,2026-11-16T07:35:52+00:00,4506
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,xOYFQFsUhd0,A Skilled Mechanic Restores a Giant Gear by Adding Scrap Pipe to Damaged Teeth!,5914,1,5.9K,2 weeks ago,17.6,17.6,17.6,2026-11-15T08:36:19+00:00,2088
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,XHXyAgNCQIo,Impossible Spiral Bevel Gear Making! Skilled Mechanic Creates a New Gear from Thick Steel Plate!,5414,1,5.4K,2 weeks ago,19.5,19.5,19.5,2026-11-13T11:04:30+00:00,2415
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,L3VIfXhRals,Extreme Machining of Spiral Bevel Gear with Angled Teeth! The Most Dangerous Gear Cutting Ever!,3800,0,3.8K,2 weeks ago,17.0,14,20,,2131
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,wuzcMV7DB-M,How a Skilled Mechanic Transforms a Thick Steel Plate into a Brand-New Gear!,7900,0,7.9K,3 weeks ago,24.0,21,27,,1694
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,tlZcS8MUxlY,Amazing Gear Making! Skilled Mechanic Turns a Massive Solid Steel Block into a Giant Brand-New Gear!,5500,0,5.5K,3 weeks ago,24.0,21,27,,3767
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,zPLRwi6azr4,Incredible Gear Making Process! Skilled Mechanic Creates a Massive Brand-New Gear on an Old Lathe,6700,0,6.7K,3 weeks ago,24.0,21,27,,2165
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,-5e1eLtuDFo,Skilled Mechanic Makes a Brand-New Pinion Gear from a Heavy Rusty 2-Foot Steel Shaft!,4200,0,4.2K,3 weeks ago,24.0,21,27,,3670
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,Dwx42xGCOqc,A Skilled Mechanic Creates a Brand-New Modern Chuck Nut from a Massive Solid Steel Block!,8400,0,8.4K,3 weeks ago,24.0,21,27,,3253
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,DGmDBFtrTvM,Amazing World of Old Machines! A Massive 100KG Steel Shaft Becomes a Giant New Gear,6100,0,6.1K,3 weeks ago,24.0,21,27,,2531
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,UenQZu1U-jY,Amazing Brass Biscuit Roller Restoration! Removing Old Designs and Creating New Patterns with CNC,11000,0,11K,4 weeks ago,31.0,28,34,,2815
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,gur_TSGVIeQ,Amazing Gear Making! Turning a Massive Round Steel Plate into a Giant Zero Meter Gear,8100,0,8.1K,4 weeks ago,31.0,28,34,,3327
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,ZXezd29bXw0,Incredible Bulldozer Gear Restoration! Replacing 3 Broken Planetary Gears with Brand-New Gears,6100,0,6.1K,1 month ago,44.5,30,59,,3764
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,FD8N8T6guwI,A Skilled Mechanic Rebuilt a Giant Gear Using Scrap Steel Pipe to Replace Broken Teeth,68000,0,68K,1 month ago,44.5,30,59,,2539
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,fWGJ6_aK1HA,From a Massive Steel Plate to a Powerful New Gear! Incredible Gas Cutting and Gear Manufacturing,14000,0,14K,1 month ago,44.5,30,59,,3781
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,HaJcovv7AgI,Amazing Gear Making! Turning a Heavy Steel Shaft into a Zero Meter Double Helical Gear,11000,0,11K,1 month ago,44.5,30,59,,3566
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,gF3B0T9RUSQ,Amazing Gear Making! Turning a Round Steel Plate into a Powerful Gear,53000,0,53K,1 month ago,44.5,30,59,,5609
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,8740,nG6udZrYMLY,How a Massive Gear Is Made! Iron Casting and Gear Manufacturing Process,7600,0,7.6K,1 month ago,44.5,30,59,,2946
+UCrd17h_U5zbWQdRU7j6EqnQ,Document of Past,old_trades_machines,1,IvRtRl1uUmw,From Steam Engines to Modern High-Speed Trains | History of Trains ,11,1,11,4 days ago,4.4,4.4,4.4,2026-11-28T14:00:09+00:00,781
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,FRWBN8ZYQfs,What Really Happened to Every Company Jeff Bezos Bought Outside Amazon?,167,1,167,7 days ago,7.3,7.3,7.3,2026-11-25T17:00:06+00:00,1735
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,s328ZH6GZn0,What Really Happened to Every Car Brand General Motors Killed?,1158,1,1.1K,8 days ago,8.3,8.3,8.3,2026-11-24T17:00:05+00:00,1823
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,grARuQwT1hc,What Really Happened to Every Business Mark Cuban Invested In on Shark Tank?,6115,1,6.1K,9 days ago,9.3,9.3,9.3,2026-11-23T17:00:37+00:00,1865
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,V6bOjwVdZ64,What Really Happened to Every Major Building Rockefeller Built?,69,1,69,10 days ago,10.3,10.3,10.3,2026-11-22T17:00:28+00:00,1754
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,2Qj_isEkLXw,What Really Happened to Every Mansion the Vanderbilt Family Built?,715,1,715,11 days ago,11.3,11.3,11.3,2026-11-21T17:00:27+00:00,1761
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,Z8bgcVNIZwo,What Really Happened to Every Theme Park Walt Disney Dreamed Of?,86,1,86,12 days ago,12.3,12.3,12.3,2026-11-20T17:00:06+00:00,1733
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,K2P8elGa0RQ,What Really Happened to Every Product Amazon Tried to Sell Under Its Own Name?,92,1,92,13 days ago,13.3,13.3,13.3,2026-11-19T17:00:16+00:00,1771
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,TfSciqOkOHg,What Really Happened to Every Company Elon Musk Founded?,496,1,496,2 weeks ago,14.3,14.3,14.3,2026-11-18T17:00:15+00:00,1831
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,e55Bk6F99DY,What Really Happened to Every Business Richard Branson Put His Name On?,130,1,130,2 weeks ago,15.3,15.3,15.3,2026-11-17T17:18:19+00:00,1747
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,20,yS6eDqfGSe8,showing my restful feet under soft daylight on a peaceful afternoon,77,1,77,4 weeks ago,28.4,28.4,28.4,2026-11-04T14:58:44+00:00,183
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,d7ebgM74lAM,Triton Bay: The Last Blue Paradise | FD Ocean,2186,1,2.1K,15 hours ago,0.5,0.5,0.5,2026-12-02T12:59:48+00:00,3070
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,dp3ZUByMv6g,Indonesia’s Bali: Wild Blue Paradise | FD Ocean,23822,1,23K,7 days ago,7.5,7.5,7.5,2026-11-25T12:59:50+00:00,3041
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,kV8JipCZHsc,Orcas: The Dirty Business with the Killer Whales | FD Ocean,1202,1,1.2K,10 days ago,10.5,10.5,10.5,2026-11-22T12:59:49+00:00,4992
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,qDytz8Unrck,Flores: The Wild Waters of the Banda Sea | FD Ocean,18998,1,18K,2 weeks ago,14.5,14.5,14.5,2026-11-18T12:59:53+00:00,3021
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,sQIlIjO7CPw,Komodo: The Dragon Reef | Into the Blue | FD Ocean,4659,1,4.6K,3 weeks ago,21.5,21.5,21.5,2026-11-11T12:59:48+00:00,3004
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,sx9taL-_hIc,Titans of the Sea: The Extraordinary World of Sperm Whales | FD Ocean,38995,1,38K,3 weeks ago,24.5,24.5,24.5,2026-11-08T12:59:58+00:00,3013
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,2REZP4fnLx8,Into Indonesia’s Wild Blue: Raja Ampat | Into the Blue | FD Ocean,61879,1,61K,4 weeks ago,28.5,28.5,28.5,2026-11-04T12:59:52+00:00,3011
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,kTScWrajck0,Sharks: The Ocean's Most Feared | FD Ocean,4613,1,4.6K,1 month ago,31.5,31.5,31.5,2026-11-01T12:59:51+00:00,2973
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,aiFkoyqekPQ,Indonesia’s Forgotten Islands: The Last Marine Paradise | Into The Blue | FD Ocean,67912,1,67K,1 month ago,35.5,35.5,35.5,2026-10-28T12:59:48+00:00,3010
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,IYMQOVCdE_s,Wild Oceans: Creatures of the Deep | FD Ocean,26564,1,26K,1 month ago,38.5,38.5,38.5,2026-10-25T12:59:54+00:00,3666
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,NZZ-ArAHDsQ,Wonder Shore: Africa’s Most Spectacular Coastline | FD Ocean,12985,1,12K,1 month ago,45.5,45.5,45.5,2026-10-18T11:59:47+00:00,3112
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,NiVEembujsc,Africa’s Wildest Coast: Life At The Sweeping Edge | FD Ocean,12000,0,12K,1 month ago,44.5,30,59,,3122
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,1gfuN7FR-T0,The Golden Forest: Africa’s Underwater Wilderness | FD Ocean,21000,0,21K,1 month ago,44.5,30,59,,3121
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,11XvXQld0LY,Banks Peninsula: New Zealand’s Wildest Outpost | FD Ocean,18000,0,18K,2 months ago,74.5,60,89,,2672
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,np1EkOO7w5Y,White Island: New Zealand’s Volcano of Life | FD Ocean,57000,0,57K,2 months ago,74.5,60,89,,2673
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,1pwGQFgW2d8,Chatham Islands: New Zealand’s Great White Paradise | FD Ocean,40000,0,40K,2 months ago,74.5,60,89,,2673
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,HJwht4XO-ik,Aquarium: An Aquatic Life - Return of the Sharks | FD Ocean,1100,0,1.1K,2 months ago,74.5,60,89,,3122
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,Zx4ma-aV2RI,Fiordland: New Zealand’s Mysterious Shadowlands | FD Ocean,24000,0,24K,2 months ago,74.5,60,89,,2677
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,46PjsS0Vj0k,Aquarium: An Aquatic Life - Turtle Tales | FD Ocean,2000,0,2K,3 months ago,104.5,90,119,,3121
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,QyLcB7EdZBI,Kermadec Islands: New Zealand’s Volcanic Ocean Oasis | FD Ocean,22000,0,22K,3 months ago,104.5,90,119,,2662
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,18500,W33hQ5RvX04,Cape Town’s Penguin Sanctuary | Aquarium: An Aquatic Life | FD Ocean,529,0,529,3 months ago,104.5,90,119,,3121
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,aW-ldKPks1M,5 #Archaeology Discoveries That Rewrote History,45000,0,45K,10 days ago,10.0,10,10,,1801
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,jAdjlJGxHAI,What Did #Archaeology #Discover in October 2026?,210000,0,210K,3 weeks ago,24.0,21,27,,2656
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,oqnhwyN4gx4,Is Queen Nefertiti Hiding Inside King Tut’s Tomb? Archaeologist Explains The New Evidence,450000,0,450K,1 month ago,44.5,30,59,,1516
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,P9TND8s0QOg,What Did Archaeologists Find in September 2026?,182000,0,182K,1 month ago,44.5,30,59,,1790
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,RCv52yPr6bo,Come With Me As I Excavate a Roman Villa,21000,0,21K,2 months ago,74.5,60,89,,1446
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,YGUoJy_SRr0,Latest #Archaeology #Discoveries: August 2026,160000,0,160K,2 months ago,74.5,60,89,,2014
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,1zgcZxw-RTk,"Could We Have Misidentified Ithaca for 2,000 Years?",70000,0,70K,3 months ago,104.5,90,119,,2061
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,xT8m2Qpm6LE,What Did Archaeologists #Discover in July 2026?,171000,0,171K,3 months ago,104.5,90,119,,2948
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,BTQC84e_iRg,10 #Archaeology #Discoveries Connected to the Iliad and the Odyssey,76000,0,76K,4 months ago,134.5,120,149,,1560
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,_956eLlCQjs,What Did Archaeologists Find in June 2026?,398000,0,398K,4 months ago,134.5,120,149,,2754
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,uEyiMGXTJdw,The Most #Famous Cats in #History,11000,0,11K,5 months ago,164.5,150,179,,1213
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,7njA-VNiBao,10 #Archaeology #Discoveries made in May 2026 #artifacts,80000,0,80K,5 months ago,164.5,150,179,,2528
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,FsyW74E-8lQ,10 Discoveries That Rewrote Chinese History in 2025,68000,0,68K,6 months ago,194.5,180,209,,1387
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,CvnJ8IBAUYQ,Amazing #Archaeology Discoveries from April 2026,58000,0,58K,6 months ago,194.5,180,209,,2008
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,VURY_oJrbek,6 Ancient Artefacts That #Archaeology Can't Explain,86000,0,86K,7 months ago,224.5,210,239,,1378
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,8yyMB86zOX4,Latest #Archaeology Discoveries: March 2026,290000,0,290K,7 months ago,224.5,210,239,,1975
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,bU2NWOkGUBQ,Real Archaeology vs Giant Conspiracy Theories,24000,0,24K,8 months ago,254.5,240,269,,946
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,iENyEGirLJU,What Happened to Cleopatra's Children After She Died?,18000,0,18K,8 months ago,254.5,240,269,,1541
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,x6gABfuLKeg,Archaeology Discoveries in February 2026: Zapotec Tomb | Gold Treasure | Predynastic Drill,98000,0,98K,9 months ago,284.5,270,299,,2810
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,C0qR0wXVo68,5 Ancient Lost Cities Archaeologists Are Trying To Find,89000,0,89K,9 months ago,284.5,270,299,,1387
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,wgSzojq4yx4,New Archaeology Discoveries: December 2025,18000,0,18K,9 months ago,284.5,270,299,,2643
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,KdIKgrVV4_I,Latest Archaeology Discoveries in January 2026,82000,0,82K,10 months ago,314.5,300,329,,2234
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,8NyNAP-mJBc,20 BEST Archaeology Discoveries in 2025,85000,0,85K,10 months ago,314.5,300,329,,2122
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,JmR1vQhRkBk,New Archaeology Discoveries – November 2025,40000,0,40K,11 months ago,344.5,330,359,,2140
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,I5zjGeMTrG4,5 Ancient Mysteries Archaeologists Are Trying to Solve,347000,0,347K,11 months ago,344.5,330,359,,1268
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,3GBb_sw3WnI,5 Ancient Feast Sites Archaeologists Have Found,4500,0,4.5K,1 year ago,547.0,365,729,,1124
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,v2ENTQPIJPU,New Archaeology Discoveries in October 2025,80000,0,80K,1 year ago,547.0,365,729,,3021
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,PI5t1iLUdgI,The Gruesome Truth About Vampire Burials,5100,0,5.1K,1 year ago,547.0,365,729,,1252
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,U9luNbaM004,Latest Archaeology Discoveries – September 2025,87000,0,87K,1 year ago,547.0,365,729,,2841
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,109000,xDHJCS94mkg,The Hunt for Queen Cleopatra's Lost Tomb,48000,0,48K,1 year ago,547.0,365,729,,1332
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,_exb7o2Pqqk,The Day India Was Cut In Two - Mountbatten's 10-Week Partition 1947,154,1,154,16 hours ago,0.5,0.5,0.5,2026-12-02T12:00:11+00:00,2913
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,wgCNkI5NQAk,"Sutton Hoo, Lindisfarne Gospels & Offa's Dyke - Britain After Rome",531,1,531,1 day ago,1.5,1.5,1.5,2026-12-01T12:00:16+00:00,1847
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,-8Ecx5mSAfw,"Inside RAF Cranwell: Whittle's Desk, T.E. Lawrence Proof, Dowding's Plea",478,1,478,2 days ago,2.5,2.5,2.5,2026-11-30T12:00:08+00:00,987
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,50fjMst5Rw8,How a 24-Day Trial Made Hitler Famous - From Putsch to Power,479,1,479,3 days ago,3.5,3.5,3.5,2026-11-29T12:00:14+00:00,2871
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,F4WHtXACC6o,El Alamein to Tunis: How Montgomery Broke Rommel in North Africa,736,1,736,4 days ago,4.5,4.5,4.5,2026-11-28T12:00:02+00:00,3337
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,GTPPmWqu-WU,"Shakespeare’s Schoolroom, Guild Chapel Doom, and a Hidden Priest Hole",437,1,437,5 days ago,5.5,5.5,5.5,2026-11-27T12:00:07+00:00,1634
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,4Qaar8cFjVc,Princes in the Tower to Bosworth: Richard III’s Ruthless Gamble,3215,1,3.2K,7 days ago,7.5,7.5,7.5,2026-11-25T12:00:29+00:00,2912
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,6CfNCLaSM-c,"Inside Bosch's Garden of Earthly Delights: Hellscapes, Folly and the Tree Man",475,1,475,8 days ago,8.5,8.5,8.5,2026-11-24T12:00:15+00:00,2920
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,aSIzNCgfz7Y,Henri Rousseau: From Customs Clerk to Jungle Visionary at Picasso's 1908 Banquet,247,1,247,9 days ago,9.5,9.5,9.5,2026-11-23T12:00:07+00:00,2869
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,qljxif0zYsU,Rob Roy vs Montrose: Escape at the Fords of Frew,428,1,428,11 days ago,11.5,11.5,11.5,2026-11-21T12:00:24+00:00,2354
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,Eq9h6sq38F8,Inside Bar Kokhba's Hidden Tunnels That Crippled Rome,499,1,499,12 days ago,12.5,12.5,12.5,2026-11-20T12:00:15+00:00,1342
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,e_RFG1hQ7AE,"Jelly, Song and the Pope: Cromwell’s Cunning Rise to Henry VIII’s Fixer",13384,1,13K,13 days ago,13.5,13.5,13.5,2026-11-19T12:00:34+00:00,2709
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,CEFtcNCnjEE,What Did Marco Polo Look Like? Venice Mosaics and a Golden Tablet,364,0,364,2 weeks ago,17.0,14,20,,2121
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,ILID6L8Ojkk,The Wright Brothers vs Glenn Curtiss - The Rivalry That Changed Aviation,373,0,373,2 weeks ago,17.0,14,20,,2604
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,tQMufVzuKjI,Inside WWII Tank Battles - Surviving Hitler’s Panzer Frontlines,1000,0,1K,2 weeks ago,17.0,14,20,,2614
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,dDLrWQptcOY,The Forgotten Story of the Chinese Labour Corps in World War I,295,0,295,2 weeks ago,17.0,14,20,,3375
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,SZrzen9jx7A,Hitler’s Ruthless Admiral: The Dark Legacy of Karl Dönitz Exposed,1400,0,1.4K,2 weeks ago,17.0,14,20,,2592
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,eEfRb3tD8KQ,The Dark Truth of Greece's Nazi Occupation - Collaboration or Survival?,770,0,770,2 weeks ago,17.0,14,20,,2954
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,Ug3jJ9wKItE,Inside Monaco's Secret Palace - 800 Years of Royal History Revealed,32000,0,32K,2 weeks ago,17.0,14,20,,3145
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,kqL3Stb9LQc,"The Untold Story of Charles, Camilla and Diana - Royal Love and Betrayal",638,0,638,3 weeks ago,24.0,21,27,,2999
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,Px3J9n1zu1Y,How the Great Depression Shaped the Rise of Hitler and FDR,1300,0,1.3K,3 weeks ago,24.0,21,27,,3002
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,AhNfnPsbuf8,The Hunt for Ivan the Terrible's Lost Library - Kremlin's Greatest Secret,3300,0,3.3K,3 weeks ago,24.0,21,27,,2929
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,ONlWSmoITW8,The Pankhurst Sisters and the Fight for Women’s Suffrage in Britain,550,0,550,3 weeks ago,24.0,21,27,,2635
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,29900,Ij8IPjc3bys,The Untold Story of the Black Devils - WWII’s Most Feared Commando Unit,776,0,776,3 weeks ago,24.0,21,27,,3305
+UCwQXg_sxz7ypU578TCEqGTQ,Empire Atlas,rivers_water,8,1ctkO2mdw5o,How Did One River Make Rome the Richest Empire on Earth?,0,1,0,2 weeks ago,16.5,16.5,16.5,2026-11-16T13:00:35+00:00,558
+UCwQXg_sxz7ypU578TCEqGTQ,Empire Atlas,rivers_water,8,q3T0CetudGM,How Did One Man on Horseback Destroy the Richest Empire in the Muslim World?,4,1,4,2 weeks ago,18.5,18.5,18.5,2026-11-14T13:00:19+00:00,628
+UCwQXg_sxz7ypU578TCEqGTQ,Empire Atlas,rivers_water,8,nYN70C7I6nA,Why Did the Greatest General in History Lose Everything in 9 Hours?,6,1,6,1 month ago,35.5,35.5,35.5,2026-10-28T13:00:04+00:00,683
+UCwQXg_sxz7ypU578TCEqGTQ,Empire Atlas,rivers_water,8,HbXTWu5f35g,Why Did the Man Who Ruled the World Die With No Grave? | Genghis Khan,8,1,8,1 month ago,37.5,37.5,37.5,2026-10-26T12:45:11+00:00,602
+UCwQXg_sxz7ypU578TCEqGTQ,Empire Atlas,rivers_water,8,TGlrszxN3cU,How Did Alexander the Great Conquer the World by 30 and Lose It All at 32?,9,1,9,1 month ago,38.5,38.5,38.5,2026-10-25T13:00:27+00:00,407
+UCwQXg_sxz7ypU578TCEqGTQ,Empire Atlas,rivers_water,8,WnFY5cpQwFM,How Did a 21-Year-Old Destroy the World's Richest City in 53 Days? | Constantinople 1453,1,0,1,1 month ago,44.5,30,59,,546
+UCwQXg_sxz7ypU578TCEqGTQ,Empire Atlas,rivers_water,8,RicPG3TfIjE,How the Richest Man in History Accidentally Destroyed an Economy,110,0,110,1 month ago,44.5,30,59,,718
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,r4hc-lkZVe0,😱 An Old Giant Ship Buried in Rajasthan Desert! 3 Sisters Make It Beautiful Again! 🏜️🚢 ,8,1,8,2 hours ago,-0.1,-0.1,-0.1,2026-12-03T02:45:17+00:00,416
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,cLjoiBQbbrA,3 Sisters Expose the Village Chief Fake Bear Trap! | Amazing village story ,711,1,711,1 day ago,0.9,0.9,0.9,2026-12-02T02:45:11+00:00,424
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,y7v21lnNsw4,तीनों बहनों ने जंगल में बनाया पत्थरों का आलीशान घर 🏠😱 |  Biggest House 🏠  | Amazing House ,21,1,21,2 days ago,1.9,1.9,1.9,2026-12-01T02:45:04+00:00,672
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,dgXQZG3Nyng,तीनों बहनों ने बचाई दुनिया की सबसे बड़ी सुनहरी मछली की जान 🐟😱 | Giant Golden Fish,3265,1,3.2K,4 days ago,3.9,3.9,3.9,2026-11-29T02:45:02+00:00,342
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,Isuza4lOnrw,दुनिया का सबसे बड़ा 100 फीट का डोसा बनाया 3 बहनों ने 😱 दोस्त की शादी में हुआ चमत्कार! | Amazing ,2490,1,2.4K,6 days ago,5.9,5.9,5.9,2026-11-27T02:45:22+00:00,466
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,skSwq8DUiWQ,क्या तीनों बहनें बना पाएंगी 100 फीट की दुनिया की सबसे बड़ी इडली? 😱 | सेठ जी का चैलेंज | Hindi Story,77,1,77,7 days ago,6.9,6.9,6.9,2026-11-26T03:00:00+00:00,337
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,DwX3QiQGHOY,😱 तीनों बहनों ने बनाई दुनिया की सबसे बड़ी कचौड़ी! सेठजी हार गए 1 करोड़ रुपये 🔥 | Amazing village ,675,1,675,8 days ago,7.9,7.9,7.9,2026-11-25T03:00:08+00:00,385
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,bUvZmXQJLPg,The Three Sisters' Incredible Feat 😱 Made a 100-Foot Giant Momos! | Amazing village story,754,1,754,9 days ago,8.9,8.9,8.9,2026-11-24T03:00:38+00:00,371
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,UoTqkXubPCo,तीनों बहनों ने बनाया दुनिया का सबसे बड़ा एग रोल 😱 | सेठ जी हुए हैरान | पर केसे end Tak jarur dekhe ,722,1,722,10 days ago,9.9,9.9,9.9,2026-11-23T02:59:00+00:00,371
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,l1KOFjS8Zg4,तीन बहनों ने बनाई दुनिया की सबसे बड़ी 100 फीट की तंदूरी रोटी 😱 | गाँव वाले हैरान! | Amazing village ,606,1,606,11 days ago,10.9,10.9,10.9,2026-11-22T02:45:27+00:00,325
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,pDEmCU0rD84,Three Sisters Made The World 🌎 Biggest 60-Foot Giant Jalebi!  😱 | Amazing village 😱,224,1,224,13 days ago,12.9,12.9,12.9,2026-11-20T02:45:23+00:00,330
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,1pDUgXUkw2A,3 Sisters Built the world 🌎 Biggest Bamboo 🏠 Above the Clouds! 😱☁️ | Amazing village ,501,1,501,2 weeks ago,13.9,13.9,13.9,2026-11-19T02:45:18+00:00,335
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,sWNml7GTB5A,Three Sisters Made the world 🌎 Biggest Laddu! 😱 | What Happened Next Will Shock |Amazing village ,1385,1,1.3K,2 weeks ago,14.9,14.9,14.9,2026-11-18T02:45:27+00:00,353
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,qxLNo9bVdYY,3 Sisters Make The World 🌎 Biggest Pani Puri 😱🔥 | Giant Pani Puri Challenge | amazing village ,820,1,820,2 weeks ago,15.9,15.9,15.9,2026-11-17T02:45:13+00:00,375
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,d8CP-eYrprY,रात के अंधेरे में तीनों बहनों के साथ क्या हुआ? 👻😨 | जादुई कहानी | Hindi Moral Stories  ,17,1,17,2 weeks ago,16.9,16.9,16.9,2026-11-16T02:45:09+00:00,334
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,W7T4dksCCrQ,😱 100 Feet Giant Shahi Paneer Falling From Sky! 😍 3 Sisters Made World Biggest Shahi Paneer| end Tak,231,0,231,2 weeks ago,17.0,14,20,,383
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,UHvauuUC-ZE,🔥 World Biggest Dal Baati for Their Cousin 💒 😱 Everyone Was Shocked! | Amazing village ,249,0,249,2 weeks ago,17.0,14,20,,270
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,O6ItZ_6mvhI,World Biggest Gulab Jamun Made by Three Sisters 😱 |😱 amazing village ,268,0,268,2 weeks ago,17.0,14,20,,315
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,kGqDRGFCyDo,😱 3  sisters world biggest aeroplane ✈️ ✈️  |Jungle adventure ,185,0,185,3 weeks ago,24.0,21,27,,302
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,Mpiom6P9j5E,3 Sisters Make the World's Biggest Vada Pav! 😱 | Giant Vada Pav Challenge village story ,299,0,299,3 weeks ago,24.0,21,27,,186
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,SKL5Q7fXSv0,Three😱 Sisters Find a Giant Bus in the Forest! 😱🚍 | Amazing Forest Adventure,93,0,93,3 weeks ago,24.0,21,27,,259
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,6SrLF85v2Ec,3 Sisters Open a Giant Bus Samosa Shop! 😱 The Whole Village Was Shocked!,174,0,174,3 weeks ago,24.0,21,27,,358
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,kFG0i19MQ8c,3 Sisters Build the WORLD'S BIGGEST Chicken for Their Poor Grandpa! 😱🐔❤️ | Emotional Village Story,98,0,98,3 weeks ago,24.0,21,27,,193
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,PpWCf0ReWPY,Three 😱 Sisters Trapped in a Mysterious Jungle Village! 😱,336,0,336,3 weeks ago,24.0,21,27,,186
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,Nv76syxkZvk,Three Sisters Make a  world biggest GIANT 100-Foot Burger! 😱🍔 | Village Food Challenge,111,0,111,3 weeks ago,24.0,21,27,,174
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,iEtg60m78gw,3 Sisters Build a GIANT 100 Feet Tall Cake! 😱🎂 | Invisible Cake Challenge | Amazing village story ,668,0,668,4 weeks ago,31.0,28,34,,182
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,uWJBlYDRHdE,Three Sisters Make a  world biggest GIANT 100-Foot Burger! 😱🍔 | Village Food Challenge,62,0,62,4 weeks ago,31.0,28,34,,180
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,hCvKuH7UJCw, 3 Sisters Make the World's Biggest Pizza! The Whole Village Is Shocked 😱🍕,387,0,387,1 month ago,44.5,30,59,,167
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,_L8LFcg1yeA,गाँव में पहली बार आई रामायण ❤️ | 90s के गाँव की यादें | Hindi Animated Story,18,0,18,1 month ago,44.5,30,59,,122
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,71,AKu8I7e2hF8,गरीब लड़के ने बनाया करोड़ों का बिजनेस लेकिन केसे | garib se Amir | ai story video ,48,0,48,1 month ago,44.5,30,59,,169
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,yaRaettdrTQ,Never Pass These 5 Pocket Knives at Garage Sales Again,1019,1,1K,5 hours ago,0.0,0.0,0.0,2026-12-02T23:00:20+00:00,1223
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,Sd9GWtsafvA,5 More Knife Brands ROBBING You Blind And 5 Worth Every Penny,837,1,837,10 hours ago,0.2,0.2,0.2,2026-12-02T18:00:22+00:00,1217
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,Lb-qFS0jjqg,BEWARE OF THESE 5 KNIFE COMPANIES,3334,1,3.3K,1 day ago,1.0,1.0,1.0,2026-12-01T23:00:07+00:00,1185
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,VOGcMUvWq6M,Not your average Swiss knife meet the British Army Knife,2136,1,2.1K,1 day ago,1.2,1.2,1.2,2026-12-01T18:00:28+00:00,1196
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,FHNVPXYjhiw,"Amazon's 10 Best Selling Pocket Knives 4 Worth Buying, 6 to Skip",1610,1,1.6K,2 days ago,2.0,2.0,2.0,2026-11-30T23:00:17+00:00,1260
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,L-exqE5_jac,7 Cheap Walmart Knives That Become Worth Gold When the Power Goes Out,2136,1,2.1K,2 days ago,2.3,2.3,2.3,2026-11-30T17:06:13+00:00,1201
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,qtYAPWTa8PU,Why Young People Are Rejecting EDC Knives,5884,1,5.8K,3 days ago,3.0,3.0,3.0,2026-11-30T00:00:33+00:00,1176
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,_Gduj5hNSFg,Why The Hunted's Survival Knife Still Divides Knife Enthusiasts,1148,1,1.1K,3 days ago,3.2,3.2,3.2,2026-11-29T18:25:08+00:00,1143
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,SUZmpYNu6m8,9 Walmart Knives That Embarrass 150 Benchmades,6595,1,6.5K,5 days ago,5.0,5.0,5.0,2026-11-28T00:00:27+00:00,1221
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,Xi_FG1gjngo,Walmart's New 6 Ozark Trail Christmas Knives Are They Worth Buying,3936,1,3.9K,5 days ago,5.2,5.2,5.2,2026-11-27T19:22:10+00:00,1210
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,WpKSzkwtF_g,Who Really Makes Gerber Knives Now The Answer May Surprise You,2618,1,2.6K,6 days ago,6.0,6.0,6.0,2026-11-27T00:00:26+00:00,1141
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,pK_UucQzKEE,12 Japanese Pocket Knives Everyone Ignores at Walmart That Are Actually Hidden Gems,4775,1,4.7K,6 days ago,6.2,6.2,6.2,2026-11-26T20:19:04+00:00,1225
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,4cakvDz2bnw,5 Knife Brands ROBBING You Blind And 5 Worth Every Penny,86957,1,86K,7 days ago,7.0,7.0,7.0,2026-11-26T00:00:20+00:00,1145
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,Pqk91avvr2Y,How to Tell If Your Old Pocket Knife Is Actually Worth Money,1416,1,1.4K,7 days ago,7.2,7.2,7.2,2026-11-25T18:30:06+00:00,1172
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,7XJBYm97A8U,Who Really Makes Ozark Trail Knives for Walmart ? The Answer May Surprise You,74983,1,74K,8 days ago,8.0,8.0,8.0,2026-11-25T00:00:11+00:00,1188
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,XYpkxG52YwU,10 Walmart Tactical Knives Everyone Ignores But They're Absolute GOLDMINES,205000,0,205K,8 days ago,8.0,8,8,,1244
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,LDCnLVt9r-Y,7 Knife Gift Sets You Should Never Buy This Christmas,859,0,859,9 days ago,9.0,9,9,,1031
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,kWW7zs315jQ,Is the Buck 110 Legal in Your State ? I Checked All 50,7600,0,7.6K,9 days ago,9.0,9,9,,1080
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,z-_Ntfy60gI,The Only 3 Hunting Knife Brands Still Made in America,2000,0,2K,10 days ago,10.0,10,10,,1052
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,1yyxh16vYt0,"The Leatherman Was Legal for Decades, Until Someone Noticed This One Thing",2000,0,2K,10 days ago,10.0,10,10,,978
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,pP0lV2AT0fw,The 3 Best Knife Steels According To Science THE Knife Steel Nerd Guide To Knife Steels,999,0,999,11 days ago,11.0,11,11,,1211
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,6WzTUQ0V9fo,Never Pass These 5 Knives at Flea Markets Again,7600,0,7.6K,11 days ago,11.0,11,11,,1228
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,rQZ3pIwrX1A,Knife Laws - How To Avoid Trouble,849,0,849,12 days ago,12.0,12,12,,1095
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,E4z_vBj2KFs,7 Walmart Hunting Knives EVERYONE IGNORES ( But They're Actually GOLDMINES ),16000,0,16K,12 days ago,12.0,12,12,,1072
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,m2AHsHg5ulw,The Secret Plains Knife Every Senior Should Own 100 Legal Self Defense Method,5100,0,5.1K,13 days ago,13.0,13,13,,1087
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,0-av9A4DtUg,"We Tested Buck, Case & Kershaw - A Clear Winner",2900,0,2.9K,13 days ago,13.0,13,13,,1029
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,ODXrFrE3VOo,Italian Stiletto Switchblades Cheap VS Expensive Everything You Need To Know,542,0,542,2 weeks ago,17.0,14,20,,1055
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,JvEWYq7psj8,10 Home Defense Knives Amazon Still Ships to Your Door No Permit Required For Now,40000,0,40K,2 weeks ago,17.0,14,20,,1065
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,-Qgh2xeKe4o,"7 Forgotten Knife Brands Still Made in America, Not Chinese Steel",1300,0,1.3K,2 weeks ago,17.0,14,20,,959
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,5480,330m8Q1tFN8,These American Knife Brands Quietly Moved to China and You re Still Buying Them,4100,0,4.1K,2 weeks ago,17.0,14,20,,924

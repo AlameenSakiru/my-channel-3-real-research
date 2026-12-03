@@ -13,7 +13,7 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 OUT = os.path.join(ROOT, "results")
 os.makedirs(OUT, exist_ok=True)
 CONTROLS = {"true_crime_control", "finance_control", "ai_tools_control"}
-want = set(sys.argv[1].split(",")) if len(sys.argv) > 1 and sys.argv[1] != "all" else None
+want = set(sys.argv[1].split(",")) if len(sys.argv) > 1 and sys.argv[1] != "all" and not sys.argv[1].startswith("lane:") else None
 tag = sys.argv[2] if len(sys.argv) > 2 else ("selected" if want else "all")
 MAXSUBS = 20000
 
@@ -26,6 +26,13 @@ def num(x):
 
 
 chans = {c["channel_id"]: c for c in csv.DictReader(open(os.path.join(ROOT, "data/channels.csv")))}
+# "lane:a,b" as first argument selects by lane label (data/channel_labels.csv) instead of family
+LANE_MODE = len(sys.argv) > 1 and sys.argv[1].startswith("lane:")
+if LANE_MODE:
+    want = set(sys.argv[1][5:].split(","))
+    lab = {r["channel_id"]: r["lane"] for r in csv.DictReader(open(os.path.join(ROOT, "data/channel_labels.csv")))}
+    for cid, c in chans.items():
+        c["family"] = lab.get(cid, "")
 by_ch = defaultdict(list)
 for v in csv.DictReader(open(os.path.join(ROOT, "data/videos.csv"))):
     v["views"] = num(v["views"]); v["age"] = num(v["age_days_est"]); v["len"] = num(v["length_s"])
@@ -96,13 +103,15 @@ for cid, vs in by_ch.items():
         rows.append({"channel_id": cid, "channel": c["name"], "family": fam, "subs": int(subs),
                      "title": v["title"], "views": int(v["views"]), "channel_median": med,
                      "ratio": round(v["views"] / med, 2), "breakout": int(v["views"] >= 3 * med),
+                     "hit50k": int(v["views"] >= 50000),
                      "length_min": round(v["len"] / 60, 1) if v["len"] else "", "age_days": v["age"],
                      "video_id": v["video_id"]})
 
 N = len(rows)
 B = sum(r["breakout"] for r in rows)
 base = B / N if N else 0
-print(f"[{tag}] channels: {n_channels} | titles: {N} | breakouts: {B} | baseline breakout rate: {100*base:.1f}%")
+H = sum(r["hit50k"] for r in rows)
+print(f"[{tag}] channels: {n_channels} | titles: {N} | breakouts: {B} | baseline breakout rate: {100*base:.1f}% | videos with 50k+ views: {H} ({100*H/max(N,1):.1f}%)")
 
 
 def pval(k1, n1, k2, n2):
@@ -129,6 +138,8 @@ def add(label, flag):
                 "baseline_pct": round(100 * base, 1),
                 "lift_vs_baseline": round((k / len(w)) / base, 2) if w and base else "",
                 "p_value": pval(k, len(w), k0, len(wo)),
+                "share_with_50k_views_pct": round(100 * sum(r["hit50k"] for r in w) / len(w), 1) if w else "",
+                "share_50k_without_pct": round(100 * sum(r["hit50k"] for r in wo) / len(wo), 1) if wo else "",
                 "small_sample": "yes" if len(w) < 40 else ""})
 
 for f in FEATURES:

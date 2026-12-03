@@ -1,0 +1,241 @@
+
+## Step 2 sample by family
+family | channels | under_20k | 20k_to_100k | over_100k | median_subs
+ai_tools_control | 18 | 2 | 3 | 13 | 332000
+archaeology_mysteries | 19 | 7 | 3 | 9 | 58000
+aviation_cars | 62 | 37 | 13 | 12 | 6405
+business_history | 66 | 58 | 4 | 4 | 25
+cities_architecture | 57 | 43 | 7 | 7 | 415
+commonwealth_history | 34 | 26 | 2 | 6 | 1550
+disasters | 54 | 34 | 7 | 13 | 983
+engineering | 42 | 25 | 3 | 13 | 3420
+exploration_survival | 27 | 18 | 5 | 4 | 3910
+finance_control | 18 | 4 | 3 | 11 | 224500
+food_medical_history | 11 | 6 | 2 | 3 | 2560
+ghost_towns_abandoned | 36 | 21 | 3 | 12 | 9370
+great_lakes | 75 | 65 | 5 | 5 | 454
+history_general | 44 | 29 | 3 | 12 | 998
+industry_mining | 117 | 88 | 11 | 18 | 556
+maritime_ships | 55 | 33 | 6 | 16 | 1550
+military_history | 69 | 45 | 6 | 18 | 3290
+nostalgia | 142 | 111 | 17 | 14 | 1495
+old_trades_machines | 129 | 87 | 14 | 28 | 1330
+places_geography | 58 | 33 | 8 | 17 | 10700
+railroads | 103 | 81 | 13 | 9 | 937
+regional_us_history | 67 | 44 | 5 | 17 | 1530
+rivers_water | 26 | 19 | 4 | 3 | 661
+roads_infrastructure | 44 | 35 | 2 | 7 | 681
+science | 41 | 21 | 9 | 11 | 18500
+sleep_history | 12 | 7 | 4 | 1 | 7110
+space | 36 | 13 | 6 | 17 | 71800
+true_crime_control | 17 | 7 | 3 | 7 | 62300
+weather_natural | 34 | 23 | 3 | 8 | 3140
+
+## Step 3 by family: small channels (<20k subs, 3+ videos over 8 min in 6 months) with a 50k+ video
+family | small_active_channels | with_50k_video | breakout_share_pct | ci95_low | ci95_high | median_views_typical_video | small_sample
+finance_control | 2 | 2 | 100.0 | 34.2 | 100.0 | 9036 | yes
+true_crime_control | 6 | 5 | 83.3 | 43.6 | 97.0 | 13232 | yes
+ai_tools_control | 2 | 1 | 50.0 | 9.5 | 90.5 | 2127 | yes
+archaeology_mysteries | 6 | 3 | 50.0 | 18.8 | 81.2 | 1167 | yes
+science | 14 | 7 | 50.0 | 26.8 | 73.2 | 1202 | yes
+aviation_cars | 37 | 17 | 45.9 | 31.0 | 61.6 | 828 | 
+nostalgia | 107 | 45 | 42.1 | 33.1 | 51.5 | 469 | 
+military_history | 41 | 16 | 39.0 | 25.7 | 54.3 | 522 | 
+exploration_survival | 17 | 6 | 35.3 | 17.3 | 58.7 | 370 | 
+rivers_water | 17 | 5 | 29.4 | 13.3 | 53.1 | 180 | 
+sleep_history | 7 | 2 | 28.6 | 8.2 | 64.1 | 37 | yes
+great_lakes | 54 | 15 | 27.8 | 17.6 | 40.9 | 115 | 
+space | 11 | 3 | 27.3 | 9.7 | 56.6 | 58 | yes
+roads_infrastructure | 30 | 8 | 26.7 | 14.2 | 44.4 | 125 | 
+commonwealth_history | 19 | 5 | 26.3 | 11.8 | 48.8 | 152 | 
+cities_architecture | 35 | 9 | 25.7 | 14.2 | 42.1 | 148 | 
+ghost_towns_abandoned | 16 | 4 | 25.0 | 10.2 | 49.5 | 221 | 
+railroads | 72 | 18 | 25.0 | 16.4 | 36.1 | 615 | 
+old_trades_machines | 78 | 18 | 23.1 | 15.1 | 33.6 | 297 | 
+weather_natural | 19 | 4 | 21.1 | 8.5 | 43.3 | 312 | 
+disasters | 29 | 6 | 20.7 | 9.8 | 38.4 | 71 | 
+food_medical_history | 5 | 1 | 20.0 | 3.6 | 62.4 | 269 | yes
+regional_us_history | 40 | 8 | 20.0 | 10.5 | 34.8 | 94 | 
+places_geography | 26 | 5 | 19.2 | 8.5 | 37.9 | 48 | 
+maritime_ships | 27 | 5 | 18.5 | 8.2 | 36.7 | 181 | 
+industry_mining | 79 | 14 | 17.7 | 10.9 | 27.6 | 152 | 
+business_history | 51 | 9 | 17.6 | 9.6 | 30.3 | 63 | 
+history_general | 21 | 3 | 14.3 | 5.0 | 34.6 | 58 | 
+engineering | 19 | 2 | 10.5 | 2.9 | 31.4 | 234 | 
+ALL | 887 | 246 | 27.7 | 24.9 | 30.8 | 206 | 
+
+## Step 5 by family: subscribers per 100 lifetime views (channels with 100 to 100k subs, 10k+ views)
+family | channels | median_subs_per_100_views | p25 | p75 | views_for_1000_subs_at_median | small_sample
+ai_tools_control | 4 | 1.54 | 1.53 | 3.45 | 65058 | yes
+sleep_history | 7 | 0.95 | 0.58 | 1.15 | 105719 | yes
+finance_control | 6 | 0.89 | 0.64 | 1.12 | 111949 | yes
+food_medical_history | 5 | 0.66 | 0.58 | 0.82 | 150582 | yes
+cities_architecture | 24 | 0.57 | 0.29 | 0.89 | 175673 | 
+exploration_survival | 14 | 0.56 | 0.22 | 0.65 | 179691 | 
+industry_mining | 39 | 0.55 | 0.31 | 0.74 | 180474 | 
+space | 12 | 0.52 | 0.4 | 0.59 | 193195 | 
+railroads | 41 | 0.5 | 0.28 | 0.75 | 200929 | 
+regional_us_history | 19 | 0.5 | 0.31 | 0.78 | 201782 | 
+commonwealth_history | 15 | 0.49 | 0.32 | 0.97 | 203512 | 
+archaeology_mysteries | 6 | 0.48 | 0.39 | 0.73 | 206240 | yes
+science | 23 | 0.47 | 0.35 | 0.63 | 210759 | 
+disasters | 18 | 0.46 | 0.36 | 0.67 | 217408 | 
+engineering | 14 | 0.42 | 0.22 | 0.99 | 238082 | 
+nostalgia | 68 | 0.42 | 0.31 | 0.66 | 240817 | 
+aviation_cars | 33 | 0.41 | 0.28 | 0.8 | 242637 | 
+great_lakes | 39 | 0.41 | 0.25 | 0.55 | 241862 | 
+business_history | 20 | 0.4 | 0.32 | 0.7 | 246973 | 
+history_general | 11 | 0.4 | 0.27 | 0.83 | 250022 | 
+weather_natural | 14 | 0.4 | 0.25 | 0.46 | 252811 | 
+places_geography | 19 | 0.37 | 0.14 | 0.51 | 269742 | 
+roads_infrastructure | 16 | 0.34 | 0.32 | 0.41 | 290098 | 
+ghost_towns_abandoned | 11 | 0.33 | 0.26 | 0.55 | 300237 | 
+military_history | 29 | 0.33 | 0.21 | 0.49 | 301865 | 
+old_trades_machines | 45 | 0.33 | 0.15 | 0.61 | 302856 | 
+maritime_ships | 15 | 0.31 | 0.3 | 0.63 | 319495 | 
+true_crime_control | 7 | 0.29 | 0.19 | 1.06 | 341648 | yes
+rivers_water | 10 | 0.28 | 0.21 | 0.51 | 353481 | 
+ALL | 584 | 0.42 | 0.27 | 0.68 | 235328 | 
+
+## Step 6 by family: new channels (first upload within 3 months, 30 videos or fewer)
+family | new_channels | with_hit_30k | hit_share_pct | struggling | struggling_share_pct | in_between | already_1000_subs | small_sample
+true_crime_control | 5 | 4 | 80.0 | 1 | 20.0 | 0 | 4 | yes
+exploration_survival | 11 | 6 | 54.5 | 5 | 45.5 | 0 | 4 | 
+finance_control | 2 | 1 | 50.0 | 1 | 50.0 | 0 | 1 | yes
+food_medical_history | 2 | 1 | 50.0 | 1 | 50.0 | 0 | 0 | yes
+military_history | 22 | 10 | 45.5 | 12 | 54.5 | 0 | 6 | 
+aviation_cars | 21 | 9 | 42.9 | 12 | 57.1 | 0 | 4 | 
+nostalgia | 62 | 25 | 40.3 | 37 | 59.7 | 0 | 17 | 
+archaeology_mysteries | 3 | 1 | 33.3 | 1 | 33.3 | 1 | 0 | yes
+railroads | 47 | 11 | 23.4 | 32 | 68.1 | 4 | 6 | 
+great_lakes | 30 | 7 | 23.3 | 23 | 76.7 | 0 | 4 | 
+rivers_water | 14 | 3 | 21.4 | 11 | 78.6 | 0 | 2 | 
+disasters | 19 | 4 | 21.1 | 15 | 78.9 | 0 | 1 | 
+roads_infrastructure | 20 | 4 | 20.0 | 16 | 80.0 | 0 | 1 | 
+space | 5 | 1 | 20.0 | 4 | 80.0 | 0 | 1 | yes
+cities_architecture | 26 | 5 | 19.2 | 21 | 80.8 | 0 | 1 | 
+industry_mining | 47 | 7 | 14.9 | 40 | 85.1 | 0 | 3 | 
+regional_us_history | 28 | 4 | 14.3 | 24 | 85.7 | 0 | 3 | 
+science | 8 | 1 | 12.5 | 7 | 87.5 | 0 | 1 | yes
+old_trades_machines | 42 | 5 | 11.9 | 34 | 81.0 | 3 | 2 | 
+history_general | 17 | 2 | 11.8 | 15 | 88.2 | 0 | 2 | 
+maritime_ships | 20 | 2 | 10.0 | 17 | 85.0 | 1 | 2 | 
+business_history | 41 | 4 | 9.8 | 36 | 87.8 | 1 | 3 | 
+ghost_towns_abandoned | 13 | 1 | 7.7 | 12 | 92.3 | 0 | 1 | 
+weather_natural | 13 | 1 | 7.7 | 11 | 84.6 | 1 | 1 | 
+engineering | 15 | 1 | 6.7 | 13 | 86.7 | 1 | 4 | 
+places_geography | 21 | 1 | 4.8 | 20 | 95.2 | 0 | 2 | 
+ai_tools_control | 1 | 0 | 0.0 | 1 | 100.0 | 0 | 0 | yes
+commonwealth_history | 13 | 0 | 0.0 | 12 | 92.3 | 1 | 1 | 
+sleep_history | 4 | 0 | 0.0 | 4 | 100.0 | 0 | 0 | yes
+ALL | 572 | 121 | 21.2 | 438 | 76.6 | 13 | 77 | 
+
+## Step 4 young channels with a 50k+ video
+name | family | lane | first_upload_days_est | account_joined | videos | subs | lifetime_views | top1
+TALEYE | disasters |  | 44.5 | Oct 13, 2026 | 17 | 4500 | 4838195 | The Last 77 Seconds of the Florida Learjet 60 Before The Crash [4400000]
+The Backstory | aviation_cars |  | 44.5 | Oct 16, 2026 | 28 | 18700 | 4641072 | What Really Happened to Every Product Trump Put His Name On [891000]
+Lived Inside | military_history |  | 55.0 | Oct 1, 2026 | 16 | 13300 | 4014807 | The Real Life Inside a T-34 in the Russian Winter [1339312]
+The Merciless | history_general |  | 35.2 | Dec 21, 2025 | 8 | 14100 | 3895650 | The Deadliest Booby Traps of the Vietnam War [1469846]
+PENNY | finance_control |  | 44.5 | Oct 16, 2026 | 18 | 14300 | 2239313 | Who Does America Owe $40 Trillion? (Explained Like You’re 5) [1100000]
+Born to Rule | aviation_cars |  | 17.0 | Aug 2, 2026 | 27 | 7560 | 2156181 | He Divorced Her After She Took Her Lover Abroad; His Billionaire Comeback Left Her in Tears! [1200000]
+True Survival Stories | exploration_survival |  | 44.5 | Oct 10, 2026 | 18 | 9370 | 1930728 | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her [1690780]
+The Entire War | military_history |  | 44.5 | Sep 30, 2026 | 23 | 9520 | 1924215 | The ENTIRE History of the Vietnam War in 17 Minutes [972675]
+Citadel Discovery | great_lakes |  | 44.5 | Aug 29, 2025 | 21 | 12600 | 1912834 | Elon Musk’s Grok AI Was Asked About Jesus — What It Captured Was Beyond Terrifying [1200000]
+Ultima Terra | rivers_water |  | 44.5 | Nov 5, 2016 | 17 | 5980 | 1819371 | CONGO | The Largest and Most Dangerous Rainforest in Africa | 4K Documentary [1376915]
+VECT0R | military_history |  | 53.4 | Feb 6, 2018 | 8 | 7270 | 1601849 | Hired Gun — The Entire History of Blackwater | 2026 Documentary [717463]
+Abandoned Places | railroads |  | 74.5 | Oct 11, 2020 | 25 | 10600 | 1288989 | The 15 Most TERRIFYING Cemeteries in the World [258000]
+American Engine Files | aviation_cars |  | 44.5 | Jun 30, 2026 | 20 | 1970 | 1284466 | 33 Hours Flying Blind Engineering Secrets Of Lindbergh’s Spirit Of St  Louis [925000]
+Unseen Washington | rivers_water |  | 74.5 | Sep 28, 2026 | 30 | 3210 | 1208190 | 10 Washington Towns Where Locals Warn You: “Don’t Even stop for Gas" [271000]
+FossilPark | science |  | 33.4 | Sep 4, 2026 | 11 | 1690 | 1162912 | This NEW Evidence Just Gave T. Rex a Terrifying Upgrade [773389]
+Strong Information | railroads |  | 44.5 | Dec 15, 2025 | 25 | 949 | 1036109 | LOST CIVILIZATIONS OF THE ANCIENT WORLD I THEIR RISE, FALL & HIDDEN Mysterious (In Just  25minutes) [787363]
+日本残像録 | business_history |  | 7.3 | Nov 24, 2026 | 6 | 1200 | 1007596 | 【絶滅寸前】北海道発の消滅危機チェーン10選 店舗数が激減した本当の理由とは？【日本地理】 [348071]
+Sargasso Films | great_lakes |  | 44.5 | Oct 3, 2026 | 23 | 3850 | 931170 | The Terrifying Reality Of America's Deadliest Lake [236336]
+The Business Seagull | nostalgia |  | 44.5 | Oct 11, 2026 | 18 | 1100 | 885126 | The Dark Business of the Snap-on Truck [498000]
+THE AFTERMATH | maritime_ships |  | 21.2 | Jul 7, 2025 | 6 | 1550 | 878565 | Shipwreck Depth Comparison: Every Famous Wreck Explained [463221]
+The America We Knew | nostalgia |  | 44.5 | Aug 28, 2026 | 22 | 6610 | 839161 | If You Were Born in 1950 — This Is What Your Life Actually Felt Like [257000]
+Red Case | true_crime_control |  | 44.5 | Oct 11, 2026 | 17 | 1610 | 830915 | 59-Year-Old Killer Has No Idea Police Already Matched His DNA to a 1984 Murder [422190]
+Ontario Back Roads | nostalgia |  | 31.0 | Jul 8, 2026 | 20 | 3220 | 813019 | 11 Old Sayings That Are Normal in Canada But Nowhere Else [133043]
+Shaft Alley | great_lakes |  | 28.1 | Nov 2, 2026 | 13 | 2570 | 804466 | Why Is a 1953 Coal-Burning Steamship Still Carrying Cars Across Lake Michigan? [225834]
+Thinkdots | aviation_cars |  | 74.5 | Aug 8, 2025 | 28 | 5250 | 790989 | Zombie Outbreak: 7 Days to Build a Bunker [361433]
+Reich on Record | military_history |  | 38.3 | Oct 24, 2026 | 15 | 2250 | 778892 | They Asked Rundstedt What Surprised Germany About Russia. He Named One Thing. [460789]
+AWM Cold War | military_history |  | 13.3 | Nov 18, 2026 | 13 | 5940 | 776113 | When Did the Soviet Generals Realize They Had Lost the Cold War to America? [251975]
+Still Inside | cities_architecture |  | 27.3 | Oct 30, 2026 | 12 | 1920 | 775930 | Workers Dug a Power Line Trench in Germany After 78 Years — An American Soldier Was Still There [402414]
+Priced Out America  | old_trades_machines |  | 44.5 | Jan 31, 2026 | 22 | 1570 | 758709 | Number Of Homeless Americans Has Exploded! People Are On The Streets With No Hope! [195072]
+Then Nobody Did | nostalgia |  | 17.0 | Oct 22, 2026 | 18 | 2390 | 741261 | The Real Reason Americans Stopped Dressing Up (It Wasn’t the Hippies) [172213]
+Extreme Survival Stories | exploration_survival |  | 60.4 | Jan 4, 2025 | 7 | 34100 | 712455 | The Family That Survived 40 Years Cut Off From the World [285195]
+Worth Knowing Files | exploration_survival |  | 53.3 | Sep 2, 2026 | 11 | 1080 | 685401 | 4 Men Were Left On An Arctic Island For 6 Years: True Survival Story [486670]
+Hushfall True Crime | true_crime_control |  | 44.5 | Jul 14, 2025 | 22 | 3070 | 657523 | She Never Knew This Would Be Her Last Night Alive | True Crime Documentary | True Crime Story [132000]
+Nostalgicologist | nostalgia |  | 44.2 | Oct 15, 2025 | 13 | 1140 | 589737 | 10 Famous MTV Songs From 1980s People Didn’t Realize Were Filthy [293140]
+Wade Callahan | nostalgia |  | 44.5 | Jul 30, 2024 | 28 | 2690 | 555403 | Why Nobody Wants to Eat at P.F. Chang’s Anymore [77000]
+Ontario Living | nostalgia |  | 44.5 | Feb 25, 2020 | 17 | 2290 | 548631 | 25 Ontario Companies Everyone Knew in the 1970s, Then Vanished [177516]
+LADETECTIVE | true_crime_control |  | 52.2 | Jun 22, 2026 | 14 | 2380 | 521066 | The Case That Shocked Even The Most Seasoned Detectives - True Crime Documentary [119541]
+Andrea Wolenhaupt | regional_us_history |  | 74.5 | May 11, 2026 | 21 | 2410 | 519946 | 10 MOST HATED Towns in Washington You Should NEVER Move To [261441]
+When American Brands Ruled the World | nostalgia |  | 74.5 | Aug 19, 2026 | 29 | 2200 | 514524 | 30 Forgotten American Companies That Once Dominated the World [243000]
+Built Beyond | roads_infrastructure |  | 74.5 | Sep 12, 2026 | 21 | 800 | 497063 | China's Steel Replacement Just Failed — Engineers Are Calling It a Scam [233000]
+Right of Way Files. | railroads |  | 44.5 | Sep 30, 2026 | 25 | 762 | 493765 | In 1961, Two American Railroads Bought German Diesels. By 1968, All 6 Were Retired [195979]
+Dirtbike Secrets | nostalgia |  | 74.5 | Sep 15, 2026 | 25 | 1540 | 487026 | 3 Dirtbikes Nobody Buys (But They'll Outlast Every New One Forever) [89380]
+STAR BY STAR | regional_us_history |  | 22.4 | Oct 27, 2026 | 10 | 3220 | 460225 | Tobacco, Cotton & Human | ECONOMY OF THE SLAVE SOUTH [288587]
+Detroit Days | nostalgia |  | 74.5 | Sep 17, 2024 | 16 | 1460 | 457640 | 12 Detroit Restaurant Chains That Disappeared (You Forgot #7 Existed) [167805]
+The Last Restoration | railroads |  | 44.5 | Sep 25, 2026 | 27 | 1010 | 384544 | She Bought a Broken Bulldozer for $500 — Then the County Came Looking for It [179000]
+Disaster Zone | aviation_cars |  | 44.5 | Oct 22, 2026 | 21 | 669 | 372495 | Alaska 261: MD-83 Jackscrew Failure and a Silenced Whistleblower | Mayday [57000]
+Colorado Back Roads | nostalgia |  | 24.0 | Jun 9, 2026 | 25 | 1550 | 363575 | 7 Things You Can't Do on Your Own Land in Colorado (#1 Falls From the Sky) [70664]
+Canada Recharted | cities_architecture |  | 44.5 | Oct 25, 2026 | 19 | 812 | 340731 | Why Edmonton Is the Opposite of Every Canadian City [139363]
+SkyDiscover | aviation_cars |  | 42.3 | Oct 18, 2026 | 8 | 776 | 315044 | The Fatest Airplanes Ever Built Explained [110378]
+beyondthestar | space |  | 44.5 | Oct 20, 2026 | 24 | 1740 | 314696 | Where Are the 7 Missing Dimensions? [178806]
+Lost Roads of Africa | roads_infrastructure |  | 44.5 | Apr 13, 2026 | 24 | 561 | 308810 | South Africa Spent Decades Planning This Highway — Then Left Two Giant Bridges Unfinished [59000]
+The Forgotten Shift | industry_mining |  | 40.2 | Oct 22, 2026 | 12 | 576 | 302482 | Inside a 1960s–70s Great Lakes Freighter: 20 Things Only the Crew Knew [138082]
+Forgotten Circuits | nostalgia |  | 44.5 | May 30, 2026 | 18 | 1530 | 291417 | Tandberg: The Bankrupt Audio Brand That Secretly Built a $3 Billion Empire [99000]
+Forgotten Dress Empires | nostalgia |  | 44.5 | Oct 16, 2026 | 30 | 1530 | 286016 | Whatever Happened to Gunne Sax? The Prairie Dress Every 70s Girl Wore to Prom and Her Wedding [177000]
+Skyquake | weather_natural |  | 44.5 | Oct 11, 2026 | 29 | 862 | 281882 | Bridge Creek 1999: The Most Violent Tornado Ever Recorded [54000]
+Fatal Chain | railroads |  | 44.5 | Oct 25, 2026 | 22 | 937 | 272692 | How One Mistake Capsized a Ship Carrying 4,000 Cars | Golden Ray [103000]
+Age of Rails | railroads |  | 74.5 | Sep 21, 2026 | 25 | 387 | 269189 | The Incredible Engineering of Union Pacific's Gas Turbine Locomotives [192549]
+Never Raised | industry_mining |  | 44.5 | Oct 18, 2026 | 22 | 1050 | 268785 | The Ancient Hall Found in a Texas Granite Quarry — The Tonkawa Asked Who It Was Making Room For [58760]
+One Winter Inside | old_trades_machines |  | 44.5 | Oct 19, 2026 | 24 | 358 | 262883 | How Did Two Men Survive −41°C in a Stone Hut Only 10 Feet Long? [109000]
+Faded Texas | regional_us_history |  | 31.0 | Sep 17, 2006 | 26 | 779 | 256825 | 15 Texas Towns Buried Under Lakes (And Where Everyone Went) [59000]
+Engineering Wonders | roads_infrastructure |  | 44.5 | Oct 14, 2026 | 16 | 448 | 244864 | How China Built Huajiang Bridge 625 Metres Above a River [120554]
+Margin of Safety | disasters |  | 34.7 | Oct 26, 2026 | 10 | 836 | 232916 | Sydney's Most Dangerous Building Was Hiding in Plain Sight [144725]
+The Sterling Archive | history_general |  | 10.2 | Oct 1, 2013 | 10 | 1970 | 221477 | The ENTIRE History of the CIA - Full Documentary (Real Archive Film) [65333]
+Beyond Atlanta | nostalgia |  | 44.5 | Oct 11, 2026 | 16 | 1250 | 221284 | 9 Places Where People Vanished In The North Georgia Mountains [55684]
+The Keeper's Logbook | great_lakes |  | 44.5 | Aug 23, 2026 | 20 | 542 | 217607 | The Edmund Fitzgerald: From the First Rivet to the Bell [85181]
+War X-Ray | military_history |  | 54.2 | Oct 6, 2026 | 10 | 1040 | 211909 | How Japan Lost the Pacific War: The Full Story [170791]
+Biz Sleuth | business_history |  | 44.5 | Oct 18, 2026 | 24 | 1280 | 205902 | The ENTIRE History of Starbucks in 18 Minutes [55000]
+Histo Paint | military_history |  | 44.2 | Oct 17, 2026 | 12 | 409 | 196593 | How Every Infamous Dictator died  [189862]
+Earth Beyond Limits | engineering |  | 25.5 | Nov 5, 2026 | 8 | 1220 | 192273 | IMPOSSIBLE MEGAPROJECTS: Engineering Beyond Human Control | 4K Documentary [176914]
+Discovering Wisconsin | nostalgia |  | 44.1 | Oct 19, 2026 | 13 | 704 | 188157 | 17 FORBIDDEN Places in Wisconsin You're Not Allowed To Visit [64572]
+Primal Wild | exploration_survival |  | 24.0 | Nov 1, 2026 | 6 | 381 | 185514 | How Mountain Goats Survive the World's Most Dangerous Cliffs [67153]
+Before Easy | industry_mining |  | 17.0 | Oct 22, 2026 | 16 | 228 | 183256 | What Winter Was Actually Like for Poor Families During the Great Depression [125702]
+America Revisited  | cities_architecture |  | 74.5 | Dec 3, 2025 | 19 | 471 | 168902 | The Lost Indianapolis Mental Hospital Buried Beneath a Neighborhood [58665]
+Cars Revealed | aviation_cars |  | 14.4 | Nov 18, 2026 | 14 | 438 | 165380 | Why Thousands of Cars Are Stored in the Desert [139471]
+Ship Life | maritime_ships |  | 37.0 | Oct 26, 2026 | 15 | 180 | 164943 | How Lighthouse Keepers Stayed Warm Before Modern Heating [87350]
+Beautiful Travel | great_lakes |  | 46.7 | Oct 14, 2026 | 11 | 454 | 162285 | How People Live in Michigan's Upper Peninsula | Life Above the Bridge | 4K Travel [157837]
+Michigan Revealed | nostalgia |  | 44.5 | Oct 9, 2026 | 26 | 1180 | 153291 | The Purple Gang's Secret Michigan Hideouts (And Where They Are Now) [52000]
+كواليس الثروة | Behind The Wealth | railroads |  | 23.4 | Mar 25, 2026 | 6 | 666 | 153164 | ترك المدرسة بسبب الفقر... فصنع المليارات من بيع الدونات | قصة دانكن Dunkin [60285]
+IndustrialX | old_trades_machines |  | 17.0 | Nov 15, 2026 | 17 | 299 | 150865 | HOW OLD SCANIA TRUCKS ARE RECYCLED INTO BRAND-NEW STEEL STORAGE CABINETS [64094]
+Bygone America | nostalgia |  | 27.0 | Nov 1, 2026 | 14 | 846 | 141628 | What Your Life Was Really Like If You Were Born in 1900 [97219]
+Operators Standing By | business_history |  | 12.5 | Nov 18, 2026 | 7 | 247 | 129764 | The Rise and Ugly Fall of Ronco: Set It and Forget It… Then Bankrupt [58129]
+Everything Map  | rivers_water |  | 51.0 | Jun 30, 2026 | 14 | 245 | 119971 | We Drained Okanagan Lake. Here's What Was Hidden at the Bottom. [105577]
+Lockside Canada | roads_infrastructure |  | 74.5 | Sep 27, 2026 | 28 | 703 | 109931 | America Refused to Let One Canadian Ship Through — So Canada Built the World's Largest Lock [88000]
+Newton wfk | industry_mining |  | 20.3 | Oct 2, 2026 | 10 | 668 | 106422 | A Scrap Dealer Bought 297 Steam Engines and Let 213 Escape: Barry, Wales [89083]
+Uncovered Planet 4k | exploration_survival |  | 44.5 | Oct 14, 2026 | 18 | 1340 | 105763 | Our Blue Planet | The Hidden Life That Connects Earth’s Oceans | Full Episode in 4K [54659]
+Geo Zoom | military_history |  | 16.0 | May 5, 2015 | 5 | 93 | 105745 | Why Has Nobody Removed This Ship in 50 Years? [109714]
+The American Sidefile  | railroads |  | 16.2 | Mar 28, 2026 | 12 | 305 | 103092 | The PRR S-2: The Steam Locomotive That Was Supposed to Change American Railroads [64172]
+USA Exposed | ghost_towns_abandoned |  | 23.3 | Nov 8, 2026 | 15 | 1350 | 102345 | Something Strange Is Hidden Along America's East Coast [100215]
+Punch Clock Canada | industry_mining |  | 4.3 | Oct 18, 2025 | 3 | 243 | 101438 | What Went On in Every 1970s BC Logging Camp (You'd Be Fired for It Now) [100085]
+Marcus Bennett | disasters |  | 44.5 | Aug 6, 2025 | 30 | 185 | 91944 | America’s New Power Plant Just Did What Scientists Failed at for 50 Years [60673]
+Origins of Champions | regional_us_history |  | 64.1 | Sep 26, 2026 | 10 | 53 | 90821 | 28–3: The Greatest Comeback in Super Bowl History [86514]
+Buried Power | industry_mining |  | 74.5 | Mar 25, 2020 | 29 | 397 | 83609 | I Bought Abandoned 45 Acre GOLD MINE with Mine Shafts Artifacts & Everything Left Behind–4 Months In [51000]
+Iron & Endeavour | aviation_cars |  | 44.5 | Oct 1, 2026 | 18 | 111 | 72191 | After the Tay Disaster How the Forth Bridge Was Built [62000]
+Hari History | nostalgia |  | 44.5 | Oct 15, 2026 | 19 | 365 | 67390 | 25 Things 1970s Teachers Did That Would Get Them Fired Today [53000]
+The Fifties | nostalgia |  | 24.0 | Nov 8, 2026 | 20 | 224 | 66928 | Flying in the 1950s: The Dark Side of the Golden Age [52000]
+Vacancy Docs | nostalgia |  | 31.0 | Oct 31, 2026 | 3 | 87 | 62049 | Norfolk Is Sinking: Its Best Land Is a Dead Mall | Military Circle Mall [58748]
+The British Time Capsule | nostalgia |  | 5.9 | Nov 26, 2026 | 4 | 461 | 53936 | 1984 Britain: What Everyday Life Was Actually Like Over 40 Years Ago [76677]
+
+## Step 4b new channels against the target, by age (accounts older than their videos excluded)
+first_upload_days_ago | new_channels | with_1000_subs | pct_1000_subs | with_500_subs | with_100k_views | est_4000h_if_20pct_watched | est_4000h_if_30pct_watched | both_1000_subs_and_4000h_at_30pct | median_subs | median_lifetime_views
+0 to 14 | 70 | 2 | 2.9 | 2 | 4 | 7 | 7 | 2 | 3 | 850
+14 to 30 | 137 | 13 | 9.5 | 18 | 17 | 21 | 22 | 9 | 7 | 1663
+30 to 60 | 170 | 25 | 14.7 | 38 | 43 | 47 | 54 | 23 | 36 | 12473
+60 to 92 | 24 | 3 | 12.5 | 5 | 6 | 7 | 9 | 3 | 68 | 26286
+0 to 92 | 401 | 43 | 10.7 | 63 | 70 | 82 | 92 | 37 | 15 | 4010
+
+channels: 1513 videos: 33451

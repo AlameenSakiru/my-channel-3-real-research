@@ -1,0 +1,80 @@
+[all] channels: 651 | titles: 13892 | breakouts: 2613 | baseline breakout rate: 18.8% | videos with 50k+ views: 888 (6.4%)
+feature | titles_with | channels_with | breakouts_with | breakout_rate_pct | rate_without_pct | baseline_pct | lift_vs_baseline | p_value | share_with_50k_views_pct | share_50k_without_pct | small_sample
+ALL CAPS word (4+ letters) | 2064 | 363 | 462 | 22.4 | 18.2 | 18.8 | 1.19 | 0.0 | 7.9 | 6.1 | 
+most | 602 | 218 | 131 | 21.8 | 18.7 | 18.8 | 1.16 | 0.058 | 11.5 | 6.2 | 
+starts with Why | 865 | 260 | 189 | 21.8 | 18.6 | 18.8 | 1.16 | 0.018 | 7.4 | 6.3 | 
+a decade (e.g. 1970s) | 707 | 118 | 151 | 21.4 | 18.7 | 18.8 | 1.14 | 0.075 | 8.5 | 6.3 | 
+full documentary / documentary | 1034 | 111 | 215 | 20.8 | 18.6 | 18.8 | 1.11 | 0.09 | 7.1 | 6.3 | 
+america / american / us | 1528 | 358 | 313 | 20.5 | 18.6 | 18.8 | 1.09 | 0.076 | 6.5 | 6.4 | 
+truth / real reason / actually / really | 626 | 248 | 128 | 20.4 | 18.7 | 18.8 | 1.09 | 0.283 | 8.0 | 6.3 | 
+hype words | 622 | 199 | 126 | 20.3 | 18.7 | 18.8 | 1.08 | 0.344 | 9.0 | 6.3 | 
+any of most/biggest/last/first/only | 1356 | 455 | 268 | 19.8 | 18.7 | 18.8 | 1.05 | 0.344 | 8.3 | 6.2 | 
+contains 'why' anywhere | 1280 | 353 | 254 | 19.8 | 18.7 | 18.8 | 1.05 | 0.32 | 5.9 | 6.4 | 
+only | 112 | 95 | 22 | 19.6 | 18.8 | 18.8 | 1.04 | 0.821 | 8.0 | 6.4 | 
+starts with How | 993 | 255 | 194 | 19.5 | 18.8 | 18.8 | 1.04 | 0.543 | 6.2 | 6.4 | 
+nobody talks about / no one talks about | 103 | 36 | 20 | 19.4 | 18.8 | 18.8 | 1.03 | 0.874 | 3.9 | 6.4 | 
+first | 197 | 131 | 38 | 19.3 | 18.8 | 18.8 | 1.03 | 0.862 | 5.6 | 6.4 | 
+starts with What | 782 | 223 | 151 | 19.3 | 18.8 | 18.8 | 1.03 | 0.713 | 5.8 | 6.4 | 
+abandoned / forgotten / lost | 1242 | 364 | 241 | 19.4 | 18.8 | 18.8 | 1.03 | 0.574 | 7.0 | 6.3 | 
+hiding / hidden / secret | 597 | 234 | 115 | 19.3 | 18.8 | 18.8 | 1.02 | 0.772 | 6.9 | 6.4 | 
+a number (not a year) | 4534 | 575 | 871 | 19.2 | 18.6 | 18.8 | 1.02 | 0.4 | 7.0 | 6.1 | 
+what happened / what they found | 486 | 155 | 92 | 18.9 | 18.8 | 18.8 | 1.01 | 0.945 | 4.3 | 6.5 | 
+never / nobody / no one | 680 | 300 | 127 | 18.7 | 18.8 | 18.8 | 0.99 | 0.928 | 7.1 | 6.4 | 
+danger words | 1785 | 467 | 327 | 18.3 | 18.9 | 18.8 | 0.97 | 0.57 | 6.7 | 6.3 | 
+last | 138 | 103 | 25 | 18.1 | 18.8 | 18.8 | 0.96 | 0.834 | 5.8 | 6.4 | 
+separator ( : | - or dash ) | 6386 | 557 | 1149 | 18.0 | 19.5 | 18.8 | 0.96 | 0.023 | 5.1 | 7.5 | 
+a year (e.g. 1913) | 1455 | 312 | 251 | 17.3 | 19.0 | 18.8 | 0.92 | 0.108 | 4.9 | 6.6 | 
+biggest / largest | 328 | 176 | 56 | 17.1 | 18.9 | 18.8 | 0.91 | 0.415 | 5.2 | 6.4 | 
+still | 254 | 157 | 43 | 16.9 | 18.8 | 18.8 | 0.9 | 0.439 | 5.9 | 6.4 | 
+two sentences (. ? ! mid-title) | 1779 | 368 | 301 | 16.9 | 19.1 | 18.8 | 0.9 | 0.029 | 5.3 | 6.6 | 
+question mark | 1744 | 347 | 282 | 16.2 | 19.2 | 18.8 | 0.86 | 0.003 | 3.5 | 6.8 | 
+for sleep / to fall asleep | 397 | 44 | 62 | 15.6 | 18.9 | 18.8 | 0.83 | 0.099 | 3.0 | 6.5 | 
+length under 50 characters | 2745 | 429 | 504 | 18.4 | 18.9 | 18.8 | 0.98 | 0.502 | 7.8 | 6.1 | 
+length 50 to 90 characters | 9765 | 642 | 1846 | 18.9 | 18.6 | 18.8 | 1.01 | 0.66 | 6.1 | 7.1 | 
+length over 90 characters | 1382 | 256 | 263 | 19.0 | 18.8 | 18.8 | 1.01 | 0.825 | 5.7 | 6.5 | 
+video under 15 min | 3303 | 336 | 515 | 15.6 | 19.8 | 18.8 | 0.83 | 0.0 | 3.1 | 7.4 | 
+video 15 to 30 min | 5044 | 449 | 1009 | 20.0 | 18.1 | 18.8 | 1.06 | 0.007 | 7.2 | 5.9 | 
+video 30 to 60 min | 3676 | 362 | 726 | 19.7 | 18.5 | 18.8 | 1.05 | 0.089 | 7.6 | 6.0 | 
+video over 60 min | 1866 | 170 | 363 | 19.5 | 18.7 | 18.8 | 1.03 | 0.444 | 7.7 | 6.2 | 
+
+Biggest breakouts (by views):
+4,400,000 | x3666.67 | disasters              | TALEYE                     | The Last 77 Seconds of the Florida Learjet 60 Before The Crash
+1,900,000 | x10497.24 | rivers_water           | karidea                    | Lost Rivers Song
+1,469,846 | x4.73   | history_general        | The Merciless              | The Deadliest Booby Traps of the Vietnam War
+1,376,915 | x77.33  | rivers_water           | Ultima Terra               | CONGO | The Largest and Most Dangerous Rainforest in Africa | 4K Documentary
+1,339,312 | x7.23   | military_history       | Lived Inside               | The Real Life Inside a T-34 in the Russian Winter
+1,200,000 | x320.0  | aviation_cars          | Born to Rule               | He Divorced Her After She Took Her Lover Abroad; His Billionaire Comeback Left Her in Tears!
+1,200,000 | x60.03  | great_lakes            | Citadel Discovery          | Elon Musk’s Grok AI Was Asked About Jesus — What It Captured Was Beyond Terrifying
+1,149,023 | x26.54  | nostalgia              | Hungerwise                 | The Most Embarrassing Food Failures In History
+1,127,567 | x26.05  | nostalgia              | Hungerwise                 | Every Restaurant Chain That Completely Destroyed Itself
+1,100,000 | x282.05 | rivers_water           | Beyond The History         | Biggest Archaeological Discoveries of 2026
+1,019,351 | x3.28   | history_general        | The Merciless              | Vlad the Impaler’s Most Brutal Punishments
+1,018,279 | x14.93  | industry_mining        | American Old Times         | How America’s Loggers Lost Their Most Valuable Logs Underwater Before Chainsaws
+  972,675 | x39.22  | military_history       | The Entire War             | The ENTIRE History of the Vietnam War in 17 Minutes
+  960,000 | x27.43  | military_history       | Pure Cold War              | Soviet-Afghan War: The War That Changed the World
+  946,000 | x116.45 | aviation_cars          | The Folktale Embassy       | The Market Girl and the Prince's Convoy — A Story of Dignity and Love
+  925,000 | x817.5  | aviation_cars          | American Engine Files      | 33 Hours Flying Blind Engineering Secrets Of Lindbergh’s Spirit Of St  Louis
+  916,181 | x44.46  | roads_infrastructure   | CIVILDETECTIVE Failure Spe | BROOKLYN COLLAPSE: They Dug Next to a 1930 Cellar Wall. This is Why it Fell.
+  891,000 | x11.18  | aviation_cars          | The Backstory              | What Really Happened to Every Product Trump Put His Name On
+  862,000 | x10.82  | aviation_cars          | The Backstory              | What Really Happened to Every Building Trump Put His Name On
+  826,000 | x15.86  | exploration_survival   | Atlas One                  | He Was Left Behind on a Deserted Island for 4 Years
+  817,956 | x25.96  | science                | Quiet Science              | The Complete History of Pangea to Fall Asleep To
+  787,363 | x787.36 | railroads              | Strong Information         | LOST CIVILIZATIONS OF THE ANCIENT WORLD I THEIR RISE, FALL & HIDDEN Mysterious (In Just  25minutes)
+  773,389 | x23.01  | science                | FossilPark                 | This NEW Evidence Just Gave T. Rex a Terrifying Upgrade
+  751,686 | x92.53  | aviation_cars          | The Folktale Embassy       | The Farmer's Daughter.  Her Parents Sacrificed Everything For Her
+  732,158 | x10.31  | regional_us_history    | Unseen Planet TV           | DRIVING THE LOST HIGHWAY | America's Forgotten Towns
+  715,000 | x53.25  | old_trades_machines    | Restoration Chanel         | Restoration old broken abandoned Flycam DJI PHANTOM 3 drones | Restore flycam falls after finding it
+  686,000 | x791.23 | aviation_cars          | AbsoluteCine               | The World's Biggest Engine — How Do You Even Start It?🔥🚀
+  673,000 | x82.84  | aviation_cars          | The Folktale Embassy       | He Threw His Wife Out in the Rain. — Years Later, She Held His Company's Fate
+  657,886 | x49.0   | old_trades_machines    | Restoration Chanel         | Restoration Burned Damaged Yamaha P5000S Professional Power Amplifer - Can I Bring It Back to LIFE?
+  656,293 | x570.69 | aviation_cars          | Vintage Wings              | The Boeing 377 Stratocruiser Was Luxurious, But Dangerous
+  630,000 | x7.9    | aviation_cars          | The Backstory              | What Really Happened to Every Plane Trump Bragged About
+  629,000 | x42.09  | cities_architecture    | Earth Unknown              | Living in CHINA: How People Live in a Future Country Amid Destructive Floods | 4K Travel Documentary
+  624,000 | x160.0  | rivers_water           | Beyond The History         | Ice Mummy Found in Canada: Who Was Kwäday Dän Ts’ìnchi?
+  619,921 | x17.5   | space                  | History of the Future      | We Returned to Earth 4,000 Years Later | Sci-Fi Documentary
+  618,000 | x101.78 | science                | PlanetGeo                  | 300 Million Years Ago: When INSECTS Were Bigger Than Us
+  611,000 | x8.14   | old_trades_machines    | Skills Restoration         | Everyone Was Wrong 😳 100+ Year-Old Mystery Restoration
+  595,000 | x29.13  | disasters              | DOC by ND                  | Morbi Dam Disaster 1979: जिस दिन मच्छू नदी ने पूरा शहर डुबो दिया |
+  589,000 | x13.61  | nostalgia              | Hungerwise                 | Every Type of Steak Explained
+  581,000 | x11.15  | exploration_survival   | Atlas One                  | Two Men Survived 2 Years in the Desert: True Survival Story
+  572,746 | x572.75 | archaeology_mysteries  | Archaeological Report      | 19,000-Year-Old Discovery in Pennsylvania Rewrites American History

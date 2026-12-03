@@ -12,6 +12,8 @@ Why this one, in numbers:
 - 17 of 39 small military channels (44%, likely range 29% to 59%) had a video over 50,000 views in the last six months, against 28% for all 887 small channels.
 - The only English-language channel in the whole sample that passed 1,000 subscribers within 14 days of its first upload is in this niche: [AWM Cold War](https://www.youtube.com/channel/UCSXgV7_wwR2KcQoMAoopcrg), 13 days, 13 videos, 5,940 subscribers.
 
+**Topic type.** Within the niche, videos about life inside a named machine with its crew had the best measured odds: 21% passed 50,000 views against 8% for all videos (12% when the leading channel is left out). The ten topics to start with are in the Update section near the end.
+
 **The honest odds on 14 days.** I measured 70 new channels whose first upload was 14 days ago or less. Two had 1,000 subscribers, and one of those is in Japanese. That is 3%, and the sample over-counts winners because it was found through search. A second, less flattering check: across 44 subjects in the recommended niche, 204 long videos were uploaded in the last month; the median had 144 views, 15 (7%) passed 10,000 and 6 (3%) passed 50,000. Treat 14 days as a stretch outcome. Among the new channels that did reach 1,000 subscribers, most were 30 to 60 days old.
 
 **Subscribers are the hard part, not watch hours.** The median channel in the sample gains 0.40 subscribers per 100 views, so 1,000 subscribers takes about 250,000 views (about 330,000 in the military niche, where the median is 0.30). 4,000 watch hours takes only about 40,000 to 60,000 views of 20-minute videos if viewers watch 20% to 30% of each (that share is my assumption; watch time is not public).
@@ -423,6 +425,8 @@ These are associations in other people's channels, not guarantees. The effect si
 
 ### 10 first video ideas
 
+**Superseded.** A later measurement (see "Update: measured odds by niche, and the topic type that wins" below) found that this type of idea performs at the baseline and that "life inside the machine" videos do better. Use the ten topics in the Update. This section is kept to show the method.
+
 I first drafted ten ideas by instinct, then checked them against live search and threw most of them away: Camp Century had 18 long videos uploaded this month with a median of 105 views, the Greenbrier bunker 12, the Alaska Highway 15. So 44 subjects were tested and ten were kept by a fixed rule: **at least 4 existing videos over 100,000 views (people do watch the subject) and no more than 4 long videos uploaded this month (it is not being flooded right now).**
 
 | # | Working title | Subject | Existing videos over 100k | Biggest existing video | Long uploads this month (best) |
@@ -456,6 +460,69 @@ Read this table carefully:
 - **Checkpoints from the benchmark table in Step 4.** At day 14: above about 850 views and 3 subscribers is better than the median new channel; above about 9,400 views and 28 subscribers is top quarter; above about 48,000 views and 270 subscribers is top tenth. At day 30: top quarter is about 13,000 views; top tenth is about 142,000 views and 855 subscribers.
 - **A reasonable rule:** judge after 10 to 12 videos, around day 30, not after 6. If no video has passed a few thousand views by then, change the sub-topic or title approach before changing the niche.
 - **Apply as soon as both numbers are met**, and before 1 February 2027 if you can.
+
+## Update: measured odds by niche, and the topic type that wins
+
+Added after the first version of this report, in answer to "measure the odds and choose the best one". It changes the video ideas, not the niche.
+
+### Odds by niche for a brand-new channel
+
+New channels only (first upload within 3 months, 30 videos or fewer, account not older than its videos). "Both targets" uses the assumed 30% watched. The video columns count every video at least 7 days old on those channels.
+
+{{odds_lane}}
+
+*File: results/odds_by_lane.csv*
+
+Military leads on every column: 37% of new channels at 1,000 subscribers against 10% across all usable niches, and 14.9% of their videos over 50,000 views against 3.6%. Among channels 30 days old or less, 3 of 11 military channels were already at 1,000 subscribers (27%); every other group was between 3% and 9% (results/odds_by_lane_by_age.csv). The survival row is close but is 6 channels and was dropped in Step 8 for unverifiable stories. The ranges are wide: military's true share could be anywhere from 19% to 59%.
+
+### Odds by topic type inside the leading niches
+
+Every video at least 7 days old on small channels (under 20,000 subscribers) in military, ships, railroads, aviation, vehicles and Great Lakes, with channels flagged for invented stories removed: 127 channels, 2,506 videos. A video is counted under a topic type when its title contains that type's words, so a video can count under more than one.
+
+{{odds_topic}}
+
+*File: results/odds_by_topic_top_lanes.csv*
+
+**"Life inside the machine" is the best topic type with a usable sample**: 21.2% of those videos passed 50,000 views against 8.2% for all videos. Two cautions. First, 11 of the 21 winners belong to one channel (Lived Inside); without it the figure is 11.6% (10 of 86), still above the baseline. Second, in 13 of the 18 channels that make both kinds of video, the "life inside" videos had the higher median. The two rows above it are 7 and 28 videos and are the policy-risk formats from Step 8.
+
+The type my first ten ideas used, "why it is still there", scored 8.5%, which is the baseline. Cold War sites and bunkers scored 9.9% with a median of only 155 views.
+
+### A second check that does not rely on the sample
+
+For 30 "life inside" subjects I read what was uploaded this month, as in Appendix B. Compared with the site subjects checked earlier:
+
+| Subject type | Long videos uploaded this month | Median views | Over 10,000 views | Over 50,000 views |
+|---|---|---|---|---|
+| Sites and "why is it still there" (37 subjects) | 153 | 127 | 10 (6.5%) | 3 (2.0%) |
+| Crewed machines and "life inside" (37 subjects) | 212 | 178 | 34 (16.0%) | 19 (9.0%) |
+| The same, without the channel Lived Inside | 208 | 173 | 30 (14.4%) | 16 (7.7%) |
+
+*Files: results/extra_video_idea_demand_check.csv, results/extra_video_idea_demand_check_life_inside.csv*
+
+Videos about crewed machines were about two and a half times as likely to pass 10,000 views. The matching is by subject word, so some of the winners are large channels covering submarines or carriers in other ways. And the median is still under 200 views: most uploads fail in both groups. Winners this month include Inside Armor ("How 5 Men Ate, Slept & Survived Inside a Sherman Tank", 535,266), Behind The Armor (267,660), Hidden Warworks (136,227) and Crew Chief's Notebook (206,800); imitators with almost the same titles got 102, 527 and 1,048 views.
+
+### The choice, and ten topics picked by rule
+
+**Niche: military history. Topic type: life inside a named machine with its crew.** Ships and submarines had the best subject odds on a fair sample (11.3% over 50,000 views, 150 videos); Vietnam-era subjects scored 19% but on only 21 videos.
+
+Rule for the topics: at least 4 existing videos over 100,000 views on the subject, and no more than 5 long videos uploaded on it this month. The most copied subjects fail it: Sherman tank (14 uploads this month), B-17 (14), ball turret (15), U-boat (10), Panther (10).
+
+| # | Working title | Existing videos over 100k | Long uploads this month | Best of them |
+|---|---|---|---|---|
+| 1 | Twelve Months Inside a River Patrol Boat in the Mekong Delta | 7 | 2 | 11,637 |
+| 2 | Life Inside a PT Boat on a Night Patrol | 7 | 4 | 1,013 |
+| 3 | Five Men Inside a Churchill Tank in Normandy | 8 | 2 | 390 |
+| 4 | One Mission Inside a B-24 Liberator | 4 | 2 | 161 |
+| 5 | 24 Hours Inside a B-52 on Nuclear Airborne Alert | 6 | 4 | 6,335 |
+| 6 | 24 Hours Inside a Minuteman Launch Capsule | 7 | 4 | 1,786 |
+| 7 | Four Men Inside a Titan II Silo on a 24-Hour Alert | 8 | 3 | 62,608 (a different angle) |
+| 8 | Life Below the Flight Deck of a WW2 Aircraft Carrier | 6 | 5 | 236,831 |
+| 9 | Life on a Texas Tower Radar Platform in the North Atlantic | 4 | 3 | 371 |
+| 10 | Life in the Engine Room of a Fletcher-Class Destroyer | 11 | 5 | 27,796 |
+
+Number 10 passes the rule, but Lived Inside published a destroyer video five days before this check, so it competes directly with the leader. The facts behind each title (crew sizes, tour lengths) must be checked against primary sources when scripted. These topics replace the ten in Step 9. All 30 subjects checked:
+
+{{ideas_life}}
 
 ---
 

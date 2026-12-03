@@ -1,0 +1,16 @@
+topic,videos,channels,pct_10k,pct_50k,ci95_low_50k,ci95_high_50k,median_views,breakout_rate_pct,small_sample
+what the enemy thought / 'they asked',7,5,28.6,28.6,8.2,64.1,530,0.0,yes
+atrocity / execution / camps,28,10,35.7,25.0,12.7,43.4,5042,28.6,yes
+life inside / daily life of a crew,99,37,38.4,21.2,14.3,30.3,4873,31.3,
+Vietnam / Korea / modern wars,21,11,42.9,19.0,7.7,40.0,439,19.0,yes
+whole war or history 'explained' / 'entire',137,25,34.3,13.1,8.5,19.8,1147,16.1,
+warships and submarines,150,39,29.3,11.3,7.2,17.4,915,22.0,
+"Cold War, nuclear, missiles, bunkers",71,26,18.3,9.9,4.9,19.0,155,16.9,
+military aircraft,113,42,15.0,9.7,5.5,16.6,523,14.2,
+why it is still there / what happened to it,212,57,21.2,8.5,5.4,13.0,1476,21.7,
+tanks and armour,52,22,23.1,7.7,3.0,18.2,552,25.0,
+"merchant and lake ships, wrecks",173,26,15.6,7.5,4.4,12.4,521,27.7,
+World War II,271,57,21.0,7.4,4.8,11.1,945,19.9,
+locomotives and railroads,457,44,22.5,5.9,4.1,8.5,2018,21.7,
+engineering: why it worked or failed,188,62,21.3,5.3,2.9,9.5,1144,19.7,
+ALL videos in these niches,2506,127,22.7,8.2,,,1224,19.1,

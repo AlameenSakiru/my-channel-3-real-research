@@ -218,3 +218,20 @@ md("ideas_all", ["Subject", "Existing videos with 100k+ views", "Biggest existin
      x["this_month_long_on_topic"], n(x["this_month_median_views"]),
      f'{vlink(x["this_month_biggest"], x["this_month_biggest_id"])} ({n(x["this_month_biggest_views"])})' if x["this_month_biggest"] else ""] for x in r])
 print("extra tables done")
+
+# ---- update: odds by niche, odds by topic type, second demand check
+r = rd("results/odds_by_lane.csv")
+md("odds_lane", ["Niche", "New channels", "At 1,000 subs", "Share", "95% range", "Both targets (est.)", "With a 30k+ hit", "Videos counted", "Videos over 10k", "Videos over 50k", "Small sample?"],
+   [[nice(x["lane"]) if not x["lane"].startswith("ALL") else "**All usable niches**", x["new_channels"], x["at_1000_subs"], f'{x["pct_1000_subs"]}%', f'{x["ci95_low"]} to {x["ci95_high"]}%',
+     x["both_targets_est"], f'{x["with_30k_hit"]} ({x["pct_hit"]}%)', n(x["videos_7d_plus"]), f'{x["pct_videos_10k"]}%', f'{x["pct_videos_50k"]}%', x["small_sample"]]
+    for x in r if int(x["new_channels"]) >= 6 or x["lane"].startswith("ALL")])
+r = rd("results/odds_by_topic_top_lanes.csv")
+md("odds_topic", ["Topic type (matched on title words)", "Videos", "Channels", "Over 10k views", "Over 50k views", "95% range for 50k", "Median views", "Small sample?"],
+   [[x["topic"] if not x["topic"].startswith("ALL") else "**All videos in these niches**", n(x["videos"]), x["channels"], f'{x["pct_10k"]}%', f'{x["pct_50k"]}%',
+     f'{x["ci95_low_50k"]} to {x["ci95_high_50k"]}%' if x["ci95_low_50k"] != "" else "", n(x["median_views"]), x["small_sample"]] for x in r])
+r = rd("results/extra_video_idea_demand_check_life_inside.csv")
+md("ideas_life", ["Subject", "Existing videos with 100k+ views", "Biggest existing video (views)", "Long videos uploaded this month", "Of those, over 10k", "Their median views", "Best of them (views)"],
+   [[x["idea"], x["alltime_with_100k_views"], f'{vlink(x["biggest_video"], x["biggest_video_id"])} ({n(x["biggest_video_views"])})' if x["biggest_video"] else "",
+     x["this_month_long_on_topic"], x["this_month_with_10k_views"], n(x["this_month_median_views"]),
+     f'{vlink(x["this_month_biggest"], x["this_month_biggest_id"])} ({n(x["this_month_biggest_views"])})' if x["this_month_biggest"] else ""] for x in r])
+print("update tables done")

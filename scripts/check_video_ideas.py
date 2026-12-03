@@ -57,6 +57,41 @@ IDEAS = [  # (idea, search words, words a title must contain to count as on-topi
     ("Life inside a B-17", "life inside b-17 crew mission", r"b-17|flying fortress"),
     ("Life in a Minuteman launch capsule", "minuteman missile launch control crew life", r"minuteman|missile"),
 ]
+IDEAS_LIFE = [  # second round: "life inside the machine" subjects (the topic type with the best measured odds)
+    ("Type VII U-boat", "life inside a type vii u-boat crew", r"u-boat|uboat|type vii"),
+    ("B-29 Superfortress", "life inside a b-29 crew mission", r"b-29|superfortress"),
+    ("Lancaster bomber", "life inside a lancaster bomber crew", r"lancaster"),
+    ("PT boat", "life aboard a pt boat ww2 crew", r"pt boat|pt-\d+|torpedo boat"),
+    ("LST landing ship", "life aboard an lst landing ship ww2", r"\blst\b|landing ship"),
+    ("Fletcher-class destroyer", "life aboard a fletcher class destroyer ww2", r"destroyer|fletcher|tin can"),
+    ("Iowa-class battleship", "life aboard an iowa class battleship crew", r"battleship|iowa|missouri|new jersey"),
+    ("Essex-class carrier", "life aboard essex class carrier ww2 crew", r"essex|carrier"),
+    ("Nuclear attack submarine, Cold War", "life aboard a cold war nuclear attack submarine", r"submarine"),
+    ("Flower-class corvette", "life aboard a flower class corvette atlantic convoy", r"corvette|flower.class|convoy"),
+    ("Huey helicopter crew, Vietnam", "life of a huey helicopter crew vietnam", r"huey|helicopter"),
+    ("River patrol boat, Vietnam", "life aboard a pbr river patrol boat vietnam", r"pbr|river patrol|swift boat|brown water"),
+    ("Firebase, Vietnam", "life on a firebase vietnam war daily", r"firebase|fire base|fire support base"),
+    ("M113 / armoured personnel carrier", "life inside m113 apc crew vietnam", r"m113|apc|personnel carrier"),
+    ("WW1 Mark I tank", "life inside a ww1 tank crew mark iv", r"ww1|wwi|world war (one|1|i)\b|mark (i|iv|v)\b|first tanks?"),
+    ("Churchill / British tank crew", "life inside a churchill tank crew ww2", r"churchill|cromwell|british tank"),
+    ("Panther / German tank crew", "life inside a panther tank crew", r"panther|panzer"),
+    ("PBY Catalina flying boat", "life aboard a pby catalina crew patrol", r"catalina|pby|flying boat"),
+    ("B-24 Liberator", "life inside a b-24 liberator crew", r"b-24|liberator"),
+    ("Ball turret gunner", "ball turret gunner b-17 what it was like", r"ball turret|turret gunner|tail gunner|gunner"),
+    ("Lightship crew", "life aboard a lightship crew", r"lightship|light vessel"),
+    ("Icebreaker / Antarctic station", "life at an antarctic station 1950s operation deep freeze", r"antarctic|deep freeze|icebreaker|south pole"),
+    ("DEW Line station crew", "life at a dew line station arctic crew", r"dew line|radar station|arctic"),
+    ("Nike missile battery crew", "life at a nike missile battery crew", r"nike"),
+    ("Titan II launch crew", "titan ii launch crew 24 hour alert life", r"titan"),
+    ("SR-71 crew", "what it was like to fly the sr-71 crew", r"sr-71|blackbird"),
+    ("Troopship", "life aboard a ww2 troopship crossing", r"troopship|troop ship|queen mary|crossing"),
+    ("Hospital ship / MASH", "life in a mash unit korean war", r"mash|field hospital|hospital ship"),
+    ("Cold War missile cruiser / aircraft carrier 1960s", "life aboard a 1960s navy aircraft carrier vietnam yankee station", r"carrier|yankee station"),
+    ("Soviet submarine crew", "life aboard a soviet submarine crew cold war", r"soviet|submarine|k-19|k-\d+"),
+]
+OUTNAME = "extra_video_idea_demand_check.csv"
+if len(sys.argv) > 1 and sys.argv[1] == "life":
+    IDEAS = IDEAS_LIFE; OUTNAME = "extra_video_idea_demand_check_life_inside.csv"
 PAGES = {"A": "", "B": "&sp=EgYIBBABGAI%253D"}
 slug = lambda s: re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
 out = []
@@ -95,7 +130,7 @@ try:
                     "page_failed": "yes" if (not res["A"] or res.get("B") is None) else ""})
 except BotCheck as e:
     log("BOT CHECK - stopping", e); sys.exit(2)
-w = csv.DictWriter(open(os.path.join(ROOT, "results", "extra_video_idea_demand_check.csv"), "w", newline=""), list(out[0].keys()))
+w = csv.DictWriter(open(os.path.join(ROOT, "results", OUTNAME), "w", newline=""), list(out[0].keys()))
 w.writeheader(); w.writerows(out)
 for r in out:
     print(f'{r["idea"][:36]:36} | all-time on-topic {r["alltime_on_topic_videos"]:>2}, 100k+ {r["alltime_with_100k_views"]:>2}, top {r["biggest_video_views"]:>9} | this month {r["this_month_long_on_topic"]:>2}, 10k+ {r["this_month_with_10k_views"]}, median {r["this_month_median_views"]}, best {r["this_month_biggest_views"]} {r["this_month_biggest"][:50]} / {r["this_month_biggest_channel"]}')

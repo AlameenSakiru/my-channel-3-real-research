@@ -12,6 +12,8 @@ Why this one, in numbers:
 - 17 of 39 small military channels (44%, likely range 29% to 59%) had a video over 50,000 views in the last six months, against 28% for all 887 small channels.
 - The only English-language channel in the whole sample that passed 1,000 subscribers within 14 days of its first upload is in this niche: [AWM Cold War](https://www.youtube.com/channel/UCSXgV7_wwR2KcQoMAoopcrg), 13 days, 13 videos, 5,940 subscribers.
 
+**Topic type.** Within the niche, videos about life inside a named machine with its crew had the best measured odds: 21% passed 50,000 views against 8% for all videos (12% when the leading channel is left out). The ten topics to start with are in the Update section near the end.
+
 **The honest odds on 14 days.** I measured 70 new channels whose first upload was 14 days ago or less. Two had 1,000 subscribers, and one of those is in Japanese. That is 3%, and the sample over-counts winners because it was found through search. A second, less flattering check: across 44 subjects in the recommended niche, 204 long videos were uploaded in the last month; the median had 144 views, 15 (7%) passed 10,000 and 6 (3%) passed 50,000. Treat 14 days as a stretch outcome. Among the new channels that did reach 1,000 subscribers, most were 30 to 60 days old.
 
 **Subscribers are the hard part, not watch hours.** The median channel in the sample gains 0.40 subscribers per 100 views, so 1,000 subscribers takes about 250,000 views (about 330,000 in the military niche, where the median is 0.30). 4,000 watch hours takes only about 40,000 to 60,000 views of 20-minute videos if viewers watch 20% to 30% of each (that share is my assumption; watch time is not public).
@@ -742,6 +744,8 @@ These are associations in other people's channels, not guarantees. The effect si
 
 ### 10 first video ideas
 
+**Superseded.** A later measurement (see "Update: measured odds by niche, and the topic type that wins" below) found that this type of idea performs at the baseline and that "life inside the machine" videos do better. Use the ten topics in the Update. This section is kept to show the method.
+
 I first drafted ten ideas by instinct, then checked them against live search and threw most of them away: Camp Century had 18 long videos uploaded this month with a median of 105 views, the Greenbrier bunker 12, the Alaska Highway 15. So 44 subjects were tested and ten were kept by a fixed rule: **at least 4 existing videos over 100,000 views (people do watch the subject) and no more than 4 long videos uploaded this month (it is not being flooded right now).**
 
 | # | Working title | Subject | Existing videos over 100k | Biggest existing video | Long uploads this month (best) |
@@ -775,6 +779,139 @@ Read this table carefully:
 - **Checkpoints from the benchmark table in Step 4.** At day 14: above about 850 views and 3 subscribers is better than the median new channel; above about 9,400 views and 28 subscribers is top quarter; above about 48,000 views and 270 subscribers is top tenth. At day 30: top quarter is about 13,000 views; top tenth is about 142,000 views and 855 subscribers.
 - **A reasonable rule:** judge after 10 to 12 videos, around day 30, not after 6. If no video has passed a few thousand views by then, change the sub-topic or title approach before changing the niche.
 - **Apply as soon as both numbers are met**, and before 1 February 2027 if you can.
+
+## Update: measured odds by niche, and the topic type that wins
+
+Added after the first version of this report, in answer to "measure the odds and choose the best one". It changes the video ideas, not the niche.
+
+### Odds by niche for a brand-new channel
+
+New channels only (first upload within 3 months, 30 videos or fewer, account not older than its videos). "Both targets" uses the assumed 30% watched. The video columns count every video at least 7 days old on those channels.
+
+| Niche | New channels | At 1,000 subs | Share | 95% range | Both targets (est.) | With a 30k+ hit | Videos counted | Videos over 10k | Videos over 50k | Small sample? |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Military and war history | 19 | 7 | 36.8% | 19.1 to 59.0% | 6 | 7 (36.8%) | 168 | 32.1% | 14.9% |  |
+| Survival and exploration | 6 | 2 | 33.3% | 9.7 to 70.0% | 2 | 3 (50.0%) | 49 | 36.7% | 10.2% | yes |
+| Ships and maritime | 7 | 2 | 28.6% | 8.2 to 64.1% | 1 | 2 (28.6%) | 63 | 15.9% | 6.3% | yes |
+| Science and nature | 16 | 4 | 25.0% | 10.2 to 49.5% | 4 | 5 (31.2%) | 200 | 11.0% | 3.0% |  |
+| Cars, vehicles and machines | 10 | 2 | 20.0% | 5.7 to 51.0% | 2 | 4 (40.0%) | 119 | 16.0% | 4.2% | yes |
+| US states, towns and regions | 22 | 4 | 18.2% | 7.3 to 38.5% | 4 | 6 (27.3%) | 236 | 14.0% | 5.5% |  |
+| Engineering and infrastructure | 20 | 3 | 15.0% | 5.2 to 36.0% | 2 | 6 (30.0%) | 231 | 7.4% | 3.0% |  |
+| Aviation | 8 | 1 | 12.5% | 2.2 to 47.1% | 1 | 3 (37.5%) | 69 | 29.0% | 10.1% | yes |
+| Brands and business history | 43 | 5 | 11.6% | 5.1 to 24.5% | 5 | 7 (16.3%) | 511 | 10.2% | 4.5% |  |
+| Life in past decades (nostalgia) | 26 | 3 | 11.5% | 4.0 to 29.0% | 3 | 8 (30.8%) | 284 | 9.5% | 4.6% |  |
+| Railroads | 13 | 1 | 7.7% | 1.4 to 33.3% | 1 | 3 (23.1%) | 155 | 11.6% | 3.2% | yes |
+| General history (other) | 54 | 3 | 5.6% | 1.9 to 15.1% | 1 | 2 (3.7%) | 437 | 1.8% | 0.9% |  |
+| World places and geography | 18 | 1 | 5.6% | 1.0 to 25.8% | 1 | 2 (11.1%) | 153 | 12.4% | 5.9% |  |
+| Abandoned places | 15 | 0 | 0.0% | 0 to 20.4% | 0 | 2 (13.3%) | 148 | 2.0% | 0.7% |  |
+| Ancient and medieval history | 7 | 0 | 0.0% | 0 to 35.4% | 0 | 1 (14.3%) | 80 | 1.2% | 0.0% | yes |
+| Cities and architecture | 11 | 0 | 0.0% | 0.0 to 25.9% | 0 | 1 (9.1%) | 50 | 2.0% | 0.0% | yes |
+| Disasters | 21 | 0 | 0.0% | 0 to 15.5% | 0 | 3 (14.3%) | 205 | 8.8% | 2.0% |  |
+| Great Lakes | 7 | 0 | 0.0% | 0 to 35.4% | 0 | 1 (14.3%) | 51 | 5.9% | 2.0% | yes |
+| Industry and mining | 15 | 0 | 0.0% | 0 to 20.4% | 0 | 3 (20.0%) | 167 | 3.0% | 0.6% |  |
+| Old work and daily life | 17 | 0 | 0.0% | 0 to 18.4% | 0 | 2 (11.8%) | 225 | 3.1% | 1.3% |  |
+| Sleep history | 14 | 0 | 0.0% | 0 to 21.5% | 0 | 1 (7.1%) | 111 | 0.9% | 0.0% | yes |
+| **All usable niches** | 375 | 38 | 10.1% | 7.5 to 13.6% | 33 | 72 (19.2%) | 3,757 | 9.5% | 3.6% |  |
+
+*File: results/odds_by_lane.csv*
+
+Military leads on every column: 37% of new channels at 1,000 subscribers against 10% across all usable niches, and 14.9% of their videos over 50,000 views against 3.6%. Among channels 30 days old or less, 3 of 11 military channels were already at 1,000 subscribers (27%); every other group was between 3% and 9% (results/odds_by_lane_by_age.csv). The survival row is close but is 6 channels and was dropped in Step 8 for unverifiable stories. The ranges are wide: military's true share could be anywhere from 19% to 59%.
+
+### Odds by topic type inside the leading niches
+
+Every video at least 7 days old on small channels (under 20,000 subscribers) in military, ships, railroads, aviation, vehicles and Great Lakes, with channels flagged for invented stories removed: 127 channels, 2,506 videos. A video is counted under a topic type when its title contains that type's words, so a video can count under more than one.
+
+| Topic type (matched on title words) | Videos | Channels | Over 10k views | Over 50k views | 95% range for 50k | Median views | Small sample? |
+|---|---|---|---|---|---|---|---|
+| what the enemy thought / 'they asked' | 7 | 5 | 28.6% | 28.6% | 8.2 to 64.1% | 530 | yes |
+| atrocity / execution / camps | 28 | 10 | 35.7% | 25.0% | 12.7 to 43.4% | 5,042 | yes |
+| life inside / daily life of a crew | 99 | 37 | 38.4% | 21.2% | 14.3 to 30.3% | 4,873 |  |
+| Vietnam / Korea / modern wars | 21 | 11 | 42.9% | 19.0% | 7.7 to 40.0% | 439 | yes |
+| whole war or history 'explained' / 'entire' | 137 | 25 | 34.3% | 13.1% | 8.5 to 19.8% | 1,147 |  |
+| warships and submarines | 150 | 39 | 29.3% | 11.3% | 7.2 to 17.4% | 915 |  |
+| Cold War, nuclear, missiles, bunkers | 71 | 26 | 18.3% | 9.9% | 4.9 to 19.0% | 155 |  |
+| military aircraft | 113 | 42 | 15.0% | 9.7% | 5.5 to 16.6% | 523 |  |
+| why it is still there / what happened to it | 212 | 57 | 21.2% | 8.5% | 5.4 to 13.0% | 1,476 |  |
+| tanks and armour | 52 | 22 | 23.1% | 7.7% | 3.0 to 18.2% | 552 |  |
+| merchant and lake ships, wrecks | 173 | 26 | 15.6% | 7.5% | 4.4 to 12.4% | 521 |  |
+| World War II | 271 | 57 | 21.0% | 7.4% | 4.8 to 11.1% | 945 |  |
+| locomotives and railroads | 457 | 44 | 22.5% | 5.9% | 4.1 to 8.5% | 2,018 |  |
+| engineering: why it worked or failed | 188 | 62 | 21.3% | 5.3% | 2.9 to 9.5% | 1,144 |  |
+| **All videos in these niches** | 2,506 | 127 | 22.7% | 8.2% |  | 1,224 |  |
+
+*File: results/odds_by_topic_top_lanes.csv*
+
+**"Life inside the machine" is the best topic type with a usable sample**: 21.2% of those videos passed 50,000 views against 8.2% for all videos. Two cautions. First, 11 of the 21 winners belong to one channel (Lived Inside); without it the figure is 11.6% (10 of 86), still above the baseline. Second, in 13 of the 18 channels that make both kinds of video, the "life inside" videos had the higher median. The two rows above it are 7 and 28 videos and are the policy-risk formats from Step 8.
+
+The type my first ten ideas used, "why it is still there", scored 8.5%, which is the baseline. Cold War sites and bunkers scored 9.9% with a median of only 155 views.
+
+### A second check that does not rely on the sample
+
+For 30 "life inside" subjects I read what was uploaded this month, as in Appendix B. Compared with the site subjects checked earlier:
+
+| Subject type | Long videos uploaded this month | Median views | Over 10,000 views | Over 50,000 views |
+|---|---|---|---|---|
+| Sites and "why is it still there" (37 subjects) | 153 | 127 | 10 (6.5%) | 3 (2.0%) |
+| Crewed machines and "life inside" (37 subjects) | 212 | 178 | 34 (16.0%) | 19 (9.0%) |
+| The same, without the channel Lived Inside | 208 | 173 | 30 (14.4%) | 16 (7.7%) |
+
+*Files: results/extra_video_idea_demand_check.csv, results/extra_video_idea_demand_check_life_inside.csv*
+
+Videos about crewed machines were about two and a half times as likely to pass 10,000 views. The matching is by subject word, so some of the winners are large channels covering submarines or carriers in other ways. And the median is still under 200 views: most uploads fail in both groups. Winners this month include Inside Armor ("How 5 Men Ate, Slept & Survived Inside a Sherman Tank", 535,266), Behind The Armor (267,660), Hidden Warworks (136,227) and Crew Chief's Notebook (206,800); imitators with almost the same titles got 102, 527 and 1,048 views.
+
+### The choice, and ten topics picked by rule
+
+**Niche: military history. Topic type: life inside a named machine with its crew.** Ships and submarines had the best subject odds on a fair sample (11.3% over 50,000 views, 150 videos); Vietnam-era subjects scored 19% but on only 21 videos.
+
+Rule for the topics: at least 4 existing videos over 100,000 views on the subject, and no more than 5 long videos uploaded on it this month. The most copied subjects fail it: Sherman tank (14 uploads this month), B-17 (14), ball turret (15), U-boat (10), Panther (10).
+
+| # | Working title | Existing videos over 100k | Long uploads this month | Best of them |
+|---|---|---|---|---|
+| 1 | Twelve Months Inside a River Patrol Boat in the Mekong Delta | 7 | 2 | 11,637 |
+| 2 | Life Inside a PT Boat on a Night Patrol | 7 | 4 | 1,013 |
+| 3 | Five Men Inside a Churchill Tank in Normandy | 8 | 2 | 390 |
+| 4 | One Mission Inside a B-24 Liberator | 4 | 2 | 161 |
+| 5 | 24 Hours Inside a B-52 on Nuclear Airborne Alert | 6 | 4 | 6,335 |
+| 6 | 24 Hours Inside a Minuteman Launch Capsule | 7 | 4 | 1,786 |
+| 7 | Four Men Inside a Titan II Silo on a 24-Hour Alert | 8 | 3 | 62,608 (a different angle) |
+| 8 | Life Below the Flight Deck of a WW2 Aircraft Carrier | 6 | 5 | 236,831 |
+| 9 | Life on a Texas Tower Radar Platform in the North Atlantic | 4 | 3 | 371 |
+| 10 | Life in the Engine Room of a Fletcher-Class Destroyer | 11 | 5 | 27,796 |
+
+Number 10 passes the rule, but Lived Inside published a destroyer video five days before this check, so it competes directly with the leader. The facts behind each title (crew sizes, tour lengths) must be checked against primary sources when scripted. These topics replace the ten in Step 9. All 30 subjects checked:
+
+| Subject | Existing videos with 100k+ views | Biggest existing video (views) | Long videos uploaded this month | Of those, over 10k | Their median views | Best of them (views) |
+|---|---|---|---|---|---|---|
+| Type VII U-boat | 5 | [German WWII Submarine Walkthrough & Tour- The U995 - Type VIIC/41](https://www.youtube.com/watch?v=TbblBA4oqTY) (4,734,738) | 10 | 3 | 514 | [Every Compartment Inside a WW2 U-Boat Ranked From Safest to Deadliest](https://www.youtube.com/watch?v=aMM_Ph_tO-w) (267,660) |
+| B-29 Superfortress | 3 | [Detailed tour through a Boeing B-29 Superfortress](https://www.youtube.com/watch?v=6TcTDd2v090) (827,540) | 4 | 0 | 284 | [What It Was Like to Fight Inside a B-29 Rear Gunner Position Over Japan](https://www.youtube.com/watch?v=clfvSegASDU) (407) |
+| Lancaster bomber | 5 | [Life Inside a Lancaster Heavy Bomber (Cross Section)](https://www.youtube.com/watch?v=wG9iQKzLsV8) (1,445,436) | 7 | 4 | 12,125 | [One Night Inside a Lancaster Bomber](https://www.youtube.com/watch?v=0xeOcqYrBw8) (264,690) |
+| PT boat | 7 | [What's it like to live and work on PT-305?](https://www.youtube.com/watch?v=GK620MQdjsQ) (837,807) | 4 | 0 | 58 | [Every Position on a WWII PT Boat Ranked From Safest to Deadliest](https://www.youtube.com/watch?v=ms_A35SjUNY) (1,013) |
+| LST landing ship | 2 | [LST STORY - Landing Ship Tanks 8023a](https://www.youtube.com/watch?v=OTSqhCdgwrI) (219,714) | 4 | 1 | 71 | [Why Is a D-Day Landing Ship Still Ferrying Passengers to Long Island?](https://www.youtube.com/watch?v=AQ96Bismu1k) (83,680) |
+| Fletcher-class destroyer | 11 | [What Daily Life Is Like Aboard a U.S. Navy Destroyer](https://www.youtube.com/watch?v=tGMK58-6Nq0) (530,580) | 5 | 1 | 166 | [One Year Inside the Destroyer USS Johnston](https://www.youtube.com/watch?v=LCvRPcJJzWk) (27,796) |
+| Iowa-class battleship | 6 | [Iowa-Class Battleship Upgrades and Modern Armament](https://www.youtube.com/watch?v=oknTDB-bfFg) (1,044,490) | 11 | 1 | 364 | [Why does a 120-ton battleship barrel die after 300 shots?](https://www.youtube.com/watch?v=tl96_cC76Sc) (14,084) |
+| Essex-class carrier | 3 | [Essex Class Aircraft Carriers: Revolutionizing Modern Warfare](https://www.youtube.com/watch?v=-3TTD6fsKmM) (285,618) | 4 | 0 | 455 | [800 Sailors Died. But This Aircraft Carrier Refused to Sink. / USS Franklin 1945](https://www.youtube.com/watch?v=JqJRaA6XO0w) (1,722) |
+| Nuclear attack submarine, Cold War | 7 | [Boarding a US NAVY NUCLEAR SUBMARINE in the Arctic - Smarter Every Day 240](https://www.youtube.com/watch?v=RXXMJAU6vY8) (17,762,507) | 12 | 5 | 3,539 | [You Don't Know How Submarines *Actually* Work](https://www.youtube.com/watch?v=Lr2ShkHLoiw) (318,672) |
+| Flower-class corvette | 1 | [Why British Corvettes Cost 1/10th of a Destroyer — But Sank More U-Boats](https://www.youtube.com/watch?v=_-7XymeZ1To) (329,971) | 0 | 0 |  |  |
+| Huey helicopter crew, Vietnam | 2 | [Vietnam Huey Helicopter Pilots](https://www.youtube.com/watch?v=N5iQPo1LmSE) (794,325) | 10 | 3 | 1,969 | [A Young Huey Pilot’s First 24 Hours at Cu Chi in 1968](https://www.youtube.com/watch?v=sG1tAu3aQ1M) (206,800) |
+| River patrol boat, Vietnam | 7 | [River Patrol (PBR) / Vietnam War Documentary / BATTLEZONE S2E6](https://www.youtube.com/watch?v=ugNzxLXSxhg) (4,909,000) | 2 | 1 | 11,637 | [The HORRORS of the PBR in Vietnam — Why the VC Feared the Navy's Fiberglass Boats](https://www.youtube.com/watch?v=_pqVJmjxBhg) (11,637) |
+| Firebase, Vietnam | 2 | [The TERRIFYING Life Inside FIREBASES in Vietnam](https://www.youtube.com/watch?v=2ydbNMNVpo8) (270,614) | 3 | 0 | 292 | [What Did Grunts Do on a Firebase When the Helicopters Couldn’t Fly?](https://www.youtube.com/watch?v=mgFgdfTVP9g) (366) |
+| M113 / armoured personnel carrier | 2 | [Using M113 APCs as Tanks? The Vietnam Story](https://www.youtube.com/watch?v=OJoM4M9jr-4) (202,582) | 0 | 0 |  |  |
+| WW1 Mark I tank | 6 | [Life Inside a WWI Mk.V Tank (Cross Section)](https://www.youtube.com/watch?v=tpLnEyUA4hY) (4,454,650) | 10 | 3 | 5,331 | [The Lost WW1 Bunker / Time Team Classic Special](https://www.youtube.com/watch?v=1SW51bWvqC4) (821,044) |
+| Churchill / British tank crew | 8 | [Lindybeige and The Chieftain ramble over a Churchill tank (with added Sherman)](https://www.youtube.com/watch?v=yc78EZqHA3U) (1,141,605) | 2 | 0 | 390 | [The British Trick That Made the Churchill Capture a Tiger Without Destroying It](https://www.youtube.com/watch?v=cz90qLIW03A) (390) |
+| Panther / German tank crew | 8 | [Life Inside A Panther Turret Bunker (Cross Section)](https://www.youtube.com/watch?v=CvE-r4ver5I) (1,991,257) | 10 | 0 | 125 | [24 Hours Inside a German Panzer — A Full Day in Iron / WW2 Documentary for Sleep](https://www.youtube.com/watch?v=HVXS33ex0rU) (337) |
+| PBY Catalina flying boat | 3 | [Coastal Command / A day in the life of a Sunderland flying boat (1942)](https://www.youtube.com/watch?v=gEE2nsxlKDU) (918,917) | 5 | 4 | 136,227 | [How 8 Men Really Lived Inside a PBY Catalina](https://www.youtube.com/watch?v=nbff-66F33I) (229,279) |
+| B-24 Liberator | 4 | [Crawl through a B-24 Bomber IN FLIGHT!](https://www.youtube.com/watch?v=fcZmiFMlR3g) (3,836,065) | 2 | 0 | 161 | [How B-24 Crewmen Survived 47 Days Adrift in the Pacific](https://www.youtube.com/watch?v=c7ia_sBwHWQ) (161) |
+| Ball turret gunner | 13 | [Inside the B-17 Ball Turret](https://www.youtube.com/watch?v=MUUF_LPeTfs) (10,637,398) | 15 | 0 | 54 | [How the B-17’s Ball Turret Actually Worked](https://www.youtube.com/watch?v=iO7DX60i00Y) (362) |
+| Lightship crew | 0 | [Lighthouse on a Ship? Tour of Cheasapeake Lightship LV116](https://www.youtube.com/watch?v=Pnc8oyKDILw) (24,778) | 2 | 1 | 25,446 | [Lightship Elbe 1, 1936: They Could Not Leave – 15 Men in a Hurricane / Full Documentary](https://www.youtube.com/watch?v=xWvx8XR0v3k) (25,446) |
+| Icebreaker / Antarctic station | 2 | [Two Teens, a Ham Radio, and Operation Deep Freeze](https://www.youtube.com/watch?v=uaTm_LUifUI) (184,168) | 11 | 0 | 19 | [Operation Deep Freeze: How People Stayed the Winter in Antarctica](https://www.youtube.com/watch?v=l4SQ_SJCY9Y) (408) |
+| DEW Line station crew | 1 | [DEW LINE 1957 Documentary](https://www.youtube.com/watch?v=-Mfwcp6rTjc) (347,472) | 2 | 1 | 17,545 | [How 1950s Truckers Drove Giant Mack Trucks to the Arctic](https://www.youtube.com/watch?v=roJpcFf6BpY) (17,545) |
+| Nike missile battery crew | 1 | [Nike-Hercules - US's Surface To Air Missile with Nuclear Warheads.](https://www.youtube.com/watch?v=6lWDbwmsz9E) (333,311) | 0 | 0 |  |  |
+| Titan II launch crew | 2 | [He turned Titan II nuclear missile silo into 3-story underground home](https://www.youtube.com/watch?v=J1QTnQecz-s) (1,349,453) | 2 | 0 | 243 | [How 4 Men Really Lived 24 Hours Inside a Titan II Nuclear Missile Silo](https://www.youtube.com/watch?v=9wksod5W3gM) (243) |
+| SR-71 crew | 12 | [How the Lockheed SR-71 Blackbird Works](https://www.youtube.com/watch?v=gkyVZxtsubM) (11,906,435) | 10 | 1 | 253 | [From Blackbirds to Delta Vipers: USAF Cold War Evolution / Restored Footage](https://www.youtube.com/watch?v=8rLichvNcmw) (28,935) |
+| Troopship | 0 | [What It Was Really Like to Cross the Atlantic on a WW2 Troopship (Real Footage)](https://www.youtube.com/watch?v=p05HtYfl0AQ) (11,169) | 3 | 0 | 117 | [One American Submarine Sank a Troopship and Killed More Japanese Soldiers Than the Battle of Midway](https://www.youtube.com/watch?v=qQBwePS39yk) (374) |
+| Hospital ship / MASH | 0 | [MASH Actual Korean War film - Army H-13 helicopters at Mobile Army Surgery Hospital](https://www.youtube.com/watch?v=8VOGuYWzHCw) (30,858) | 0 | 0 |  |  |
+| Cold War missile cruiser / aircraft carrier 1960s | 0 | [USS Oriskany 1966 Yankee Station Vietnam F-8 Crusader, A-4, A-1, A-3, National Archives NARA, Airail](https://www.youtube.com/watch?v=6TQ4h5YPxMM) (80,672) | 1 | 0 | 1,474 | [What Working a 1960s Navy Carrier Flight Deck Was Really Like](https://www.youtube.com/watch?v=B9kMgHk4skk) (1,474) |
+| Soviet submarine crew | 7 | [Inside Russia’s Typhoon Submarine in the Early 2000s I SLICE HISTORY / FULL DOCUMENTARY](https://www.youtube.com/watch?v=MOLmb9wE69c) (4,212,776) | 10 | 0 | 35 | [The Horrifying Fate of the World's Deepest-Diving Submarine](https://www.youtube.com/watch?v=tsxVyG8RFFo) (7,092) |
 
 ---
 

@@ -1,0 +1,13 @@
+group,first_upload_days_ago,new_channels,at_1000_subs,pct,ci95_low,ci95_high,with_30k_hit
+military,0 to 30,11,3,27.3,9.7,56.6,3
+military,30 to 92,8,4,50.0,21.5,78.5,4
+"machines (ships, railroads, aviation, vehicles)",0 to 30,23,2,8.7,2.4,26.8,2
+"machines (ships, railroads, aviation, vehicles)",30 to 92,22,4,18.2,7.3,38.5,11
+"places (US places, world places, cities, abandoned)",0 to 30,34,1,2.9,0.5,14.9,2
+"places (US places, world places, cities, abandoned)",30 to 92,32,4,12.5,5.0,28.1,9
+"nostalgia, brands, old work",0 to 30,39,2,5.1,1.4,16.9,8
+"nostalgia, brands, old work",30 to 92,47,6,12.8,6.0,25.2,9
+"engineering, industry, science",0 to 30,25,2,8.0,2.2,25.0,5
+"engineering, industry, science",30 to 92,26,5,19.2,8.5,37.9,9
+"general history, ancient, disasters, sleep",0 to 30,56,3,5.4,1.8,14.6,1
+"general history, ancient, disasters, sleep",30 to 92,40,0,0.0,0,8.8,6

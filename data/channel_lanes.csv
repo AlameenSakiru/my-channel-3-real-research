@@ -1,0 +1,999 @@
+channel_id,name,family,lane,lane_share_pct,second_lane,second_share_pct,n_titles
+UC-7402Qp7T0-ykem9eGHQtg,WildPeak Stories,exploration_survival,space_science,100,disasters,14,7
+UC-9b7aDP6ZN0coj9-xFnrtw,Astrum,space,space_science,67,brands_business,3,30
+UC-9kVWxSUqAqEviI-potMiA,Infrastructure explained,roads_infrastructure,railroads,55,aviation,9,11
+UC-By1s7wKvguSo8vUiWi5Rw,CryptoSnake,cities_architecture,finance_ai,40,space_science,20,30
+UC-CzFjDbVlqH_mHK-oBy45Q,Nils History,archaeology_mysteries,finance_ai,73,ancient_medieval_history,53,15
+UC-FNX7r_bXsMmJVKsw2ebEA,Unknown Portals ,ghost_towns_abandoned,abandoned_ghost,100,industry_mining,50,2
+UC-L0JrlQH1a5dKoz7cbFv7Q,MOONLIT FATHOMS,maritime_ships,mixed_or_other,33,great_lakes,17,6
+UC-Laf_sKxu-3nxnnTI3WR_g,Impossible Earth,engineering,mixed_or_other,13,us_states_places,7,30
+UC-QRPODUcdhXzXiOxsOaouA,Frontiers of Infinity,archaeology_mysteries,ancient_medieval_history,67,true_crime,7,30
+UC-QTh5HFiw28MwFrmFrRjzA,Beginning To Now,history_general,mixed_or_other,38,finance_ai,31,13
+UC-TjVEuwB5EwpA4k8XQulag,Sleep On Science,science,mixed_or_other,37,ships_maritime,10,30
+UC-Zt0mEcrzGl27LwtjWKENw,Western Mine Detective,industry_mining,industry_mining,67,us_states_places,7,30
+UC-dok9dN2ZfNJoy4LT6WqSw,They Already Knew,true_crime_control,true_crime,77,aviation,3,30
+UC-erDKewTkshB4XouT2qrqQ,IndustrialX,old_trades_machines,brands_business,100,cars_vehicles,88,17
+UC0-9zSGM8djPMnk7KH4waJQ,Desert Lions,roads_infrastructure,engineering_infrastructure,100,great_lakes,0,1
+UC05uTJXL8gLnxPwqUXUZebQ,Lost America,nostalgia,decades_nostalgia,93,brands_business,3,30
+UC0BBLAPwVy4G1l-nxa497dg,The American Story - US History Documentaries,regional_us_history,mixed_or_other,7,aviation,7,14
+UC0D2w4MJDTzx8ceT1YSbiTw,Ziro History,commonwealth_history,mixed_or_other,17,ancient_medieval_history,13,30
+UC0Gv0A6oXhHrRAdV0C83iFQ,Discovery Quest,exploration_survival,mixed_or_other,27,ships_maritime,10,30
+UC0L1suV8pVgO4pCAIBNGx5w,60 Minutes Australia,disasters,mixed_or_other,3,us_states_places,3,30
+UC0LqE4_1zzXYv4ybB773GrA,EDAN TEXAS,roads_infrastructure,us_states_places,100,abandoned_ghost,10,30
+UC0OtVCbtvRfBb5pPXZKid8Q,Unseen Washington,rivers_water,us_states_places,97,brands_business,13,30
+UC0U6xziAyGe7bn4U2Ka1oEw,Bygone America,nostalgia,decades_nostalgia,43,us_states_places,29,14
+UC0Xq4qcUT1GjcdOX5jYPuBA,My Unreal Planet TV,commonwealth_history,mixed_or_other,15,old_work_and_daily_life,8,13
+UC0Y8xxZ0S1x3e9UDGyRL1sg,Unlivable Atlas,weather_natural,mixed_or_other,25,ships_maritime,12,8
+UC0bL-8XWduJy9fZrPVM3d-w,Modern Farmer,old_trades_machines,cars_vehicles,90,decades_nostalgia,7,30
+UC0bx6g2YLAiX3BfPkBCpE0w,All Out Engineering,aviation_cars,mixed_or_other,31,engineering_infrastructure,25,16
+UC0fWwb7SIXxukt93z6RNkrQ,Podcast Tales,commonwealth_history,decades_nostalgia,80,finance_ai,20,10
+UC0p5jTq6Xx_DosDFxVXnWaQ,The Economist,finance_control,mixed_or_other,33,military_war,17,30
+UC0rGE4kiKfQfOj_F7cUeCLg,Histly,history_general,mixed_or_other,50,ships_maritime,25,4
+UC0uU92xGlrMUi4HHPes3Inw,TheDeclassifiedPast,military_history,military_war,50,finance_ai,40,10
+UC0woBco6Dgcxt0h8SwyyOmw,Megaprojects,engineering,mixed_or_other,20,engineering_infrastructure,13,30
+UC16mlRbA6vVaUzDkckHtkGw,Dear Old Blighty,nostalgia,mixed_or_other,37,cars_vehicles,7,30
+UC1FacRSjmTY4dg1WqVUmBZQ,holofractal,space,space_science,61,great_lakes,0,28
+UC1JAwKeDUjN2orv5t7LWODQ,KARE 11,great_lakes,mixed_or_other,13,engineering_infrastructure,7,30
+UC1M686OJxLrxGNNVvKB-GsA,MoneyMagpie,finance_control,finance_ai,43,brands_business,7,30
+UC1NbD6pY7NehZ7MrnOZziSg,Gears picks,business_history,cars_vehicles,70,brands_business,7,30
+UC1R5T3pGSEF_TVhSw_2czHg,Architecture Uncovered,engineering,engineering_infrastructure,50,ancient_medieval_history,25,8
+UC1XKYNs6D7oAk--N-HSR64g,TerraScope Maps,places_geography,mixed_or_other,7,space_science,7,30
+UC1XSBajjwGn0CS6tGhVe97Q,The Forgotten Aisle,nostalgia,decades_nostalgia,60,brands_business,40,25
+UC1XenEF-Gia92L9_9axVtwA,Ghost Town Two,ghost_towns_abandoned,abandoned_ghost,50,us_states_places,47,30
+UC1erom3S2iyW_419djsGw4w,cvsrrailfan,railroads,mixed_or_other,24,railroads,16,25
+UC1pACXxUjIWNDuU-kY1OX0Q,Kosmo,space,space_science,47,disasters,3,30
+UC1s4h_N2io3pEoF84id1a-Q,Gregg Braden Official,history_general,mixed_or_other,13,space_science,7,30
+UC1s9576cQFdQq3QTtTxocmA,Real Crime,true_crime_control,true_crime,67,us_states_places,17,18
+UC1u-YHV4QCO5K7hJnas9rfA,America Revisited ,cities_architecture,abandoned_ghost,42,us_states_places,37,19
+UC24HyAWXxGDILc64o2spmXA,True Relics,industry_mining,ancient_medieval_history,50,sleep_history,37,30
+UC24Oq2sL4VqX3NOw2Mi7IrA,Vanished Skyline History,cities_architecture,engineering_infrastructure,50,disasters,23,30
+UC25lMQKv6QgrKEAmhMbK0gQ,The Fifties,nostalgia,decades_nostalgia,95,brands_business,10,20
+UC26FssMtVv7ihDzZzzorBxA,Border Oddities,places_geography,mixed_or_other,17,survival_stories,7,29
+UC27UhpWU_dKnufOvzX5uhDw,Polar Outpost,exploration_survival,survival_stories,62,great_lakes,0,8
+UC2AKC2ataf3T-h02AloR21w,Top Unreal Planet 4K,engineering,mixed_or_other,17,old_work_and_daily_life,13,30
+UC2CF-5q0NxY0bYlT18cyQTw,Shaft Alley,great_lakes,ships_maritime,54,engineering_infrastructure,23,13
+UC2DtdTlm-M44V-G69niX-yw,Giants of Construction,old_trades_machines,brands_business,100,us_states_places,30,27
+UC2FAHHJz1rLyBk7bky8nWBQ,Disasters At Sea,maritime_ships,ships_maritime,100,disasters,100,15
+UC2FzGIQka_5gflW3VUpNYYg,America's Lost Industries,ghost_towns_abandoned,brands_business,100,industry_mining,100,1
+UC2MxJk1J0KwIqv85ynGk6JQ,Vexoria X,regional_us_history,brands_business,50,ancient_medieval_history,50,2
+UC2YHYn047fkAob8Od3leQjw,Ethos,cities_architecture,ancient_medieval_history,43,brands_business,30,30
+UC2_sQgiZipOOv1-bmADy2qg,Sage,railroads,disasters,100,ships_maritime,25,8
+UC2jAc3ifBNVT03iLjXSRPwQ,Quanta,places_geography,mixed_or_other,17,finance_ai,10,30
+UC2kbH0r94emIBtlji3YJ-SQ,History Of Britain,history_general,mixed_or_other,14,military_war,14,7
+UC2lyVBMDGmaCBBUaWnFueVg,Steve Blessing ,cities_architecture,us_states_places,50,engineering_infrastructure,8,12
+UC2taj8m6AKja_4BEM_Ald9g,Cosmic - Space Documentaries,space,mixed_or_other,38,great_lakes,0,21
+UC2uWDoWjt5RxLiGZt3C3VOw,The file,true_crime_control,mixed_or_other,3,ancient_medieval_history,3,30
+UC32Km2_H8Lo5Ulop6Nhzwug,Sleepy History Channel,sleep_history,sleep_history,80,ancient_medieval_history,33,30
+UC32lwa_r-crGNiUT2ZW7iPQ,Heroes and Legends Documentary Channel,exploration_survival,mixed_or_other,33,brands_business,13,30
+UC34QPtcHo6Ucx27YhAr5OWg,Cosmos Documentary,space,space_science,89,disasters,11,18
+UC38WpfKtu2PQ1N4zEiqxU3A,Big Ships!,maritime_ships,ships_maritime,57,military_war,14,14
+UC38kQlOJHBnKNg2PAlI0XbA,Postmortem Lab,disasters,disasters,59,us_states_places,23,22
+UC39aOSx1znqpiQjKb5MOe_A,Before Us,weather_natural,mixed_or_other,10,military_war,10,20
+UC3AlP2yE-V8cSr7UpB-uvKA, Lucas Abandoned Places,ghost_towns_abandoned,us_states_places,100,abandoned_ghost,100,4
+UC3H5Sva35QJEZB9-k0fcmvg,History In Bones,history_general,ancient_medieval_history,75,sleep_history,8,12
+UC3Jf0gHAqwUjq-1k9WR1t5g,Ruin Road,nostalgia,brands_business,53,us_states_places,53,30
+UC3MJVwoumJMTqCe9IaEhtiw,World at War,military_history,mixed_or_other,38,decades_nostalgia,14,21
+UC3S6u3JHunb7wLNonO0w51g,Atlas Vault,regional_us_history,us_states_places,67,great_lakes,0,6
+UC3SC5kXdaE0pY4S6B4m_KeA,Empires of Business,regional_us_history,brands_business,43,ancient_medieval_history,19,21
+UC3ScyryU9Oy9Wse3a8OAmYQ,FRONTLINE PBS | Official,industry_mining,mixed_or_other,8,military_war,8,24
+UC3Wn3dABlgESm8Bzn8Vamgg,Sideprojects,engineering,mixed_or_other,20,engineering_infrastructure,7,30
+UC3ccGNgi3Hd5uxWKdWfmMFg,New England Curiosities,regional_us_history,us_states_places,83,ships_maritime,13,30
+UC3d_8NWC4B6FPPU0C1eGZZg,For Old Times Sake,roads_infrastructure,engineering_infrastructure,50,decades_nostalgia,27,30
+UC3fOzMSxcmCXZLmAM9vy1IQ,War Stories,military_history,military_war,79,aviation,7,29
+UC3i3qKQ5aR_guegQj5bhOMw,Zinho Automates,finance_control,finance_ai,97,engineering_infrastructure,3,30
+UC3knRsg5cLAZRGR0Ren1Xlw,History Docs,military_history,military_war,60,ancient_medieval_history,40,5
+UC3l-MBGanXHD3UKJtkaQSAw,Part-Time Explorer,great_lakes,ships_maritime,47,us_states_places,17,30
+UC3lMq41iU3s_R8F8FQYcXng,Documenta.X,history_general,mixed_or_other,32,ancient_medieval_history,23,22
+UC3lv_rnB5LgXW8t9sUH3hXw,DisastersUncovered,disasters,finance_ai,93,disasters,90,30
+UC3m8f9Wxe48W5x2L2c64dVw,GEDEON DOC,archaeology_mysteries,mixed_or_other,7,ships_maritime,3,30
+UC3npkF5aS-x-Y-Zpami6lnw,Grandpa’s Machines,old_trades_machines,cars_vehicles,60,decades_nostalgia,10,10
+UC3rM6PdOIZ81ruLSjKHgO9g,Past Events ,roads_infrastructure,mixed_or_other,14,engineering_infrastructure,9,22
+UC4-VzzB3ARLfDdlscNl3DpA,The Anthropocene Files,disasters,disasters,50,ships_maritime,12,8
+UC4-vBK8xMLAtrGmc-fGZqOQ,Full History Documentary,roads_infrastructure,mixed_or_other,21,industry_mining,12,24
+UC40bMZZabAd4yw8aJBYo8UA,Service Record,industry_mining,mixed_or_other,37,decades_nostalgia,11,19
+UC48p_iKI7V3MBLZSVusR9Jw,Under Your Feet,rivers_water,mixed_or_other,9,survival_stories,9,22
+UC4DjW85lzxY8NCcUO7DoLew, Neon Santos,industry_mining,mixed_or_other,29,ancient_medieval_history,14,7
+UC4EVeM1bELQwd8qeR8Pj_GQ,Tagallit,places_geography,mixed_or_other,8,great_lakes,0,12
+UC4FqRqekoBO-Cmod1D7Zk0A,Olalekan Adeeko,ai_tools_control,finance_ai,70,engineering_infrastructure,3,30
+UC4JX40jDee_tINbkjycV4Sg,Tech With Tim,ai_tools_control,finance_ai,70,engineering_infrastructure,7,30
+UC4Jcf-2idDEvmhHwzsH4MuQ,Unseen Earth ,engineering,engineering_infrastructure,60,railroads,7,30
+UC4LRderTfUYmNwpMg6fTCNA,Punch Clock Canada,industry_mining,decades_nostalgia,100,old_work_and_daily_life,100,3
+UC4QP9VdLMRAY1j5U-HuIv5g,Last History of America,disasters,mixed_or_other,23,railroads,7,30
+UC4_-tz14pNulkPhMYa-J5ZA,Our World's Story,science,brands_business,50,great_lakes,0,2
+UC4dc2qq2fqUKUyTHKT3h82w,Tuck Mystery Sleep,sleep_history,sleep_history,100,ancient_medieval_history,75,4
+UC4jkTQ_hylm6c5V41hHtbWA,Bafflore,engineering,mixed_or_other,17,military_war,17,6
+UC4pNDofN0Xh-z2bhh62g8Ow,Not What You Think,military_history,mixed_or_other,30,military_war,23,30
+UC4ri3-k8e2rme3PZcEaBgwQ,Classic Aerospace History,aviation_cars,mixed_or_other,37,military_war,3,30
+UC4rlAVgAK0SGk-yTfe48Qpw,BRIGHT SIDE,old_trades_machines,mixed_or_other,37,us_states_places,13,30
+UC4sEmXUuWIFlxRIFBRV6VXQ,The History Guy: History Deserves to Be Remembered,regional_us_history,mixed_or_other,20,ships_maritime,10,30
+UC4tNC0SDwlGrx1SpTz-gJGA,Hayah Documentry ,maritime_ships,mixed_or_other,7,survival_stories,7,30
+UC54kcR636qcxMNSTpgCmKPQ,Ale Guz,railroads,mixed_or_other,33,us_states_places,4,24
+UC56D-IHcUvLVFTX_8NpQMXg,Brent Rivera,ghost_towns_abandoned,mixed_or_other,17,survival_stories,13,30
+UC57nvqOIY7PULk4Z2Bu-hCg,Adam Mark Explores,maritime_ships,abandoned_ghost,57,us_states_places,20,30
+UC59gT3bFTFNSqafRcluDIsQ,VRT NWS,rivers_water,mixed_or_other,17,true_crime,7,29
+UC5AuO3VG9pKL0jDV1BsBZjA,MegaBuild Atlas,engineering,engineering_infrastructure,83,aviation,17,6
+UC5BfXNcw1J7Ap9E-0A-L3lA,Mr Ghost,ghost_towns_abandoned,abandoned_ghost,67,great_lakes,0,30
+UC5CJ6Zy75Z8ITIv1pEM12Lg,Forgotten Foundations,roads_infrastructure,us_states_places,100,abandoned_ghost,100,1
+UC5DhEABQEFsIrUhNKNWuM9Q,Specific Love Creations,old_trades_machines,mixed_or_other,3,finance_ai,3,30
+UC5GPa3nVfO-2xpYOB2VigLg,Data pool,aviation_cars,mixed_or_other,20,military_war,13,30
+UC5HC4XFxoBK20yNiuzstcBA,PBS America,space,mixed_or_other,12,decades_nostalgia,4,26
+UC5HMMn9pnyqivshSjtvPPDg,Lorefinity,history_general,space_science,53,ancient_medieval_history,23,30
+UC5Ih8XA98yrJUm0UNFk4rBA,Roadside America,cities_architecture,mixed_or_other,25,ships_maritime,15,20
+UC5QFZoWie0FOvprTDi2x3aw,Quirky History,history_general,mixed_or_other,37,ancient_medieval_history,21,19
+UC5VupfZtxNFbMDgv26MZueg,Wobbly Runner Exploring,commonwealth_history,railroads,63,engineering_infrastructure,20,30
+UC5WPiNWLUxDpJXPFzw0gycQ,Everything Map ,rivers_water,mixed_or_other,14,us_states_places,7,14
+UC5YOh-Q6yBhNPYBv2f7Ee2g,Tom Macklaw,disasters,disasters,40,railroads,23,30
+UC5deKm1RRbcoUIuLuSCFprg,Jordan Welch,ai_tools_control,finance_ai,57,cars_vehicles,10,30
+UC5ezxE4niL1BIIOeMf3zvtg,Agrifoto,old_trades_machines,mixed_or_other,7,brands_business,7,30
+UC5oPc9zA1cq8O3oRZvF_lkA,UnderMine Explorations,industry_mining,industry_mining,80,abandoned_ghost,45,20
+UC5raTSxG5BByGBy38-wbN8A,Pure Earth,rivers_water,mixed_or_other,17,engineering_infrastructure,7,30
+UC5smVnAp5aqpFJyus3M1yQQ,Blackout Hours,military_history,military_war,100,sleep_history,90,30
+UC5zrlRzhT_cFI9zT6uQSijg,American Experience | PBS,history_general,mixed_or_other,8,space_science,8,26
+UC654ski1gN5W5AewwD2xdoQ,Jessie's Drone Adventures ,railroads,mixed_or_other,13,us_states_places,10,30
+UC6Bv_ao56LZSaNFvERZE9Ig,Hushfall True Crime,true_crime_control,true_crime,100,great_lakes,0,22
+UC6Qfal_ffk0H-ofkDHF6FhA,Landform Logic,places_geography,mixed_or_other,12,engineering_infrastructure,12,16
+UC6fxcL8Q0YaJWPKj9_7uKLg,Disasters,maritime_ships,disasters,100,ships_maritime,13,30
+UC6i-jxaVoQrwUVs3o3SZIBg,Ancient Unknown,history_general,mixed_or_other,0,sleep_history,0,1
+UC6i4-GuVpkcR_1UbgfldM_g,Big Company,business_history,mixed_or_other,15,brands_business,10,20
+UC6n8I1UDTKP1IWjQMg6_TwA,The B1M,engineering,mixed_or_other,27,railroads,13,30
+UC6nMgl1_XBgbr2ufa4UOZDw,Fall of Nations,engineering,mixed_or_other,10,engineering_infrastructure,10,30
+UC6n_HeL8xgWIQsKsWs4KO4w,TRACKS - Travel Documentaries,rivers_water,mixed_or_other,14,ancient_medieval_history,14,22
+UC6ohDWCRJdOzcWwvm9gucgA,Fork Lore,food_medical_history,mixed_or_other,13,survival_stories,7,30
+UC6zCp9w5y2jNHgffc82-Nqg,Braiden Shaw,finance_control,finance_ai,60,disasters,3,30
+UC70zh9slOsXNfdqEXWGGj-g,Station 2 Station,railroads,railroads,50,industry_mining,10,10
+UC71aW7LeYyPDbcv_G5InATQ,Ancient History,archaeology_mysteries,ancient_medieval_history,63,military_war,10,30
+UC729Kl0f2idIvS3LsIiU9Tg,Raised on Vinyl,nostalgia,decades_nostalgia,79,cars_vehicles,8,24
+UC72baPd1wa6JB_hI49sehFA,Every Land's Story,regional_us_history,us_states_places,100,great_lakes,0,9
+UC73dVtWf9mpjiWYkXyIlm7A,Exploring the Unbeaten Path,aviation_cars,abandoned_ghost,90,military_war,17,30
+UC7Cj2Ctw1UDnit77thAqAcw,Archibald History,industry_mining,old_work_and_daily_life,47,railroads,27,30
+UC7H0J4z2BK0wON16uANF_2A,Catastrophe Central,maritime_ships,disasters,60,ships_maritime,20,10
+UC7H3Ooesb6KcQ4nMjXOXwew,Free Documentary - Space,space,space_science,100,engineering_infrastructure,4,24
+UC7HKv4DCgHQ8jWiRd2wPUJw,My World Circle,places_geography,mixed_or_other,13,space_science,10,30
+UC7K2WlyS6Gf58DjDcIvWEhw,90_sec_finance,roads_infrastructure,mixed_or_other,27,industry_mining,3,30
+UC7K3B7rnO0C-h6zV1j6-uOA,Into Unseen World,weather_natural,mixed_or_other,10,space_science,10,30
+UC7Rtyq1OHGmLPV0dtZp47kA,Wisconsin Memory Mile,great_lakes,us_states_places,100,military_war,23,30
+UC7_gcs09iThXybpVgjHZ_7g,PBS Space Time,space,space_science,70,decades_nostalgia,3,30
+UC7hLKPugbrkRDzng307Nlag,Stringer media,ghost_towns_abandoned,abandoned_ghost,93,us_states_places,23,30
+UC83jt4dlz1Gjl58fzQrrKZg,CNA,old_trades_machines,mixed_or_other,17,brands_business,3,30
+UC83zWTSipmCaWInyZ3OWnGA,HereisWhAI,places_geography,mixed_or_other,40,us_states_places,20,5
+UC88lvyJe7aHZmcvzvubDFRg,Timeline - World History Documentaries,military_history,ancient_medieval_history,45,finance_ai,23,22
+UC89AgkG34oooZubVt23wzFw,JLaservideo,old_trades_machines,mixed_or_other,13,industry_mining,3,30
+UC8JT2m0mKEgvEtie3JNKwew,Naked Science,space,mixed_or_other,25,space_science,17,24
+UC8Qd5nREcOPc6l7uKcVaaaA,Flashback Dreams,nostalgia,mixed_or_other,7,disasters,3,30
+UC8R-lhyKwfuas7lvby7645w,Warship Designs with Mike Brady,military_history,ships_maritime,43,finance_ai,17,23
+UC8SnVAg7w3uKApY4R1u07TQ,Absolute Reality,commonwealth_history,mixed_or_other,7,ships_maritime,4,27
+UC8TQrjN3_nxtXWXKclQFltg,The Engineering Archive,old_trades_machines,mixed_or_other,6,industry_mining,6,16
+UC8VhAX-voAUegprM4SpHQJQ,Wacky Science,science,mixed_or_other,17,space_science,17,6
+UC8W5CCZ-fs58pMaqExESTrA,Umber Dossier,maritime_ships,disasters,100,ships_maritime,50,20
+UC8XjmAEDVZSCQjI150cb4QA,Knowing Better,industry_mining,mixed_or_other,13,military_war,7,30
+UC8dgtca_ltYgGt6W8HsO1WA,Epic Exploration ,ghost_towns_abandoned,abandoned_ghost,77,us_states_places,70,30
+UC8kCQ7F8KwX1R2wMYZkzjYw,Still Inside,cities_architecture,military_war,83,aviation,42,12
+UC8n-nG-Wui_Ho1v_RgmJbTw,Commodity Culture,industry_mining,industry_mining,60,finance_ai,13,30
+UC8rO03krpZVG90hU2NXDQXg,Offpage TV,regional_us_history,disasters,40,us_states_places,23,30
+UC8ruGXf5P4nx5EIvxA_V6DQ,Mr Carter's Human Geography Class,cities_architecture,disasters,53,engineering_infrastructure,7,30
+UC8tK1-8iqtdx77cIkeAWnUQ,Skyquake,weather_natural,disasters,86,us_states_places,62,29
+UC8vFlw1cq_B0a60BLsWFHPQ,The Lost Permanent Way,commonwealth_history,railroads,55,decades_nostalgia,18,11
+UC9-4F7Dtqxoi30gmbRgbSTA,marc insco,finance_control,mixed_or_other,10,finance_ai,7,30
+UC91qWclArS2Ec83YsZq9K2A,Chicagoland History,regional_us_history,mixed_or_other,20,us_states_places,7,30
+UC92zUt1wT2uqRVmz5kAfDFA,Deep Sea Mechanics,engineering,ships_maritime,100,engineering_infrastructure,50,2
+UC93glS4nXo4HLX99Qj_GyMg,FactBlast,great_lakes,mixed_or_other,33,great_lakes,17,6
+UC95ANqPeSKRNEH1CaCOs2ew,History of Simple Things,industry_mining,mixed_or_other,3,industry_mining,3,30
+UC9EJfqqSf4lMWFQpRhOC1uA,Forgotten Cars ZA,aviation_cars,cars_vehicles,100,decades_nostalgia,89,18
+UC9H-Vw2ZZRyC1i8nd4ZV2Eg,Atlas of the Unexpected,archaeology_mysteries,mixed_or_other,20,ancient_medieval_history,20,30
+UC9MAhZQQd9egwWCxrwSIsJQ,HISTORY,archaeology_mysteries,ancient_medieval_history,58,space_science,8,12
+UC9NQXPU25OSEAW1J3lw4pJQ,Uncovered Planet 4k,exploration_survival,mixed_or_other,28,space_science,28,18
+UC9QQbK2NjEzlS6u9nFU_Dcw,Paleora,science,space_science,43,brands_business,13,30
+UC9RM-iSvTu1uPJb8X5yp3EQ,Wendover Productions,maritime_ships,mixed_or_other,17,us_states_places,10,30
+UC9VbclDBCTPprd223zbDKeg,Flavor Nostalgia,nostalgia,mixed_or_other,27,great_lakes,0,30
+UC9cGX5x0_EXkdfmWlvPbu3g,Discovery UK,industry_mining,mixed_or_other,30,old_work_and_daily_life,23,30
+UC9cchpYC6J8AuhHv50i-hmw,Quiet Nights in Old Japan,nostalgia,sleep_history,100,brands_business,3,30
+UC9pYOJPB5UYlMlGKKZWo-Bw,Astro Horizons,space,space_science,60,brands_business,10,30
+UCA-1Y1UTuJMXUpkik92TPBA,MEGMANTLE,disasters,engineering_infrastructure,100,great_lakes,0,1
+UCA-B-DDetYTuab59Ad0yxxg,The Unknown Archives,archaeology_mysteries,mixed_or_other,29,military_war,29,7
+UCA-Q4lR6h9fE1jbH_fORLQg,America's Lost Iron,old_trades_machines,brands_business,100,us_states_places,30,10
+UCA-mWX9CvCTVFWRMb9bKc9w,Dan Martell,ai_tools_control,finance_ai,60,brands_business,3,30
+UCA4yHVmKiOmBOHLLCn-QERw,Industrial Evolution,roads_infrastructure,mixed_or_other,33,ancient_medieval_history,20,30
+UCA72gOZqh3hr8GgIOZsxWdw,Right of Way Files.,railroads,railroads,68,decades_nostalgia,56,25
+UCADD4uOma9evUKAXqt6o_LA,Railway Archives,railroads,railroads,77,decades_nostalgia,13,30
+UCAEL_A3qzT1wAqThfawNe_g,Andrea Wolenhaupt,regional_us_history,us_states_places,86,brands_business,10,21
+UCAGg5YTXw0FJsC3dSrMdtPw,Pure Cold War,military_history,mixed_or_other,16,military_war,12,25
+UCAM2fyCjEdROyELretVTiiw,HopeScope,nostalgia,mixed_or_other,23,brands_business,10,30
+UCAU-a8_KKcBduHjGqOyw75g,Dollar Atlas,places_geography,mixed_or_other,33,railroads,17,6
+UCAUv42fb9euG8jipzcO51vA,Jackson Hunter,old_trades_machines,mixed_or_other,10,old_work_and_daily_life,7,30
+UCAXFey2-9XBz0WZWcURKDcQ,Crime & Justice,true_crime_control,true_crime,80,ancient_medieval_history,4,25
+UCAZR_DQqSmCpA_-fnHpOGYg,日本残像録,business_history,non_english,,,,6
+UCAZUJvLJRgGPcTflQNQOkvQ,True Survival Stories,exploration_survival,survival_stories,67,disasters,22,18
+UCAcoda6jlC-xpxGhwW7yFZw,Matt Reconstructs History,cities_architecture,mixed_or_other,14,ancient_medieval_history,9,22
+UCAmLG1_MktdmPVY7HeqP3SA,Science Corner,science,ancient_medieval_history,58,brands_business,8,12
+UCAnF3xj7DZTn7YiQ4gvpPjw,Historia Sub Luna,railroads,mixed_or_other,33,railroads,17,6
+UCAqvUHcQYxPqVLCgUaxX-HA,Bright dream production,places_geography,mixed_or_other,,,,0
+UCArQhPQhQc8begljIfZSN5A,Lunch Bucket Towns,industry_mining,us_states_places,100,brands_business,80,5
+UCArp6Dr--vZkz-4H1D9u2Lw,The Ambition Audit,engineering,mixed_or_other,22,finance_ai,17,18
+UCAuUUnT6oDeKwE6v1NGQxug,TED,nostalgia,mixed_or_other,10,space_science,7,30
+UCAwWWHSC-jAorB2mgSwF6wg,Firos Khan,engineering,engineering_infrastructure,60,ships_maritime,20,25
+UCAwfCgYna9kN2XRx0-wObyQ,WUFO - Science Documentaries,space,space_science,80,survival_stories,13,30
+UCAxo1JlTahtaxnyZOFWZRIg,Footprints of The Frontier,history_general,mixed_or_other,13,us_states_places,10,30
+UCB1eDEd1AYG3YrRIJSZzMOQ,Real Time History,military_history,military_war,77,ships_maritime,3,30
+UCB3FWlfe8mIEUyux1VlvTwQ,ProtoFauna,science,mixed_or_other,30,survival_stories,17,30
+UCBAeFXaLV1ZqKqc-Uf3pKaA,WELT Documentary,engineering,mixed_or_other,23,sleep_history,13,30
+UCBGTgMDKUAQknUyzMteLH8g,HOA FILES,rivers_water,mixed_or_other,13,abandoned_ghost,7,30
+UCBHrmJfNDdmn_2glG23Ts1w,The Unwritten Atlas,rivers_water,mixed_or_other,35,great_lakes,10,20
+UCBKI_A4I5_Uijaj6oK3BwXQ,SOUTHERN LIFE,ghost_towns_abandoned,us_states_places,73,engineering_infrastructure,17,30
+UCBKuvYdJhnjw5G2rwhj1eLA,Old World Living,commonwealth_history,mixed_or_other,11,us_states_places,7,28
+UCBOGjfpX3Tw_j5yn-ZvT2TQ,apollo11space,space,space_science,47,engineering_infrastructure,17,30
+UCBQwX8MLPckvO3frip_x2lg,Splot,regional_us_history,us_states_places,80,abandoned_ghost,3,30
+UCBVoNQN9sJLP324gRKekdbQ,Overscaled,disasters,mixed_or_other,23,ships_maritime,10,30
+UCBXHcQiD1L-qzhN_82PSTeg, History of the 906,great_lakes,industry_mining,47,great_lakes,40,30
+UCBhRFCi3_K02gn0xR-j5lKg,WONDERCLUE,rivers_water,mixed_or_other,13,aviation,13,15
+UCBiX-9z92SIkMerxZnqXHzQ,Snoozy Science,great_lakes,mixed_or_other,27,space_science,20,30
+UCBkmdjhVy3isxFx3M1CDESA,Atlas Archive Stories,aviation_cars,mixed_or_other,24,abandoned_ghost,24,17
+UCBq8m0Al8nT0jLEx_LJy3rQ,Dark Exploration Films,ghost_towns_abandoned,abandoned_ghost,90,us_states_places,40,30
+UCBx60dT6CWH-Xe7cNENTQ3A,NY1,places_geography,mixed_or_other,10,true_crime,7,30
+UCC2u79SjY_40blpl9qSd4fA,Historic Pix,military_history,military_war,74,decades_nostalgia,11,19
+UCCEKcrNldtHYshuMipWjqmw,Merlins Old School Garage,railroads,mixed_or_other,33,railroads,10,30
+UCCGbgc_FOOtNG8jiuVf4Sgg,LostInventions,old_trades_machines,brands_business,100,cars_vehicles,50,14
+UCCKpicnIwBP3VPxBAZWDeNA,Money & Macro,finance_control,mixed_or_other,10,disasters,7,30
+UCCNcHj6vkay2PQuEN8cia_Q,History Before Sleep,sleep_history,sleep_history,63,ancient_medieval_history,40,30
+UCCRQneGez7F3Q4ZV93czWkw,Where America Went for Fun,nostalgia,decades_nostalgia,83,finance_ai,7,30
+UCCTVvey2OhpYno2CNacPnxw,The History Untold,commonwealth_history,mixed_or_other,0,sleep_history,0,2
+UCCYLOAEIUYJrVc9m7IpYLDw,spark jikin,weather_natural,mixed_or_other,25,disasters,17,24
+UCCZEBvOdc5IqQwrAT-bjECQ,Usta History,commonwealth_history,mixed_or_other,10,ancient_medieval_history,7,30
+UCC_f9ORdpoAEaac7PutKnSw,Dark Americana,regional_us_history,mixed_or_other,20,us_states_places,13,30
+UCChsrgFQ6faQYaWXgjvVMyg,The Silent Cosmos – David Attenborough,space,space_science,60,disasters,7,30
+UCCtYdNBm-8C_wZk0n6u8VnQ,weatherbox studios,weather_natural,disasters,80,us_states_places,7,30
+UCD2-k56r1PV3MVcmCIVmVtA,Tremor & Tide,weather_natural,disasters,50,decades_nostalgia,10,10
+UCD6TPU-PvTMvqgzC_AM7_uA,The People Profiles,roads_infrastructure,mixed_or_other,23,brands_business,10,30
+UCDA38HtNUTpGoV2fC-u8Epw,Infinite Planet TV,regional_us_history,mixed_or_other,37,old_work_and_daily_life,7,30
+UCDG0_R2AzAwxgi2iLkPQ74w,PRIMEFLOW HQ,archaeology_mysteries,non_english,,,,30
+UCDK1PuUp5PgHPgVQ-drVGWA,Once A Garage,business_history,mixed_or_other,0,sleep_history,0,22
+UCDPk9MG2RexnOMGTD-YnSnA,Nat Geo Animals,science,space_science,100,survival_stories,25,24
+UCD_zO_MDaC7MyekAmrn6WVQ,Astrum Extra,space,space_science,67,great_lakes,0,30
+UCDiaOmfWc6fSpBFefXvjwhw,Scribbology,disasters,mixed_or_other,14,disasters,14,7
+UCDpSKBB8cwGVPuCqKKTQemg,Sketchbook USA,regional_us_history,mixed_or_other,25,ships_maritime,17,12
+UCDrKPH6EXpRgSr5Oe0-i3Xw,The Interpreter,maritime_ships,disasters,80,aviation,50,30
+UCDvNt0tCNxRpLiHCWAobAdA,Topex ,business_history,mixed_or_other,3,brands_business,3,30
+UCDyqjn-9rKdcAe0gTMAkqyg,MattColbo,places_geography,mixed_or_other,0,sleep_history,0,30
+UCDytilf8lhg8QuIy-gVE27w,Forgotten Iron Docs,industry_mining,mixed_or_other,20,industry_mining,13,15
+UCE2t7nHuJ38sLaXGDgXZ7uw,Discovering Wisconsin,nostalgia,us_states_places,92,brands_business,23,13
+UCED3hlYdD0SlCff7jJ8tF3Q,AI Samson,ai_tools_control,finance_ai,60,great_lakes,0,30
+UCEDfvk8alhoUzhT21SNPxsA,Structures Untold,cities_architecture,mixed_or_other,39,us_states_places,11,18
+UCEEtvH1hZcZhgFuqruzfmsA,Not A Pound For Air To Ground,military_history,military_war,43,aviation,20,30
+UCEG-GwqYxAXXkSd13lTte5Q,Element 18,roads_infrastructure,mixed_or_other,23,military_war,7,30
+UCEOWFVbnM2lSwOtTm3o_JYA,The Last Climb,exploration_survival,survival_stories,73,disasters,7,30
+UCEUmOrGKRzsPpHkrZ4AooKQ,Walter Reed--Woodworking,science,mixed_or_other,30,us_states_places,17,30
+UCEVfX3Gi1JXQTZeeL9GSQEQ,Easy Documentary Knowledge,disasters,mixed_or_other,17,ancient_medieval_history,17,30
+UCEnvwdpvVn-vGjtBjgjtOrA,Throughput,great_lakes,mixed_or_other,28,industry_mining,22,18
+UCEoEMlLE1o27-y66sIRVxsQ,HiddenHistoryForSleep,great_lakes,great_lakes,80,ships_maritime,20,30
+UCEok2wY_h5OBJ6qrK_23W7w,Deep Documentary,maritime_ships,mixed_or_other,8,finance_ai,8,24
+UCEpZdpr0nUBqvvkCb4CsFUw,Imperium History,regional_us_history,mixed_or_other,32,brands_business,12,25
+UCEqNbbsx0i7fhwRt0saYIcQ,Ancient Americas,regional_us_history,mixed_or_other,20,us_states_places,13,30
+UCEtkDdEZ0D8BiYnDRIHqYnQ,Trip Insight,regional_us_history,us_states_places,57,old_work_and_daily_life,3,30
+UCEuhsgmcQRbtfiz8KMfYwIQ,NASASpaceNews,space,space_science,57,brands_business,7,30
+UCEvci7TmHR1DoO1EIlDPjpw,Strong Information,railroads,mixed_or_other,20,ships_maritime,16,25
+UCF5fxUGHNBoNa5QlBeOAt2g,Hackley Historian,regional_us_history,mixed_or_other,50,ancient_medieval_history,50,4
+UCF7vz2IAPNHv7BKTiFC9Xhw,Eaton,roads_infrastructure,mixed_or_other,17,brands_business,3,30
+UCFBK-ETmqkuJ8kyzWSP8gpg,Then the Doors Closed,business_history,mixed_or_other,25,great_lakes,0,4
+UCFBpVaKCC0ajGps1vf0AgBg,Humphrey Yang,finance_control,finance_ai,50,cars_vehicles,7,30
+UCFGbFxED1ZssIePFzToxRxA,Atlas One,exploration_survival,survival_stories,87,ships_maritime,27,30
+UCFHCIwkD234jVg_JActeEvg,WhenYouSruggleToSleep,sleep_history,sleep_history,44,great_lakes,0,9
+UCFJsGCTjn-QDrWJFyT4ly7A,Morbid Midnight,exploration_survival,disasters,63,survival_stories,7,30
+UCFN6r1FAzIoza_XHKmvIz2Q,Medieval Sisters,old_trades_machines,ancient_medieval_history,50,survival_stories,30,30
+UCFXad0mx4WxY1fXdbvtg0CQ,Fascinating Horror,disasters,mixed_or_other,17,cars_vehicles,7,30
+UCFYfu-jRFTKZKFe7kEaolOw,Once Grand,nostalgia,abandoned_ghost,80,survival_stories,13,15
+UCFi2OqSU0AZpTBT-zLldaIA,Hidden Planet Docs,ghost_towns_abandoned,mixed_or_other,36,ancient_medieval_history,18,11
+UCFzF_jPIOHvyqPx_pykIv4Q,Quantayo,science,mixed_or_other,36,great_lakes,0,14
+UCG1OIoLEjzyjkXA8MHQyiQw,Tom Delgado,regional_us_history,mixed_or_other,17,ancient_medieval_history,7,30
+UCG2BR1VDhvfqXLuLMLAhLbw,Digital Marketing Guruji,ai_tools_control,finance_ai,57,great_lakes,0,30
+UCG5_BraUMNcluZPZ__oOeKg,Natural World Facts,science,space_science,47,military_war,10,30
+UCGAcdi8U6Abtcfgl5jLTGuQ,"WBAY TV-2 | Green Bay, WI",great_lakes,mixed_or_other,23,space_science,10,30
+UCGF4Q7GAugyb4xKR23YeHOQ,Bright Side History Legends Awakened,history_general,ancient_medieval_history,60,space_science,20,30
+UCGigFHW0CoiqEPTTwxW6GyA,Steel and Ash,disasters,engineering_infrastructure,47,disasters,43,30
+UCGm6BsCAzr_UhLkwDAUecQg,Geo Zoom,military_history,mixed_or_other,40,railroads,20,5
+UCGpfHfM1f2PsTp76lzSaFzA,The Mind Autopsy Docs,disasters,mixed_or_other,50,decades_nostalgia,25,4
+UCGvMsxou8eoJ482jev8I59g,Built in China,engineering,mixed_or_other,33,us_states_places,33,6
+UCGzsUJkhouep7OAVCyjNDDw,Onyx Docs,maritime_ships,mixed_or_other,33,finance_ai,33,6
+UCH1AtTF6z4jQEWYjSU5ZBrg,Priced Out America ,old_trades_machines,mixed_or_other,14,cars_vehicles,9,22
+UCH695R3ryZ0UP_YIOl6A51g,Beyond The History,rivers_water,mixed_or_other,17,ships_maritime,10,30
+UCH6KvxfQ8nFIVBXEShEnOtg,Sites and Sounds,railroads,railroads,87,industry_mining,3,30
+UCH6T4AVydSJMHuSOErAVHRw,Shots Fired West,history_general,mixed_or_other,23,brands_business,7,30
+UCH9H_b9oJtSHBovh94yB5HA,Телеканал Прямий,roads_infrastructure,mixed_or_other,10,brands_business,7,30
+UCHDtJjx438igT-jHij1fRWQ,Made it ,maritime_ships,mixed_or_other,13,industry_mining,10,30
+UCHGFeBHN43Fm1xzYuwCLr8Q,Then It Became ,old_trades_machines,ancient_medieval_history,100,great_lakes,0,1
+UCHHS1N4fiB5ZUgjJz0zyPyQ,Upstate Unknown,places_geography,us_states_places,84,abandoned_ghost,32,19
+UCHNLYqHUHjq77zvZpEqwiNA,Miss American History,nostalgia,decades_nostalgia,97,brands_business,7,30
+UCHNYtb8L4ezoX-Q-SytyUjg,WhoRemembers ?,nostalgia,mixed_or_other,33,brands_business,17,30
+UCHP--k1xuI9v4TOc-GHw4tw,The Lost Chapters,weather_natural,mixed_or_other,40,engineering_infrastructure,20,5
+UCHSJkx1U6-ZNVDBo5ps1o5g,Brent Rivera Top Videos,places_geography,mixed_or_other,10,survival_stories,7,30
+UCHUFp7ZzcXu8pgbT3DqKjsg,DOC by ND,disasters,non_english,,,,23
+UCHWr5Imp3YVAerf7Z9prHcg,Milo Explains,nostalgia,mixed_or_other,13,us_states_places,10,30
+UCHd2d2pxmxrEtJz3NZfAwPg,Celestial Stuff,space,space_science,100,ships_maritime,20,30
+UCHdNejo2covWFnWL6mS0MTA,StructureScope,roads_infrastructure,engineering_infrastructure,60,brands_business,40,5
+UCHeQ2gXTTiLUvpgSuM8qPCg,Goldie Ghamari | گلسا قمری,roads_infrastructure,mixed_or_other,7,true_crime,7,30
+UCHjHPEwwJmykIvBQ5tZp4ow,Stone & Bone,archaeology_mysteries,mixed_or_other,17,ancient_medieval_history,13,30
+UCHk8RXbXde2uj27gCaz2oWw,Upcoming Manufacturers ,engineering,mixed_or_other,17,aviation,17,6
+UCHm_v6yKtrMKmqW6vR2dg8w,bryanwillly,industry_mining,mixed_or_other,10,ancient_medieval_history,5,21
+UCHruvIT9UQDgw3kVdO_hp9A,America Moved On,business_history,decades_nostalgia,40,brands_business,30,10
+UCHvb8Re66OA9Pk5AFHbIfBA,Forlorn Hope History,places_geography,mixed_or_other,27,us_states_places,9,11
+UCHwGpJ-qf2W0yzWf89LflDw,Paarunga,space,space_science,50,military_war,8,26
+UCHyDcIBSBv26YB0DXyYB6IA,Archaeological Report,archaeology_mysteries,us_states_places,87,ancient_medieval_history,23,30
+UCI09lptkCs_cL4dUC5FUhqA,321 MPH,weather_natural,disasters,87,us_states_places,33,30
+UCI3k96jv3yMq1EMmUtG7dLA,Adventure Elliot,regional_us_history,mixed_or_other,17,finance_ai,13,30
+UCII0HsHMG7yT0MNrKhjeF5g,Remember When,maritime_ships,mixed_or_other,3,ancient_medieval_history,3,30
+UCIMiNDBVnnOjXkxpuV9XpBg,Matildah Muchindu TV Channel,business_history,mixed_or_other,15,finance_ai,4,26
+UCIQVCoxJyVDxp1v7XGcYUcg,The Growing City,regional_us_history,mixed_or_other,25,great_lakes,0,4
+UCIRumAqVby1r1x40hxgcfbA,Construction Files,nostalgia,brands_business,40,us_states_places,30,30
+UCIUOo7OOKibQCqNmcihQREQ,The Mountain Archives,exploration_survival,disasters,100,survival_stories,75,4
+UCIW7nCS46HlsNy5Za2oOaAQ,Cilogic,disasters,mixed_or_other,17,engineering_infrastructure,17,30
+UCIXccIKvDXeCiotkUV_vKZw,NEW Unsolved Mysteries,true_crime_control,mixed_or_other,10,brands_business,7,30
+UCIZ5ZOeiXYbmKTl_85ghNPw,Physics Explained,science,mixed_or_other,17,finance_ai,3,30
+UCIa340KgbYfjDgrRA61UwqQ,Hello Utah,industry_mining,us_states_places,53,brands_business,7,30
+UCIbS6dudwaYbJ0vwBnGgtCA,When American Brands Ruled the World,nostalgia,brands_business,93,cars_vehicles,21,29
+UCIczOFxwgv27AlTkZZMj8yw,Unexplained Mysteries,true_crime_control,mixed_or_other,3,military_war,3,30
+UCIgo0bFQPRSeFvJoZaEQwCQ,Montgomery Wickham,commonwealth_history,brands_business,74,ancient_medieval_history,37,19
+UCImTf2y84T_sXWIs0x0yqhA,zi8gzag 2,history_general,mixed_or_other,0,sleep_history,0,30
+UCIoOzU3O-NMOEpjZnShjp-g,Before the Zip Code,regional_us_history,decades_nostalgia,55,us_states_places,55,11
+UCIqH5kGFOM_lP9x_AmPodjQ,Late Science,space,space_science,50,ancient_medieval_history,7,30
+UCIru8BAyLNNFzh4Mi_T2Plw,Frontline,disasters,mixed_or_other,17,disasters,10,30
+UCIxjc9cFbiAdzBLJeoPczfA,Builtup,cities_architecture,us_states_places,100,great_lakes,0,1
+UCJ5kKhnQUbZmABUeJJvj9aw,FORGOTTEN HISTORY,history_general,mixed_or_other,33,disasters,10,30
+UCJ5s41hmjnp7whquAqIl-Nw,Days That Changed Everything ,roads_infrastructure,mixed_or_other,22,decades_nostalgia,11,9
+UCJA8XKZpurRat1-HAvi1AUQ,Brandory,business_history,mixed_or_other,11,military_war,11,9
+UCJC35B558iY_ljm6RwRlkcg,Arthur Revives the Past,weather_natural,disasters,67,us_states_places,17,30
+UCJNSSCTVHeptJN_tJdyWouw,PrimordiaDocs,science,space_science,47,brands_business,7,30
+UCJPLgb-iIshr5ZYxI3tEypA,Goods By Global,regional_us_history,brands_business,60,aviation,10,30
+UCJQohP93XXQayDVy2fcPvHw,Irving P. Feldspar's Video Universe,old_trades_machines,us_states_places,60,railroads,40,30
+UCJSHuNEGWGaUV2mtwoYAY6A,ReelHistoryHub,history_general,mixed_or_other,50,brands_business,25,4
+UCJV_fTIsI2-4h69wxBEJltg,Mysteries By Mr. Ease,sleep_history,sleep_history,50,ancient_medieval_history,10,10
+UCJXm4ayHuSu8SQ2yzqSE0TA,MAMMOTH,science,mixed_or_other,20,great_lakes,0,10
+UCJk61lkDyFVw5MmeUGjxreQ,Beyond The Timeline,science,mixed_or_other,38,ships_maritime,12,8
+UCJqo83iPTdpMNOT-3O-RnKA,Blueprint,engineering,mixed_or_other,27,industry_mining,13,30
+UCJswRv22oiUgmT1FuFeUekw,I am MoBo,old_trades_machines,mixed_or_other,0,sleep_history,0,15
+UCK5KpYbo7XOOlH3DGncudXQ,Cm Cisse,disasters,us_states_places,47,industry_mining,20,15
+UCK7tptUDHh-RYDsdxO1-5QQ,The Wall Street Journal,engineering,mixed_or_other,10,brands_business,7,30
+UCK9pWObMKF_szO-RuNEkM9A,Lighthouse,maritime_ships,mixed_or_other,7,us_states_places,3,30
+UCKBgyOUvWXegkt4cb-2TPrw,PerfumeTruth,nostalgia,mixed_or_other,17,finance_ai,13,30
+UCKFjNynYRgDfnSIXzELPqTA,Free Documentary - Engineering,engineering,engineering_infrastructure,100,industry_mining,36,25
+UCKHpg1wAQARDR6EI3-o4l9A,Steaming Along,old_trades_machines,mixed_or_other,13,cars_vehicles,13,30
+UCKIwJ734FQFP2nWBxvNx_YQ,Urban Atlas,places_geography,mixed_or_other,7,survival_stories,7,30
+UCKKRPAWxSeLNPYS8oGavBEQ,We Drained,rivers_water,mixed_or_other,38,ships_maritime,23,13
+UCKNFWZaTFIgLYLdxuSRPmRw,American Old West Facts,history_general,mixed_or_other,10,disasters,7,30
+UCKYANeCpRQVPH957Wq-d2lA,Marcus Bennett,disasters,mixed_or_other,20,engineering_infrastructure,13,30
+UCKaZd900Q63Jey_KzLCr5fg,Wonder Wonders,science,mixed_or_other,28,engineering_infrastructure,14,29
+UCKeKBN61W6JQnOB4Ouz9BlQ,Ira Ash,nostalgia,mixed_or_other,23,military_war,23,30
+UCKnsmJRD5H4BXILBmheQ4XA,Historical Documents ,weather_natural,mixed_or_other,67,great_lakes,0,3
+UCKoL3B2xbBnTTVR3OJFFhCg,Redline Geography,regional_us_history,us_states_places,63,ancient_medieval_history,17,30
+UCKrGeuTIaZWWHkhSNPs-o9Q,Histo Paint,military_history,mixed_or_other,8,great_lakes,0,12
+UCKrMAT7-HXPijVsI08B3BQQ,Into the Wild Films,places_geography,space_science,50,survival_stories,3,30
+UCKtXhMoOqoFAyz-jpTduWyA,The Appalachian Storyteller,regional_us_history,mixed_or_other,27,us_states_places,13,30
+UCKtumk72QC3XBb_VWSMQAHg,9x,ai_tools_control,finance_ai,93,great_lakes,0,30
+UCL1hZ1Id0xvsH7NaT65y2ZQ,How America Was Made,railroads,railroads,50,engineering_infrastructure,50,2
+UCL6-105JOMDgU2Q6PO0m5Aw,Hidden Classic Deals,aviation_cars,cars_vehicles,100,survival_stories,7,30
+UCLA_DiR1FfKNvjuUpBHmylQ,NASA,space,space_science,80,ancient_medieval_history,7,30
+UCLKZ20yD2tNMBOkSDZo4FeQ,Shane Hummus,old_trades_machines,finance_ai,57,old_work_and_daily_life,13,30
+UCLSyHDisP1o1JQZAGVwNxqg,The Outpost Archives,great_lakes,decades_nostalgia,44,ships_maritime,22,9
+UCLYDNEUuVYmXoBeT_VEYC6Q,Vacancy Docs,nostalgia,mixed_or_other,33,brands_business,33,3
+UCLfN3U2O0sEYabjo2lxIttw,Celton Henderson,weather_natural,disasters,67,us_states_places,17,30
+UCLqJ_abkifcs981Dgp93FwQ,Stone Age Stories,old_trades_machines,ancient_medieval_history,50,sleep_history,17,6
+UCM1j4N5cTntw2dVWrjsLVVQ,Maps Explain It,places_geography,mixed_or_other,22,great_lakes,11,9
+UCM9J3WnVHzGobg_lvJosrsg,The Farthest Reach,exploration_survival,ships_maritime,100,great_lakes,0,1
+UCMEBldt39wOUimhJpYyUuOQ,Load Path,roads_infrastructure,engineering_infrastructure,100,disasters,33,3
+UCMIdhdxd96KOBJA2qn-sBPQ,Railroad Economics,railroads,railroads,100,cars_vehicles,17,30
+UCMLb0CcRUNYHMq_uwILoY9Q,Frontier & Founders,railroads,mixed_or_other,22,us_states_places,13,23
+UCMMWQwH7K6nGgFxK3OqI-Hg,Longshadow Files,great_lakes,mixed_or_other,17,true_crime,17,12
+UCMYu8QR4GlRGm0N_klaCdRg,Expedition Stories | By Jaydeep,exploration_survival,survival_stories,75,disasters,50,4
+UCMaYs9n0DvsNm5j5021JWBw,American history ,regional_us_history,us_states_places,44,great_lakes,0,9
+UCMcoud_ZW7cfxeIugBflSBw,Riley Brown,ai_tools_control,finance_ai,77,great_lakes,0,30
+UCMllrvhLlyR0SX8IIxHtqTg,America's Forgotten Towns,regional_us_history,us_states_places,83,industry_mining,50,6
+UCMmaBzfCCwZ2KqaBJjkj0fw,Kings and Generals,history_general,military_war,53,ancient_medieval_history,37,30
+UCMw07uiVxGULqePlrOZnx9A,Personal Finance with Leila - Debt Over It,finance_control,finance_ai,43,cars_vehicles,7,30
+UCMx2SGcXHp4FrNe5BOmHfwA,CIVILDETECTIVE Failure Specialist,roads_infrastructure,disasters,63,engineering_infrastructure,27,30
+UCMyD-PSCrPeVJJCLgkwyYLQ,Outland Files,regional_us_history,mixed_or_other,50,great_lakes,0,4
+UCN1F-uD-Crz8XDPiSfZn-Eg,Forgotten Royal Brands,nostalgia,brands_business,93,ancient_medieval_history,36,28
+UCN4sUhJw6nIk1aaSXi5dRAg,Sewing School,old_trades_machines,mixed_or_other,10,great_lakes,0,30
+UCN5mhhJYPcNUKBMZkR5Nfzg,The Cynical Historian,history_general,mixed_or_other,13,us_states_places,10,30
+UCN9v4QG3AQEP3zuRvVs2dAg,History Time,history_general,ancient_medieval_history,80,brands_business,17,30
+UCNArLqKJd4hK1iTL73zj4Lw,Beyond Fuel,disasters,mixed_or_other,30,cars_vehicles,17,30
+UCNDJUVlt1DxoZHcUyUSMHRg,Town & Company,industry_mining,mixed_or_other,25,industry_mining,25,4
+UCNIFiHaLZkYASaWDdkC1njg,A&E,true_crime_control,mixed_or_other,24,true_crime,18,17
+UCNKHEbafd1bUr5TCNqMjAyg,Stonewell Documentaries,disasters,disasters,100,ships_maritime,20,5
+UCNLW2_aZc0aFawdEdUZWqng,North Documentary,railroads,mixed_or_other,25,brands_business,25,4
+UCNOobdcmnkOwf5JyDYYKPGw,Tunoi Daoxa,weather_natural,mixed_or_other,50,us_states_places,50,4
+UCNXvmGafmrtJ7VPSqjRRbwg,Scary Interesting,exploration_survival,mixed_or_other,10,ships_maritime,7,30
+UCNYaxPiba3oxmeL_3jKxnYA,Insane Curiosity,space,mixed_or_other,30,disasters,10,30
+UCNagZuUCYdiNP43sEJo-iqw,THE DIG MAN,cities_architecture,mixed_or_other,33,ancient_medieval_history,33,6
+UCNgaYjocSXI2mxIqaS5AWtA,Whispers-Wild,exploration_survival,space_science,87,survival_stories,30,30
+UCNj6rXgQyu2Vu6NMTIffO9g,Entertainment Hub,disasters,mixed_or_other,40,industry_mining,20,5
+UCNjPtOCvMrKY5eLwr_-7eUg,Alux.com,finance_control,mixed_or_other,30,brands_business,13,30
+UCNzl2Y6j3TwnGp5CKIkqbpA,Serial Chill Zone,disasters,disasters,94,railroads,6,16
+UCO-b7DD8BfKwx3VSKJLzC6Q,Iron Earth,roads_infrastructure,mixed_or_other,37,industry_mining,33,30
+UCO-swHoy0p6NogQcxvPq0FA,beyondthestar,space,mixed_or_other,33,true_crime,8,24
+UCO2aftdwATpZoRtuBMdzmTQ,Amos Wilder,old_trades_machines,survival_stories,57,decades_nostalgia,29,14
+UCO4cnZHfI3SAXVMr8QWr4HA,TORANTV,science,space_science,100,ancient_medieval_history,7,30
+UCO5QSoES5yn2Dw7YixDYT5Q,Aperture,science,mixed_or_other,27,brands_business,3,30
+UCOB2I0E1EOR4wv--8kSJI6A,Living Engine Aussie,railroads,railroads,77,engineering_infrastructure,23,30
+UCOM1gIM4Q_-OniEdhUvHEkA,Mr. Science,science,mixed_or_other,29,survival_stories,10,21
+UCOPTtF1Gbh2vs3cAvo_ZSOA,VeriFlow,roads_infrastructure,mixed_or_other,9,survival_stories,9,11
+UCOQalNPfTSzvkn8naychYNg,The Midnight Club,business_history,brands_business,100,cars_vehicles,50,2
+UCOQxkhlOcFjLEu57rCI-0kQ,Henzie views,engineering,mixed_or_other,7,military_war,7,30
+UCORGwKRiRH7RnQum6MYFqFg,Modern Business,business_history,mixed_or_other,27,railroads,4,26
+UCOVH9CThdsr0xu5J8vbS5Hw,Beyond the Helix,science,mixed_or_other,20,great_lakes,0,5
+UCOYx-IOrZtwjIqBt3C4IQ2A,New Yawn City,ghost_towns_abandoned,us_states_places,67,abandoned_ghost,10,30
+UCO_X1EvWZU39Hx4FT9E9N8Q,Hello Minnesota,places_geography,us_states_places,100,brands_business,7,15
+UCOk2CgtW_euf-9w34fnYQnA,Chronicle - Medieval History Documentaries,history_general,ancient_medieval_history,57,finance_ai,21,28
+UCOtYUoQENluq3M2Rq2lI5cQ,Buddy's Academy,cities_architecture,mixed_or_other,10,finance_ai,3,30
+UCP5Fk9xGkFRIkotv2HziTUw,RogEdwardsTV,railroads,mixed_or_other,23,railroads,10,30
+UCP5tjEmvPItGyLhmjdwP7Ww,RealLifeLore,places_geography,mixed_or_other,10,military_war,7,30
+UCP6ql9ztYjUPKbILCrzNWMw,USA Exposed,ghost_towns_abandoned,us_states_places,73,abandoned_ghost,20,15
+UCP9RPj_BG0vit2TNM7LuRxA,Crayon Capital,business_history,mixed_or_other,13,brands_business,10,30
+UCP9xScVW4ytBRYZ20pA2fLw,ZERO HISTORY ,old_trades_machines,mixed_or_other,20,brands_business,13,30
+UCPEJ5lNYGzYtEQGsxQWbbfQ,History Picks,military_history,military_war,47,brands_business,10,30
+UCPIVITHNDmIjaR-q9ghNFOA,Engineering Iceberg,disasters,engineering_infrastructure,100,disasters,100,1
+UCPQErRghCrtrbWOYiJA3okw,PBS Food,food_medical_history,mixed_or_other,12,great_lakes,0,17
+UCPRFt3K6cJlBAXDfWbOeh0g,"Bad Ideas, Great History",engineering,engineering_infrastructure,100,disasters,100,1
+UCPSx50w7WavmAXmYowlhNWQ,TAKASHii,places_geography,mixed_or_other,3,us_states_places,3,30
+UCPWwAHugmuJu5oAVYW4YCXA,Discovery Shade,places_geography,mixed_or_other,20,space_science,20,30
+UCPagRC6HqSGzXwhx7TCTUWA,Whereology,great_lakes,us_states_places,47,great_lakes,7,15
+UCPm-Kf1W7ZVm2gWCphTZpfA,Best History Biographies and Documentaries,industry_mining,mixed_or_other,8,ships_maritime,4,26
+UCPp2r-IwCHHnj96OABcUcOQ,Orca Planet TV,engineering,mixed_or_other,10,ancient_medieval_history,10,30
+UCPpYsJu4rYq6hk1ItSiDyiA,INVENTA,food_medical_history,mixed_or_other,7,ships_maritime,7,14
+UCPq3ORIEpFFMoel166Mmkdg,Earth and Ages,rivers_water,mixed_or_other,33,great_lakes,0,3
+UCPqCByYpHD66ebkhDfDvHcw,Sean James Cameron,rivers_water,mixed_or_other,10,us_states_places,3,30
+UCPr2nHHIO-mekHLtgSyj39Q,Forgotten North,places_geography,us_states_places,45,abandoned_ghost,36,11
+UCPtiLbMXjbLz-JHsA6xvnNA,Documentary Overload,disasters,mixed_or_other,15,true_crime,15,27
+UCQ46cDgoQqzuXPfmsDqF3Sg,AnewZ,industry_mining,mixed_or_other,10,ships_maritime,3,30
+UCQ56lStPjYYg5VLCYW2IvAA,Cozy Sleep Tales,sleep_history,sleep_history,100,survival_stories,60,30
+UCQBrKnsI8DU_2NNAvdZQbIQ,The Dig Beyond,archaeology_mysteries,ancient_medieval_history,79,engineering_infrastructure,12,24
+UCQJztg4HJ8xHQyS7ed-AXlQ,Why Is It Like That,history_general,mixed_or_other,17,great_lakes,0,6
+UCQLvo1-gAVpa_wlwGHgmdJA,Хроники Экспедиций,exploration_survival,non_english,,,,14
+UCQMOBUk2s5lM6HPegWCUkNg,Atlas Unsealed,maritime_ships,mixed_or_other,32,survival_stories,27,22
+UCQMyhrt92_8XM0KgZH6VnRg,Company Man,business_history,mixed_or_other,27,decades_nostalgia,3,30
+UCQRqxRRdA8ZFsOSCpt3N22g,History in Pictures,railroads,mixed_or_other,10,decades_nostalgia,7,30
+UCQYHdwtwk-yx13rEHj3PykQ,AtlasFrame,aviation_cars,mixed_or_other,24,ships_maritime,14,21
+UCQYoDo7riUO4-W3Fk3GW1Pw,tanman5123,archaeology_mysteries,mixed_or_other,20,abandoned_ghost,7,30
+UCQdI1zYa-0MvrGpCPNYj2CA,Urban Planner Explained,cities_architecture,mixed_or_other,17,engineering_infrastructure,7,30
+UCQkZpYIExYDAUA52yIMMtWg,RangerRickTV,ghost_towns_abandoned,abandoned_ghost,83,us_states_places,37,30
+UCQscr2xjpYaDI8bQDmy1ABg,Rust Line,railroads,railroads,88,survival_stories,38,8
+UCQtKnBeD4af_DQlFmVo9dgg,Building Tales,roads_infrastructure,mixed_or_other,20,engineering_infrastructure,17,30
+UCQtW2oz8ec8pHjjxawujNjg,Free Documentary - Nature,science,mixed_or_other,17,space_science,4,23
+UCQvCM9d0B7kE-uVyZD8cYLA,Glass,aviation_cars,mixed_or_other,10,engineering_infrastructure,3,30
+UCQwbmp84RD5xXyUvOWJZuzA,With Marlin,industry_mining,mixed_or_other,17,old_work_and_daily_life,10,30
+UCQwc1iz6vqrytvz_5NmjdWg,Beyond Ordinary ,engineering,mixed_or_other,10,cars_vehicles,10,30
+UCR5jz3F-DbT07SY7dO1tagQ,Arvind zone Extra,ai_tools_control,finance_ai,93,great_lakes,0,30
+UCR9uaGyJ3zdmccFazuTmwmw,Dirtbike Secrets,nostalgia,cars_vehicles,100,brands_business,12,25
+UCRH2lrAwvljuOIR-Gko4_5Q,The Origin Story Docs,business_history,brands_business,50,ancient_medieval_history,38,8
+UCRHotdZmbMOiSBZVXzWQN8Q,Flight Path,business_history,aviation,71,brands_business,25,24
+UCRL8s-B-VF0Z3X7bBUNboeg,LADETECTIVE,true_crime_control,true_crime,100,great_lakes,0,14
+UCRP7HLPBcHvKn3pa8dIn6Fg,Earth Beyond Limits,engineering,engineering_infrastructure,100,aviation,12,8
+UCRWCrb5oqBizk34H9Duc_3g,Postcards Across America,regional_us_history,us_states_places,85,engineering_infrastructure,15,20
+UCR_kFbcwWy1cKLCkmcMf4lg,ABC Science,science,mixed_or_other,17,industry_mining,10,30
+UCRbz_ZgufXqFA43yzT9FSzg,karidea,rivers_water,mixed_or_other,5,great_lakes,0,19
+UCRmQEA9cSY36sVtst14QLgg,Ground Truth,rivers_water,mixed_or_other,30,disasters,30,30
+UCRqYazbo52-x1CFlsqMY-5Q,World Disasters Daily,weather_natural,disasters,57,us_states_places,10,30
+UCRttKDp1VYfUfUR-0ySfWmQ,Tesseract TV,cities_architecture,mixed_or_other,0,sleep_history,0,1
+UCRxL0nf9H3ZL-CeI8wGmPHQ,Discover Wildlife,regional_us_history,space_science,100,disasters,13,30
+UCSAfG8AZ_g80Nodyys2YCtQ, History USA Origins,history_general,mixed_or_other,23,railroads,10,30
+UCSH3qiINojbCfm34Ccam8kA,Evidence Zero,exploration_survival,mixed_or_other,17,disasters,10,30
+UCSK7TclmObnJm0-VKJU8BEw,Forgottenia ,disasters,disasters,53,us_states_places,30,30
+UCSLClJLzdUMRMe0E4SPfc-w,731 Woodworks,old_trades_machines,mixed_or_other,3,industry_mining,3,30
+UCSSB338C8A9ZOXtsbfM7phg,Mikey Website,ai_tools_control,finance_ai,97,great_lakes,0,30
+UCSWBT8vwr6IJO1soe8bax7A,Aviation Incidents,business_history,brands_business,100,disasters,38,13
+UCSp6hA6Qf--pvQTzF341XZQ,Unseen Planet TV,regional_us_history,us_states_places,43,engineering_infrastructure,7,30
+UCStiRlTGdt36U1okp_WPTgA,Forgotten Circuits,nostalgia,brands_business,56,ancient_medieval_history,44,18
+UCT2kPBcD6tXn8TP_aV7BmgA,China Observer,places_geography,mixed_or_other,17,disasters,13,30
+UCT3gYQNM1MTlpKlZSuFenDA,Atlas of Ambition,regional_us_history,us_states_places,43,space_science,29,14
+UCT4f38WXsbAZqAQL0kKyNWA,Engineering Wonders,roads_infrastructure,engineering_infrastructure,94,railroads,6,16
+UCT5FdI7AWIkdQQKztlfCHHg,Bowtie History,commonwealth_history,mixed_or_other,37,brands_business,10,30
+UCTAWp3Vnww1k2lXRpwAqJxA,Buried Power,industry_mining,industry_mining,62,abandoned_ghost,55,29
+UCTBSKiIFocyvmZUbKpl1EVg,Xpolar,science,mixed_or_other,33,great_lakes,0,3
+UCTHxPovBpamQsscmOaP7-lg,Natural Disasters Documentary,weather_natural,disasters,100,space_science,14,28
+UCTKwBSkIiY7E1n0Xh8cr_gw,Rex's Hangar,aviation_cars,military_war,43,aviation,40,30
+UCTQs-6DP7Vu0uWwFa9KHYCA,Caolan Robertson,military_history,mixed_or_other,13,brands_business,3,30
+UCTQuKo8v0PaPCvk5aRxc_Yg,Charlie Chang,ai_tools_control,finance_ai,70,brands_business,7,30
+UCTUjy-CANkkLrpMD2vmNZGg,Lost Everyday Britain,commonwealth_history,mixed_or_other,13,brands_business,10,30
+UCTVJC5chePCdOK2C_mWBoXg,Future AI,places_geography,mixed_or_other,13,survival_stories,10,30
+UCTVqxQL6RPrLqEj6TbJKKKg,Buried USA,weather_natural,mixed_or_other,38,military_war,23,13
+UCThgqr-GruvkahKZAwDpvKw,Science for Sleep,science,mixed_or_other,27,space_science,17,30
+UCTkJuxfSnVMlKh5BLwvLAIg,Atlas Uncovered,roads_infrastructure,ancient_medieval_history,61,brands_business,11,18
+UCTrsgbfZwJjCFteyBniPFxw,FilmIsNow Horror Movies,regional_us_history,mixed_or_other,17,engineering_infrastructure,6,18
+UCU0o6REB7KW0ScK_lPz6HXg,How It Was Built,railroads,mixed_or_other,20,great_lakes,0,5
+UCU4MrOmalNBJHAK69q6ue9w,Waterline Stories,maritime_ships,mixed_or_other,17,survival_stories,10,30
+UCU7P02iSvhmLQwTK4pOV09g,SunKran Travel,engineering,mixed_or_other,30,engineering_infrastructure,13,30
+UCUB5_9Go-rNHOLnxjULMMlQ,Brian Carmichael,weather_natural,mixed_or_other,24,railroads,3,29
+UCUFrfvd3CeQnguMBHXhrjsw,Ken Burns,industry_mining,mixed_or_other,20,ships_maritime,5,20
+UCUM0WOtnJVCmNUFkNGd-rGA,Big Old Boats,great_lakes,mixed_or_other,33,disasters,20,30
+UCURIwblm2Y92efPAJL_Ox5g,Emberkin Origins,industry_mining,ancient_medieval_history,60,space_science,7,30
+UCUZrpt8JkUq3s5NzHzrNiMQ,Past Scribe,history_general,mixed_or_other,12,ancient_medieval_history,8,26
+UCUcyEsEjhPEDf69RRVhRh4A,The Great War,military_history,military_war,87,brands_business,3,30
+UCUd4r3dx7qISkHklC_oB16w,Sleepy Lost World,weather_natural,sleep_history,97,decades_nostalgia,17,30
+UCUdNGNsg5Th_U3q1TS35VSw,Becky the Ai Girl,ai_tools_control,finance_ai,90,great_lakes,0,30
+UCUeTzAO_YM6uzYraY69AJXA,Warfare Decoded,maritime_ships,military_war,75,ships_maritime,25,4
+UCUqvsgZ_BRMoxbEl1Kf73UA,Nuvixe,military_history,mixed_or_other,33,engineering_infrastructure,23,30
+UCUtiakEY50DGSg71EPKizUQ,Kishore Kumar Songs,nostalgia,mixed_or_other,7,us_states_places,3,30
+UCUxszqAKPj-XbiIL2bMfyJA,Colin Duthie,places_geography,mixed_or_other,29,abandoned_ghost,14,7
+UCUybXPCz0OxGn1akkDcn4cA,War Reel Archive,disasters,mixed_or_other,20,industry_mining,10,10
+UCV-yCAXMS-nWrHtORuDfSuQ,Odyssey - Ancient History Documentaries,archaeology_mysteries,ancient_medieval_history,62,finance_ai,15,26
+UCV3AgeBc1bHNEQpjtSFLp1Q,Old American Industry,industry_mining,mixed_or_other,40,us_states_places,40,5
+UCV3UxaJo9OCWqhBpCnjHvhQ,Ocean Arcana,great_lakes,space_science,67,ships_maritime,22,9
+UCV4YsX9_wjtvWYl7x7BIEqw,Biz Sleuth,business_history,mixed_or_other,17,ancient_medieval_history,17,24
+UCVCDAmVyNZ9YflDK52kT3oQ,America Unmarked,ghost_towns_abandoned,us_states_places,60,railroads,20,5
+UCVEgoupNkkfJYClaW6hQxDg,Dark History Files,industry_mining,mixed_or_other,18,us_states_places,6,17
+UCVKFlaYZbprcdxGNobojZnA,Ultima Terra,rivers_water,mixed_or_other,18,us_states_places,6,17
+UCVOy6wNnmVJicMO42Amjngw,Opentiera,places_geography,mixed_or_other,13,great_lakes,0,30
+UCVQGtUcRjHTQLTTu-5s9_4Q,Brew,maritime_ships,mixed_or_other,20,ships_maritime,3,30
+UCVTDyYF1mKNQ8O4IV0VE8eg,Yester Ages,commonwealth_history,mixed_or_other,29,brands_business,14,14
+UCVX2Ql08N5KTyCb4KchxCpA,Always Nostalgia,nostalgia,decades_nostalgia,54,brands_business,8,26
+UCVhXTV91Ig_M0gi45yqradA,Once Upon a Map,places_geography,mixed_or_other,20,survival_stories,20,5
+UCVoT8fZqVM44z6huWSaxUIQ,National Geographic UK,disasters,mixed_or_other,17,survival_stories,14,29
+UCVt7xaVWsr5Etz6kwwGN9Fg,Ali Casey | StatOasis,old_trades_machines,mixed_or_other,30,industry_mining,3,30
+UCW1n0LquMS63I1jgu6aCeRA,Citylapse Stories,commonwealth_history,mixed_or_other,40,us_states_places,20,5
+UCW39zufHfsuGgpLviKh297Q,DW Documentary,maritime_ships,mixed_or_other,7,space_science,7,30
+UCW9U_ta2TtQ2jqgdQnS1H1Q,War Documents,military_history,mixed_or_other,27,ships_maritime,17,30
+UCWF4rxB717FtLHufbMMoCLg,Built Then Forgotten,roads_infrastructure,engineering_infrastructure,43,railroads,14,7
+UCWLUNJjQR94ojNQY9MEq7dg,Histivo,commonwealth_history,mixed_or_other,8,military_war,4,25
+UCWM9p2aOTL7oqtZXiVCjkyg,Office Bloke Daz,places_geography,mixed_or_other,10,decades_nostalgia,3,30
+UCWQ9ZFFhEqUZ0r1IspnBm6Q,TDC,regional_us_history,mixed_or_other,30,industry_mining,13,30
+UCWb45FfLRQIdnYpeHn8fC7A,The Invisible Map,cities_architecture,us_states_places,53,industry_mining,3,30
+UCWdNv24W3CkR0Ys6NpJx1sw,Captive Reality,military_history,military_war,87,us_states_places,27,30
+UCWeQFa9gu5QJVKurabXXb2Q,Scary Matters,disasters,mixed_or_other,33,ships_maritime,20,30
+UCWmLWEqmb6aKl7xBCE_fKnQ,Sara,finance_control,engineering_infrastructure,47,finance_ai,27,30
+UCWmgy0Dzab0RDhZH-UzAT_w,History Worth Telling,maritime_ships,mixed_or_other,29,cars_vehicles,29,7
+UCWqx7tD9ue3AGK3Le_gNMaQ,SLICE History,cities_architecture,mixed_or_other,39,ancient_medieval_history,22,18
+UCWsycsdvz00vp7wm6tY3FWA,Impossible Atlas,cities_architecture,mixed_or_other,7,engineering_infrastructure,7,30
+UCX15yQQOgUllNFd8wNRV1KQ,A Current Affair,disasters,mixed_or_other,7,great_lakes,0,30
+UCXDf_SQ0lu_utEeWbwV2asA,WRNN-TV,regional_us_history,us_states_places,100,great_lakes,0,1
+UCXEjheOT16K3mgs_f0MmKOQ,Pas Time Line,railroads,mixed_or_other,33,ships_maritime,33,3
+UCXLfM-xZNMydhxygpgCNsWA,Old World Exploration,cities_architecture,mixed_or_other,37,great_lakes,0,30
+UCXONTfGmLC7ltFgLAlHs24g,Ty Notts,true_crime_control,true_crime,83,brands_business,3,30
+UCXPI-J1g3U1qDxXCKONqWkQ,Lost Railroad Legends,railroads,brands_business,100,railroads,95,20
+UCXRWbZQicVKIwZtHAY7kTsA,See in tha World,military_history,mixed_or_other,29,ancient_medieval_history,29,17
+UCXSgUNKAJq7ySrEnTQ_BizQ,Waled muda official,old_trades_machines,mixed_or_other,7,cars_vehicles,7,30
+UCXaTgv15SFzrrks_sPLMdhg,FD Engineering Español,railroads,mixed_or_other,23,military_war,13,30
+UCXiA9Z_Cp6RVV-2s4y4Akbw,DarkPast,food_medical_history,mixed_or_other,14,military_war,7,29
+UCXjSSOlMWqaLevCO85WIs0w,The States Life,great_lakes,us_states_places,70,great_lakes,3,30
+UCXobFhsKInJWm6qcKWJfyAQ,Before the Grid ,old_trades_machines,mixed_or_other,7,brands_business,7,15
+UCXpclCbvHbragnd8LhwaJWQ,Land of Giants,science,space_science,67,survival_stories,3,30
+UCXyJmt3PKv0fbsU9DtcreEw,Calm Space,space,space_science,43,ships_maritime,3,30
+UCXzNNA2ngRpRiWvyA7eGd6w,Nick Invests,finance_control,finance_ai,47,cars_vehicles,7,30
+UCY6aQjV2sdTvNTZ--tsdBIg,Farloom,engineering,sleep_history,100,decades_nostalgia,14,14
+UCY7TP0qDPCfs9UkwfVUADLA,MYSTERY VAULT,true_crime_control,mixed_or_other,0,sleep_history,0,2
+UCYCXJyfYeb5RjwUF-a91-jA,phu pahu,industry_mining,mixed_or_other,15,old_work_and_daily_life,15,27
+UCYFHbzjCm4zYcEs_x_ReMdA,Beautiful Travel,great_lakes,us_states_places,73,old_work_and_daily_life,27,11
+UCYIx5FO1-esXYMzHOf7_yYA,Klipize,business_history,mixed_or_other,20,space_science,20,10
+UCYJ5QMtzbQbahCuPCulrlhw,20 Minute University,finance_control,mixed_or_other,0,sleep_history,0,3
+UCYMgDjuOMgaXSoJHF-CQcYw,Great Lake Watch,great_lakes,great_lakes,70,ships_maritime,22,23
+UCYPJoIPMF8bHOMQeKXCTqVw,This Much is True Crime,true_crime_control,mixed_or_other,33,brands_business,3,30
+UCYQJX3biuvQZOCwyAvVSpbQ,Space Story Archive,space,space_science,75,aviation,25,4
+UCYaPH7PEGqURhbLu3_Hqhmg,Moments Before,history_general,mixed_or_other,23,ancient_medieval_history,17,30
+UCYclu9eyo5EwGF-zSDDWNtw,Park Vibes,regional_us_history,mixed_or_other,36,space_science,16,25
+UCYkV-5QfcPBwlIPH9HxjHig,SIGNUM,engineering,engineering_infrastructure,57,brands_business,13,30
+UCYl1w1pgrK1Qw8C8ZRxBmyg,Critical Code | Engineering,engineering,engineering_infrastructure,100,disasters,100,6
+UCYmeh6MS6sVnwN94MD0MHSw,Coggnize,places_geography,mixed_or_other,3,great_lakes,0,30
+UCYxFVikr1eRzldCYCIBaebw,Hallways Of Time,regional_us_history,us_states_places,40,abandoned_ghost,3,30
+UCZ1clY8FXcddDyiUOeo7i7Q,The Medical Lens,food_medical_history,mixed_or_other,10,disasters,7,30
+UCZ3NFj-b-mZmuUO37h8Wb9A,Hidden World Documentary,maritime_ships,mixed_or_other,22,military_war,22,9
+UCZ4AMrDcNrfy3X6nsU8-rPg,Economics Explained,finance_control,finance_ai,50,military_war,3,30
+UCZEPItn2Nb62Zso5eohHAAA,BBC Timestamp,archaeology_mysteries,mixed_or_other,27,space_science,13,30
+UCZIcgTGGboEfpeLST8uRVaQ,The Frontier Reels,history_general,mixed_or_other,0,sleep_history,0,2
+UCZKAFubYvjU1hfXNxmQFDIw,drive&rpm,business_history,cars_vehicles,47,brands_business,3,30
+UCZNk8Q8w2w6-7GOBklaxQSQ,JustPaleo,science,mixed_or_other,30,decades_nostalgia,7,30
+UCZSE95RmyMUgJWmfra9Yx1A,Banijay Science,disasters,mixed_or_other,23,disasters,23,30
+UCZYTClx2T1of7BRZ86-8fow,SciShow,regional_us_history,mixed_or_other,20,sleep_history,3,30
+UCZwU2G-KVl-P-O-B35chZOQ,History Hit,history_general,mixed_or_other,30,ancient_medieval_history,27,30
+UC_0r3EheCnp-wVvndYDGviQ,Banijay Crime - Crime Documentary,true_crime_control,true_crime,43,ancient_medieval_history,10,30
+UC_27yNspiweM_0IaHhEgUlg,Time Travel With Mia,ghost_towns_abandoned,mixed_or_other,21,industry_mining,16,19
+UC_9A1c12YJXjADklUU2MVug,TALEYE,disasters,disasters,47,us_states_places,29,17
+UC_AiOl0tB0Lic-y1WplXcWA,America Makes No Sense,roads_infrastructure,engineering_infrastructure,67,us_states_places,17,30
+UC_Lnb8ZHqqgLbp-7hltuT9w,CNA Insider,weather_natural,mixed_or_other,23,brands_business,7,30
+UC_MCKNUrukBBApIg4-stGBg,Dinodust,science,space_science,53,disasters,7,30
+UC_TneqvSfh-KsIyZMlJjVsQ,Kanal13,disasters,mixed_or_other,10,ships_maritime,7,30
+UC_WzwcE4noXANKpaz14z4OA,DIE WEISE EULE,maritime_ships,mixed_or_other,10,ships_maritime,3,30
+UC_Ywcgjflp3fY3wJJ_Y3rvg,Margin of Safety,disasters,disasters,40,engineering_infrastructure,30,10
+UC_Z9gDxFg12-tzXgEchFLVw,Rail Mechanics,railroads,railroads,73,cars_vehicles,20,30
+UC__IDxvIY-GAoRwZaGhxhkw,Cave Stories Explainer ,disasters,mixed_or_other,33,survival_stories,20,30
+UC_bOcLgDdfE1whPDIwx3M_g,Joe & Nic's Road Trip,ghost_towns_abandoned,us_states_places,93,abandoned_ghost,7,30
+UC_bU80pwY1huc51KD9MFEzQ,Frederic Obrien,roads_infrastructure,mixed_or_other,21,industry_mining,3,29
+UC_boE4NGtJQX5H_bfhe_8xg,Forgotten_Disasterss ,disasters,disasters,43,ships_maritime,29,7
+UC_cHXGH9wtz4_YD4bkD1hEg, PNW Uncovered,ghost_towns_abandoned,us_states_places,100,abandoned_ghost,10,10
+UC_gzVSoLuneYS6tg-mLvO4A,The Entire War,military_history,military_war,78,ships_maritime,13,23
+UC_nPWAasNVQHxCjJ3JLSS3w,Ship Life,maritime_ships,ships_maritime,80,survival_stories,47,15
+UC_oLmnbGhzQucTZ8hzKBnJQ,Travel by Dart,places_geography,mixed_or_other,7,finance_ai,7,30
+UC_pw6-zijw6pMzQVvDJZaMw,UNDERGROUND EVIDENCE,great_lakes,us_states_places,100,engineering_infrastructure,50,6
+UC_ydqY3aDVDDgDqBTXmvX5w,Kleos History Documentaries,history_general,mixed_or_other,24,ancient_medieval_history,24,25
+UC_zEaYJqYB67M8DGHk5Xo8A,Pure 80s Retro,nostalgia,mixed_or_other,13,true_crime,7,15
+UCa42TJbDU52dTuOCIIm2_fQ,Entirety ,commonwealth_history,mixed_or_other,0,sleep_history,0,1
+UCa60GcVscEEWsjBVM6_5DtA,secrets of history,military_history,ancient_medieval_history,55,ships_maritime,18,11
+UCa8I7Ia-i6tVgZRHBvTByiA,FACTUMMM,places_geography,mixed_or_other,25,abandoned_ghost,25,4
+UCa8KkyI335Spb45ct7ujJjQ,machine skill hub,old_trades_machines,mixed_or_other,3,engineering_infrastructure,3,30
+UCaCIXIu8z7NIz6HLyDF_UCQ,VEILED EVIDENCE,business_history,mixed_or_other,7,aviation,7,30
+UCaJPMQ0Q9wKbsD4xMWgVTUg,Car Manufacturing,old_trades_machines,industry_mining,80,decades_nostalgia,20,30
+UCaNk22cLid93kifuVbVapcQ,Parker Prompts,ai_tools_control,finance_ai,80,engineering_infrastructure,3,30
+UCaQDhdf83Oc3iFU7Bk8hHUQ,Warpath,military_history,military_war,60,ships_maritime,3,30
+UCaTCh3hIUHcrkBrMQarBKmQ,In Plain Bite,nostalgia,brands_business,73,finance_ai,17,30
+UCaW527rJIOS1AGHzvGQRWBQ,Curiosity  UNVEILLED,places_geography,mixed_or_other,3,ships_maritime,3,30
+UCaWd5_7JhbQBe4dknZhsHJg,WatchMojo.com,nostalgia,mixed_or_other,7,true_crime,7,30
+UCaXKqT7j4u91OoQoYzIsFQA,Newton wfk,industry_mining,industry_mining,40,railroads,30,10
+UCasRy6XxMmJr43cYDEXjSBw,Untamed Wild Planet,places_geography,space_science,65,disasters,12,17
+UCaseKYzRWAWJREB9-OLpO9A,Discover The Cities,places_geography,us_states_places,93,abandoned_ghost,10,30
+UCatph_k0sBJu8q3I9sRvTYQ,The American Atlas,regional_us_history,us_states_places,100,old_work_and_daily_life,6,16
+UCav7RxQGB45p61cUx5A0pWw,Hidden World,maritime_ships,mixed_or_other,14,ships_maritime,14,7
+UCb0MyY46T9ZYOzDHkYnIoXg,Plainly Difficult,disasters,disasters,73,railroads,23,30
+UCb0Umkqq6Tsq-3wgNHqGuEA,Terra Obscura,disasters,disasters,97,aviation,97,30
+UCb7xZQi7F3RW7BNtR57cNnA,Banijay History,commonwealth_history,military_war,40,true_crime,17,30
+UCbAlVnKhbGLK78GsSemQXxw,Top Fives,maritime_ships,mixed_or_other,17,military_war,7,30
+UCbCNu8LHUku7yW-n48RGE2Q,StickSurvive,maritime_ships,mixed_or_other,37,finance_ai,16,19
+UCbCb9tjw70AYM4Xp8eEzQWw,WUFO Earth,science,mixed_or_other,33,survival_stories,17,30
+UCbEE2Z2aEnJsU5GWUsVUYUQ,Sleepy Earth History,sleep_history,sleep_history,97,ancient_medieval_history,40,30
+UCbGmBUzaziryrHY2b5vacdg,Frozen Crime Files,true_crime_control,true_crime,100,disasters,4,26
+UCbLj9QP9FAaHs_647QckGtg,World of Warcraft,weather_natural,mixed_or_other,10,great_lakes,0,30
+UCbOn1Kj9G75yKAjQaMHgJoA,South Coast Rail Videos,railroads,railroads,90,us_states_places,30,30
+UCbTXgf_uC7118NMBn4ifqDw,Defense Enginered,military_history,mixed_or_other,21,ships_maritime,14,14
+UCbVJYWVMSEBDHDhrBa1e8wQ,Cars Revealed,aviation_cars,cars_vehicles,79,abandoned_ghost,14,14
+UCbe9btEb-UxtlaH3F2gCbnw,Epic Travel Vision,places_geography,mixed_or_other,37,space_science,13,30
+UCbgx3Z8-u-QJa9PuKbI6vXQ,TRIP XTREME,ghost_towns_abandoned,mixed_or_other,20,decades_nostalgia,3,30
+UCbiB4OrjaT-bbCgHowEJI1Q,Harte’s Hidden History,commonwealth_history,mixed_or_other,27,ships_maritime,23,30
+UCboBlP-k-lNFJ2y-Yhd33eA,Erisah Trades,old_trades_machines,mixed_or_other,0,sleep_history,0,30
+UCbqJZ91YoLn4Xd_4_Vl82Gw,The World of Statistics,weather_natural,mixed_or_other,13,brands_business,7,30
+UCbqsxHsxuIXpOA_yyHhX2dA,The Last Cowboys,history_general,mixed_or_other,37,brands_business,20,30
+UCbtmDYz9-FRwz68ONtc2sAw,Sparkeology,space,mixed_or_other,35,engineering_infrastructure,23,26
+UCbu1wmrJRmeNgYxz_DjuiKA,HISTORY LEDGER,roads_infrastructure,mixed_or_other,23,engineering_infrastructure,12,26
+UCc1nOkvQDRt9CJw1EuRvPag,historical Stories,maritime_ships,mixed_or_other,14,brands_business,5,22
+UCc7IMfnTzHqqOAr3VLHVsXw,Mr Space Explainer,science,space_science,50,ancient_medieval_history,3,30
+UCcCwszH5DUewTOe9dKK0tOw,Hoshi Summit,exploration_survival,survival_stories,57,disasters,33,30
+UCcDL_eYanNe69WfRsEe-KoQ,Travel Universe,great_lakes,mixed_or_other,10,survival_stories,7,29
+UCcJrf33X498TTrZKi4X_zww,Global Old History,industry_mining,mixed_or_other,20,engineering_infrastructure,20,30
+UCcJyQ5dihoKAKwk2aRi-CQw,This Is History,commonwealth_history,mixed_or_other,17,brands_business,10,30
+UCcPLRur6-XtfpWJtDt0Fvrg,Matt Spears,railroads,mixed_or_other,37,railroads,33,30
+UCcPe0hJe1kNr1S0xrY0nshA,Wartime Engineering,engineering,military_war,43,ships_maritime,17,30
+UCcPz0NnIZ3ZdPhnW6i2uwXg,Forgotten Rails Canada,railroads,railroads,86,decades_nostalgia,14,7
+UCcQScQmygwZl2_NBRn2128A,First Cog,old_trades_machines,mixed_or_other,67,great_lakes,0,3
+UCcSC_VPnipXJeqPUc2oZtrw,Relax History AI,regional_us_history,mixed_or_other,10,decades_nostalgia,7,30
+UCcTla969fAPEJtiWuqwXBPQ,Sails & Steel,maritime_ships,ships_maritime,64,ancient_medieval_history,14,14
+UCcUEjyUhd-s3Dj0TS0Ekjow,Sleepy History with Oliver,sleep_history,mixed_or_other,20,decades_nostalgia,7,30
+UCc_NuRLjZF4pw49kSjngO7g,beck,weather_natural,disasters,100,great_lakes,0,1
+UCcem9I78ybZLHLRUlkUO3sw,The Proper People,ghost_towns_abandoned,abandoned_ghost,93,industry_mining,27,30
+UCchl91rVxlYfTlhikfzn2Cw,Echoes of History Eternal,regional_us_history,ancient_medieval_history,65,brands_business,24,17
+UCcpLNb6iAHtJxXHcwhxa6UA,Skills Restoration ,old_trades_machines,mixed_or_other,4,cars_vehicles,4,25
+UCctP8H4Qxm0CKqoDjJ827Zg,The last Century,commonwealth_history,mixed_or_other,29,ancient_medieval_history,29,7
+UCcuyEIkjIzu09O2uOS9T_Qg,History Inside,military_history,military_war,67,brands_business,30,30
+UCd38gmjktUQpIf9meUAM2MA,Otto Explains,history_general,mixed_or_other,23,ancient_medieval_history,23,13
+UCd8JYzKF2NtUBOwTYcKx-SQ,HistoryBob8,commonwealth_history,ships_maritime,50,great_lakes,0,2
+UCdR7eGozLjafYMTd2BFnJaQ,Youri van Hofwegen,ai_tools_control,finance_ai,80,great_lakes,0,30
+UCdTus0_pHbQGDlWEKLLohNA,The Wreckage,nostalgia,brands_business,95,finance_ai,11,19
+UCdWs-GF6Q2LY0x8x5uKKiNw,Remarkable Old Photos,nostalgia,decades_nostalgia,50,old_work_and_daily_life,3,30
+UCdXHWjXZ066uOlOtuWeFBWg,Old Map Tales,weather_natural,mixed_or_other,21,military_war,11,19
+UCdbqdogFbHB3bOTKKZ7S_9g,FactNova World,history_general,mixed_or_other,29,military_war,14,7
+UCddem5RlB3bQe99wyY49g0g,PeriscopeFilm,roads_infrastructure,mixed_or_other,33,military_war,17,30
+UCdejRBjcN0R5iW-IeyFyqEQ,Usa YouTube,nostalgia,brands_business,58,ancient_medieval_history,33,12
+UCdmRW48Usqo_SzW6Tb9P3-w,Sargasso Films,great_lakes,mixed_or_other,22,disasters,22,23
+UCdsOTr6SmDrxuWE7sJFrkhQ,BBC Earth Science,space,space_science,40,ancient_medieval_history,7,30
+UCdsqUbpSfwg8JJSKU1EbOZQ,Story Behind The History,disasters,mixed_or_other,39,brands_business,17,18
+UCe1Mh6sCPbsIgsgso3QPOow,Actual Space,space,space_science,97,brands_business,3,30
+UCe8G9fApuCUh7dQr95UWhag,New Travel Insight,places_geography,mixed_or_other,23,us_states_places,17,30
+UCe9q3_wEiz_E34gH0nJ5tAA,Disaster Zone,aviation_cars,disasters,100,aviation,38,21
+UCeD7ZrrrgGhkVhE5EIPrBwA,TVR Exploring,industry_mining,industry_mining,97,us_states_places,20,30
+UCeE3t_OyGo8eU6ab6uoos_Q,Atlas of Ruins,archaeology_mysteries,ancient_medieval_history,62,us_states_places,38,8
+UCeEP2YTbJNRF0s1iem_nsYw,Billion Dollar Blueprint,engineering,engineering_infrastructure,52,brands_business,44,27
+UCeFsMeljTs6qe2G6TuejVPg,Defunct Skies,business_history,brands_business,56,aviation,33,9
+UCeJjgs14e-7aMsJyq4PDFPA,Across the globe,rivers_water,mixed_or_other,30,great_lakes,9,23
+UCeMcDx6-rOq_RlKSPehk2tQ,The Space Race,space,space_science,57,aviation,10,30
+UCeRxxz9ByOqdd8A-0iF_Idg,Mayday: Air Disaster,disasters,mixed_or_other,36,disasters,20,25
+UCeTQkLTlRxwt-7-pBIoLpVg,The Lost Trades,old_trades_machines,old_work_and_daily_life,87,decades_nostalgia,3,30
+UCeU3w3LcEUaVl1PyZDfA2Gg,History & Sleep,sleep_history,sleep_history,87,decades_nostalgia,10,30
+UCeXXimBlqyHnYdGxuoJ5R7A,City Stories ,regional_us_history,mixed_or_other,33,great_lakes,0,3
+UCeXYbpOvVX4huMMttMxjXxQ,Explore Nature Today,regional_us_history,us_states_places,63,ships_maritime,3,30
+UCecPJBL6E1PVky1-gj6KH5g,World According To Briggs,places_geography,us_states_places,50,survival_stories,7,30
+UCeg8v8qdJD-vIupuyIP7Rlw,"Red, Green & Orange",old_trades_machines,mixed_or_other,29,cars_vehicles,29,7
+UCeisoMMvXOr1_mptnsapstg,Sam Parker History,regional_us_history,mixed_or_other,18,brands_business,9,11
+UCerAshMdznpVNf2AkeUFCPg,Nolan Matthias,old_trades_machines,mixed_or_other,27,finance_ai,23,30
+UCet_fjbmYvPu8PPrL2uAhZg,Old History Nights,sleep_history,sleep_history,100,space_science,13,30
+UCex5SIu_IH3tmsjIeixyDKw,The Frozen Logbook,exploration_survival,survival_stories,47,ships_maritime,17,30
+UCf1wXn9615SZMy7VW2QEUXw,The Work Tag,old_trades_machines,decades_nostalgia,43,old_work_and_daily_life,14,7
+UCf50u6knPUnR2gENEYE6PXA,History With AVA,history_general,sleep_history,43,ancient_medieval_history,29,7
+UCf9FW3ElLYR8eAw1TplIm0A,History of Everything,maritime_ships,mixed_or_other,30,ships_maritime,23,30
+UCfB1Zpb95_biKdXgA1stFTg,PlanetGeo,science,mixed_or_other,21,brands_business,14,29
+UCfMoyI1tN5PegUoYgcA0iAw,Primal Wild,exploration_survival,mixed_or_other,33,space_science,17,6
+UCfOmsQ_nwSxf1QXZu5MlXUQ,Tornado Autopsy,weather_natural,disasters,60,us_states_places,17,30
+UCfV2bgcw8fS4j6BbNdvy3zw,Edan Pennsylvania,roads_infrastructure,us_states_places,100,abandoned_ghost,60,5
+UCfV2rz_t8R-dnVR2L7OFWgA,The Forgotten Atlas,disasters,mixed_or_other,27,survival_stories,15,26
+UCfX1mB4_xBH3q6DdxxfUtDg,Halfmast,nostalgia,mixed_or_other,33,decades_nostalgia,17,6
+UCfmk4_A2venjoBroHthLMyQ, Hidden Files Discover,aviation_cars,mixed_or_other,12,ancient_medieval_history,12,26
+UCfn8-Q9LOQfvTD7IbPqx_EA,What Changed This Week,roads_infrastructure,mixed_or_other,13,industry_mining,7,30
+UCfrd3BAfIxnQurW6onoaY1Q,All Out History - Premium History Documentaries ,military_history,mixed_or_other,11,engineering_infrastructure,11,19
+UCfs1qBII9rOJUcFov2qSwtA,maddiekuma,great_lakes,mixed_or_other,30,aviation,17,30
+UCg0eHcNh_UwDedV_faO4UbQ,Hidden Chapters Discovery,places_geography,old_work_and_daily_life,50,us_states_places,11,18
+UCg3nGYEQ2_UqO92i6XKQWEw,Shadows of the Highlands,commonwealth_history,military_war,41,engineering_infrastructure,5,22
+UCg82Mk_bTfGbFqxFY_CENVA,Wild Weather,weather_natural,mixed_or_other,26,engineering_infrastructure,21,19
+UCgHKfHRrGoqiYveYBaUtJnQ, History voice,industry_mining,mixed_or_other,33,ships_maritime,17,6
+UCgI0LTkmvS2R4nMdZetoaVA,Abandoned Places,railroads,abandoned_ghost,52,ships_maritime,8,25
+UCgKU8aX8VfbNwkcaS4wDT2g,Forgotten USA,rivers_water,us_states_places,74,abandoned_ghost,11,27
+UCgKn-xXfu1ZwDLaa1cF5Apw,Vessels Archive,maritime_ships,ships_maritime,57,disasters,43,7
+UCgLUHkj_SdJl6m0iewDLWFQ,Yu Yu,weather_natural,mixed_or_other,33,disasters,13,15
+UCgOHyMqgbyxZQ3JaJBqck4Q,Dark Files USA,disasters,mixed_or_other,8,disasters,8,25
+UCgaAHNsve8DXl8JY3ZTP2Hg,The Comestor,history_general,ancient_medieval_history,88,brands_business,6,17
+UCgaWsjeXpGrwnrK3DiXau0Q,Places of the Past,great_lakes,us_states_places,60,old_work_and_daily_life,5,20
+UCggZEJVUrwlDc_SEA0sPdHQ,Down Under Decoded,places_geography,mixed_or_other,10,finance_ai,7,30
+UCh4UfVbHNqxC3pUL9WCUpZg,Hidden World Files,maritime_ships,disasters,57,engineering_infrastructure,19,21
+UCh6a1NXR_SrkrqYHyqeQADg,Engineering Atlas,engineering,mixed_or_other,37,ships_maritime,20,30
+UChGCWKunIDeSO-IANkdHHyg,Roundhouse Files,railroads,railroads,87,us_states_places,60,30
+UChNGmV_ESh7SZjVrIpAw5HA,Curiosity Dude,places_geography,mixed_or_other,7,survival_stories,7,30
+UChOwlm1fSkNX9Jgy1gEGkTA,ENIGMORA,space,mixed_or_other,23,ancient_medieval_history,10,30
+UCheAUBrk8xw6QhJIxEPsvhg,The Life Guide,military_history,mixed_or_other,36,ancient_medieval_history,29,28
+UChm9oEU_KOXbwb3Qr1qguww,Pilar Winter Hill,railroads,mixed_or_other,11,railroads,5,19
+UChp8PMYtplf4v1E8gUtglzA,The Hollow Mask,ghost_towns_abandoned,mixed_or_other,27,engineering_infrastructure,3,30
+UChr9AwTzj6bJUe_FIY9tEgQ,Built to Explain,engineering,mixed_or_other,32,ships_maritime,11,28
+UChzaytnZDuZmlwy0ZoH41iw,Bricks Market,places_geography,us_states_places,45,brands_business,14,29
+UCi044zIDe8DgARYXzEyx_zA,Forgotten Disasters,disasters,disasters,83,railroads,13,30
+UCi1pxUHs8sFFThZbeJuq2tg,How the Map Happened,places_geography,us_states_places,50,great_lakes,0,2
+UCi4D_9n28fa3EIhh8iuiI7A,Tradewriter,old_trades_machines,mixed_or_other,0,sleep_history,0,30
+UCi5gEYNnKdX4dzuQ0S09y5Q,OTR Food & History,food_medical_history,mixed_or_other,7,old_work_and_daily_life,3,30
+UCiAYvF-ZWmWvapuT8VcO6rQ,The Failure Ledger,disasters,engineering_infrastructure,64,ships_maritime,9,11
+UCiB8h9jD2Mlxx96ZFnGDSJw,PBS Origins ,roads_infrastructure,mixed_or_other,7,military_war,7,30
+UCiC6OU1NVgeYLGz3RWwX98A,Discoverize USA,ghost_towns_abandoned,us_states_places,47,abandoned_ghost,7,30
+UCiE_Ed3VLoDT0uZ7dbrzPJQ,Slow History For Sleep,weather_natural,sleep_history,100,survival_stories,75,4
+UCiJTLu4NAu2oS4n15iD7m2A,True Earth Travel,engineering,mixed_or_other,17,old_work_and_daily_life,3,30
+UCiK9ODIN1_AEte6eV7m7jZA,Underwater Earth 4K,science,space_science,73,military_war,7,30
+UCiMgwMKHPSOuZzF-tVfjTSg,Nova creative studio,maritime_ships,disasters,100,ships_maritime,50,2
+UCiRXgyW107Q8erb7TfVYfHQ,British Time Capsule,industry_mining,mixed_or_other,20,disasters,20,30
+UCiVD6u5K5nZVmVLVzadw2hw,PastWalks,nostalgia,decades_nostalgia,90,us_states_places,20,30
+UCiYAPxFiVkwFicKqVZxSK5g,Forgotten New Zealand,business_history,brands_business,63,us_states_places,23,30
+UCiaTq0KE2HoMNY9dXT3C3ag,Africa Sound & Story,places_geography,mixed_or_other,10,finance_ai,7,30
+UCicVSNyM7PMXEzdoAsTB02w,Chat History,old_trades_machines,mixed_or_other,17,old_work_and_daily_life,7,30
+UCiffBOG356Myzj79sp_QQGg,Great Lakes Shipwreck Historical Society,great_lakes,mixed_or_other,37,ships_maritime,23,30
+UCijcd0GR0fkxCAZwkiuWqtQ,Free Documentary,weather_natural,mixed_or_other,12,railroads,6,16
+UCilFyTpjZYkQMtOdmcvUnrA,Wisdom Land,archaeology_mysteries,mixed_or_other,13,aviation,13,30
+UCj1ZoQya3hoOX2t7D0ZCNFg,Yesterday's Britain,commonwealth_history,decades_nostalgia,70,old_work_and_daily_life,13,30
+UCjHz5SVHeMT0AViCYZvsGDA,NOVA PBS Official,engineering,space_science,50,survival_stories,5,22
+UCjRcleegPe5E1NQpTsgvsUA,Built Beyond,roads_infrastructure,engineering_infrastructure,52,industry_mining,24,21
+UCjWK-CiFx_dxrEWxbkId5Kw,Vanished Worlds,disasters,us_states_places,43,disasters,17,30
+UCjXr2elWyxF_qmifh0xg8-g,Disclosed,science,mixed_or_other,37,survival_stories,27,30
+UCjfgZh1J7wDuQBb5F7kvVHQ,Untold State Stories,regional_us_history,us_states_places,100,great_lakes,0,5
+UCjhDCLGaF-gJ1djrs9PXOAA,Lost Trades Ledger,old_trades_machines,mixed_or_other,17,old_work_and_daily_life,13,30
+UCjtvTYrnIikANZN5zcTijvw,Britain’s Lost Railways,commonwealth_history,railroads,100,military_war,100,1
+UCjvbQ_ZRQ0EH6qVYQ9ApXCw,House of History,maritime_ships,military_war,40,ships_maritime,37,30
+UCkBhQGgUGlP3hjmKcqp0Sxg,Fallen Empires,business_history,mixed_or_other,25,great_lakes,0,4
+UCkJs90fMp8EfFmUIQR9jhHQ,"History & Documentaries Explained
+",industry_mining,mixed_or_other,23,railroads,7,30
+UCkKRXhkY6fcLVT8MLc3FH3Q,This House,industry_mining,finance_ai,100,brands_business,23,30
+UCkN5jNYky03jok8jy5mKhzw,No Longer Here,nostalgia,decades_nostalgia,50,brands_business,10,30
+UCkNwDjuQFwhAgox2mOuOuYg,Jooshy's Workshop,aviation_cars,cars_vehicles,47,brands_business,3,30
+UCkQO3QsgTpNTsOw6ujimT5Q,BE AMAZED,engineering,mixed_or_other,10,true_crime,7,30
+UCkRd0MM77_ln_Tt8pQsRkOg,Worldspire,cities_architecture,mixed_or_other,13,ancient_medieval_history,7,30
+UCkVq5mu9VGKxnqao2sGT_zg,Farthest Camp,exploration_survival,mixed_or_other,67,disasters,33,3
+UCkXwihOOYtqgj-s6HWuVtmA,Before Engines,maritime_ships,mixed_or_other,38,ancient_medieval_history,33,24
+UCkgt_3pBYdv6GwPCeahTW7w,Ocean Liners On Print,maritime_ships,mixed_or_other,37,space_science,7,30
+UCkmMgYQqShA4khYZd-wqR7Q,Red Case,true_crime_control,true_crime,65,military_war,12,17
+UCkq5m34pWsYCeDFI-O3M5yA,Life Beyond Seen,exploration_survival,sleep_history,93,space_science,20,30
+UCkr56dbz1QIuobBPqKSROPw,History & Civilizations,engineering,ancient_medieval_history,52,finance_ai,10,29
+UCkrOOZ7bAl9CsNLP5Gtm61Q,Australia Was There,maritime_ships,mixed_or_other,67,ships_maritime,33,3
+UCkwtJ4muTT7Zrt0L5ffuH_Q,THE LOST MACHINEWORKS,old_trades_machines,brands_business,43,industry_mining,22,23
+UCkxUCEdJdx2peTqEECpUAHQ,THE FORGOTTEN RECORD,exploration_survival,mixed_or_other,17,ancient_medieval_history,17,12
+UCky7jE2swZmwTE-YKBIVVeQ,The Keeper's Logbook,great_lakes,great_lakes,50,ships_maritime,45,20
+UCl1jOru-x_51wGdndFgZh3w,One Big Bet ,regional_us_history,mixed_or_other,33,industry_mining,17,6
+UCl7E99NOwX-lHZSeLnPaJeg,AstroTim Universe,science,space_science,67,disasters,17,30
+UClI4J8d4yrz1VV9_O8x5NSg,Weird Map Facts,places_geography,mixed_or_other,33,great_lakes,0,3
+UClNq-P2k7NowmhK5ZOoAK9Q,Sleepy Quiet Historian,sleep_history,sleep_history,97,ancient_medieval_history,47,30
+UClUdMN6RdbUXKpAreWOSrCw,Historic Machinery,old_trades_machines,brands_business,65,engineering_infrastructure,45,20
+UClWCu__qiFrl1RldNYFoCVg,Dawn Till Date,regional_us_history,us_states_places,100,great_lakes,0,14
+UClXAalunTPaX1YV185DWUeg,Vaibhav Sisinty,ai_tools_control,finance_ai,80,brands_business,7,30
+UClXpb6_-rjhTtrmt71S4iaw,Bessy Travels,regional_us_history,mixed_or_other,31,ships_maritime,8,13
+UClbuTMnISvdG5_aDyx8rvCA,Space Uncovered,science,mixed_or_other,23,survival_stories,8,26
+UClcfSPgp1GXrQ1jRudJ3RsQ,America Decoded,ghost_towns_abandoned,us_states_places,92,abandoned_ghost,8,12
+UCld5Nx6hGKuzvsSNPVMpH5Q,BEHIND THE GLOBE,places_geography,us_states_places,45,space_science,9,11
+UClooXNGKsMqe7-CXxtoSrgg,Hungerwise,nostalgia,mixed_or_other,18,us_states_places,4,28
+UClvg5wWCOAQseM1P64wOHOA,World Unearthed,maritime_ships,mixed_or_other,23,us_states_places,10,30
+UClvl3S8-zFlN5KnE-NInnZA,Disaster Files,maritime_ships,disasters,100,ships_maritime,19,21
+UCm3vt09QqgFohZGNb85lCPw,Origins of Champions,regional_us_history,mixed_or_other,20,ancient_medieval_history,20,10
+UCmD96zZeKnYof2jO1ON6acA,Oliver Velez Trading,old_trades_machines,mixed_or_other,7,great_lakes,0,30
+UCmLQqA5g62GIfQa9oME05wQ,Origins Explained,archaeology_mysteries,mixed_or_other,33,ancient_medieval_history,33,30
+UCmOCpBKeoBPp-HwarhIBA2g,Best Documentary,disasters,mixed_or_other,38,engineering_infrastructure,25,8
+UCmSUlmYkWuQz7mmNGou0OwA,Itihas ki gatha,regional_us_history,mixed_or_other,7,railroads,3,30
+UCmTlUuzjBLMtzp7ER_c38Kg,	Beyond the Blueprint,engineering,mixed_or_other,33,finance_ai,17,6
+UCmXOKhilfu3LIkrLgrtcUuw,Culture Quest with Ian Grant,great_lakes,mixed_or_other,30,ships_maritime,17,30
+UCmbF1cyNa6y7uNYiqYmSVJw,LITTLE BIT BETTER,finance_control,finance_ai,57,disasters,3,30
+UCmeHXNPMRdFwJyOyvtJZ8Tw,DocuQuest,exploration_survival,mixed_or_other,11,ancient_medieval_history,7,28
+UCmgCX8MJO5kOHasy998WP1g,History of Cities,cities_architecture,mixed_or_other,0,sleep_history,0,3
+UCmkxM6iHrkqxRw0PtVXulZQ,Tales From Nam,military_history,military_war,57,disasters,7,30
+UCmrdAi8GN8bpXcNFCRz6Exg,Tim Hosfeldt,space,mixed_or_other,3,us_states_places,3,30
+UCmwBI3jGJIvG3wbyjwHFZkg,Forgotten Railroad History,railroads,railroads,100,brands_business,67,30
+UCn-6jSBv7DuQjwsc_NQhvTA,Mighty,maritime_ships,ships_maritime,67,railroads,20,30
+UCn0eqAUAOH_W5bqMhCtr4fg,Planet Miracles,disasters,mixed_or_other,17,space_science,13,30
+UCn3YHB5J6xwWiBdjdGjURRA,Star Radar ,industry_mining,mixed_or_other,3,brands_business,3,30
+UCnD8QKxOPsAj3ePGiILJtDA,Netlink Official Channel,roads_infrastructure,mixed_or_other,67,great_lakes,0,3
+UCnDpREritwVqrYfwZyJHOhQ,Planeta Selvagem,science,mixed_or_other,12,great_lakes,0,8
+UCnJ_-W_EItv1py2F_-DSM9A,Connor Tenold,great_lakes,ships_maritime,40,great_lakes,27,30
+UCnParHIAlHgiO7fwZ70OBAg,Worth Knowing Files,exploration_survival,survival_stories,82,ships_maritime,18,11
+UCnQRKLWtBeoL5JLsyuKhq0w,Lost Liners,industry_mining,brands_business,41,ancient_medieval_history,33,27
+UCnmEz-Q8w4meSGoQdd-cQBw,Paper Skies,aviation_cars,mixed_or_other,30,aviation,30,30
+UCnp-QKQa8nqpiQRQ0j-Xerg,Exploring Earth,roads_infrastructure,mixed_or_other,10,old_work_and_daily_life,3,30
+UCnphuZ6WXx5ITahkCy89ZoA,Quiet Science,science,sleep_history,100,space_science,44,16
+UCns-oOnWNASRQmq6Uc9oQUQ,Iowa Unmapped,ghost_towns_abandoned,us_states_places,100,industry_mining,17,6
+UCnyQsIlMTTQX78nwO73XZqw,Forgotten American Lives,industry_mining,mixed_or_other,26,us_states_places,11,19
+UCo-EjnGBBF-jX11Lgnhuglw,History Says Next,industry_mining,mixed_or_other,25,great_lakes,0,4
+UCo27Ab2D1K_jqKw7UcPUvmA,The Hidden Archive,roads_infrastructure,mixed_or_other,20,ships_maritime,13,30
+UCo5yk-Nj_bW4Svx-kodIybw,History Revived,commonwealth_history,mixed_or_other,22,disasters,11,9
+UCo6JokafIr1S5LkjlnhFwNw,Genesis Co.,ghost_towns_abandoned,mixed_or_other,17,military_war,3,30
+UCoIkEGeWUyYgyE66IyFGoqQ,What Changed América,industry_mining,mixed_or_other,13,brands_business,13,30
+UCoUxsWakJucWg46KW5RsvPw,Financial Times,old_trades_machines,mixed_or_other,17,brands_business,3,30
+UCoXORM-AV-YkA-mEE0a3elQ,PK Master,old_trades_machines,industry_mining,50,brands_business,37,30
+UCoftW9U27KfkNz5jFES7htg,Mentour's Black Box,maritime_ships,mixed_or_other,18,industry_mining,9,11
+UCoha2sRwZ-hMaqUvk2D5NUg,Drawn to Five,places_geography,mixed_or_other,3,great_lakes,0,30
+UConh_MRZP3FoP5Asyp6PYkw,Vintage Ontario,railroads,abandoned_ghost,47,us_states_places,40,30
+UCoq34luU-12M_xYdTYE7UxQ,Maple Syrup Memories,nostalgia,decades_nostalgia,67,brands_business,7,30
+UCosFPRU4qw8dMiBTnefl-Bg,Megaprojected ,aviation_cars,engineering_infrastructure,40,ships_maritime,13,15
+UCouPeqI9PDQ4kSI2lOEOLpg,Our World,science,mixed_or_other,20,survival_stories,10,30
+UCouebCiTW8Jw9VliRou5fkw,	Sampson AI,ai_tools_control,finance_ai,75,great_lakes,0,4
+UCp4wHZCrDhITkiUILOd4gRw,Documentary Central,railroads,mixed_or_other,14,brands_business,7,14
+UCpHFyaqr8qJLMENgFQbGq5w,Atlas Awry,places_geography,mixed_or_other,32,ancient_medieval_history,5,19
+UCpOnE0QUl19TKIS_mvwJ_Og,stalinyt,ghost_towns_abandoned,mixed_or_other,17,disasters,7,30
+UCpRaGs4UKuupGN8yFqErMbA,TimelessVault,history_general,sleep_history,100,survival_stories,53,30
+UCpRujInOAacaC5GzNgCMokg,unvyld zone,maritime_ships,mixed_or_other,25,great_lakes,0,4
+UCpU9Vw6zrvruKmmqoGCjnOQ,America's Forgotten Pumps,old_trades_machines,mixed_or_other,22,decades_nostalgia,9,23
+UCpVm7bg6pXKo1Pr6k5kxG9A,National Geographic,weather_natural,mixed_or_other,14,ships_maritime,4,28
+UCpkcfCp362efwIYjFXQxSqA,The World History Channel,military_history,military_war,41,ancient_medieval_history,32,22
+UCpn5GdLvUpE6HNaxtaglpRg,Matt Greyson,maritime_ships,mixed_or_other,15,brands_business,8,13
+UCps3o2wVqyO3wpvpyqn9tjw,Think Why,places_geography,mixed_or_other,17,us_states_places,8,12
+UCptwbdHwpl5cXlOTWlDA3lg,Desert Rat Explorations,rivers_water,mixed_or_other,13,disasters,3,30
+UCqD5_a82vcsECJQfmlAoZ-Q,Easy Documentary,roads_infrastructure,mixed_or_other,17,ships_maritime,10,30
+UCqIr1jZALuT7gb3NcVEfBkA,Mythic Eterya,rivers_water,ancient_medieval_history,40,sleep_history,30,30
+UCqMdEOPBZbGPykVOhUqWqfA,Click On Detroit | Local 4 | WDIV,disasters,mixed_or_other,20,us_states_places,17,30
+UCqO3GxVYutcugyknCWdAcUA,NEJM Group,food_medical_history,mixed_or_other,7,great_lakes,0,30
+UCqOoboPm3uhY_YXhvhmL-WA,Discovery,industry_mining,mixed_or_other,21,disasters,14,28
+UCqRGR-9fqYzhDAzccsoVjBA,Real Vintage Dolls House,old_trades_machines,decades_nostalgia,43,survival_stories,3,30
+UCqRvLPw5MEUEIh_A0BM5tcw,History Archives,food_medical_history,mixed_or_other,6,disasters,6,16
+UCqUBilx1Z-T7C0r1hw7us4g,Hind Frame,disasters,mixed_or_other,0,sleep_history,0,1
+UCqUbOMOi-G__aTSOQmNCXpw,Hidden Compass,regional_us_history,mixed_or_other,10,brands_business,7,30
+UCq_e7utqXqmxS2nmeLNWoew,Extreme Survival Stories,exploration_survival,survival_stories,100,ships_maritime,29,7
+UCqizTf40Yjc2GtoWrtRH3Ig,Train Disaster Documentaries,railroads,railroads,87,disasters,80,30
+UCr17eO9Sbr1Jh1jcGexcXQA,eXtreme,exploration_survival,survival_stories,47,disasters,10,30
+UCr2oRUYZNu7YytO_jKaUBDQ,Primal-Ink-Instinct,food_medical_history,mixed_or_other,25,space_science,25,4
+UCr3YMqAHl35km-KjJeKmG8A,Julian the Historian,railroads,mixed_or_other,10,railroads,7,30
+UCr4XXQznhlgfzo4mwOgkF8w,Investing Simplified - Professor G,finance_control,finance_ai,73,railroads,3,30
+UCr5qeBG9g7bGtMGyHG2GzbQ,Absolute History,history_general,mixed_or_other,19,ships_maritime,15,26
+UCr6Ur2XZp6pI1IwFytIWTZw,Amicus hop ,roads_infrastructure,mixed_or_other,67,decades_nostalgia,33,3
+UCrLkg9iFKdp0XvSCd1gkSgQ,American Atlas,regional_us_history,us_states_places,55,engineering_infrastructure,9,11
+UCrMopYx8j379ujetryLUxqA,Morrowmark,roads_infrastructure,decades_nostalgia,100,engineering_infrastructure,50,2
+UCrQYFUp2ubxwTAVzHAXnQfA,The Source,roads_infrastructure,mixed_or_other,25,great_lakes,0,4
+UCrYst85iObRb0JkEAX3J-aw,Vintage Wings,aviation_cars,aviation,47,military_war,23,30
+UCrbXN3EJHDrfR6ny3UxrkpQ,DEAD MALLS ,nostalgia,brands_business,87,abandoned_ghost,80,15
+UCrd17h_U5zbWQdRU7j6EqnQ,Document of Past,old_trades_machines,railroads,100,great_lakes,0,1
+UCrd8jK3JWSBYXxGPc3Lsuig,History & Mystery,roads_infrastructure,mixed_or_other,36,engineering_infrastructure,27,11
+UCrdk9nrjHEoCul5aCkZV6tg,Odd Earth 2,cities_architecture,mixed_or_other,0,sleep_history,0,9
+UCrfTBaIbo18rS7xXkqLYpaA,Empire Afterprint,cities_architecture,mixed_or_other,30,military_war,20,10
+UCriTcmpmaLmscOBQ88uOYsA,Free Documentary - Ocean,science,space_science,100,us_states_places,5,21
+UCrq_LwknwB3P9rSWy5CLTvQ,PENNY,finance_control,mixed_or_other,39,brands_business,6,18
+UCrvhNP_lWuPIP6QZzJmM-bw,New York Post,disasters,mixed_or_other,13,ships_maritime,10,30
+UCryZBKFMwfMLRh0191MRAaA,M!,regional_us_history,mixed_or_other,13,true_crime,7,30
+UCs0oV5gFzIS2JdMJ3HvTOgA,Kentucky Tennessee Living©,regional_us_history,mixed_or_other,17,true_crime,7,30
+UCs1LKx_tDxIKw-2NjhIXNow,neon8,railroads,railroads,100,great_lakes,0,2
+UCs1vZosvsnfS4c4f2UgUPpw,emoTV永不普及,rivers_water,non_english,,,,30
+UCsA2CCKxG_F5_2nyvm9u-qQ,Vanished American,nostalgia,decades_nostalgia,50,old_work_and_daily_life,10,10
+UCsE8PTncfn2Vga48jH46HnQ,Oceanliner Designs,maritime_ships,ships_maritime,50,disasters,20,30
+UCsFxwG0Q4yeHvhPbwjrZWQA,The Last Restoration,railroads,cars_vehicles,44,abandoned_ghost,22,27
+UCsLDFmETE9NKRLKrBfLXn1Q,ALL ARTS TV (ALL ARTS),regional_us_history,mixed_or_other,20,decades_nostalgia,10,30
+UCsQxb21CGh0_eBo7Ff-Y2Mg,All Out Warfare,military_history,military_war,57,disasters,10,21
+UCsT3bpCO2ME-0-ddxeVv4Lg,Sleepy Secrets Of History,weather_natural,sleep_history,90,ancient_medieval_history,30,30
+UCsYlunkZKyOHaHBr9cwOxkA,Crumpled Atlas,places_geography,mixed_or_other,11,great_lakes,0,9
+UCs_mkRncXs-95rtzz4xcmrQ,Final Berth,maritime_ships,ships_maritime,47,us_states_places,17,30
+UCsfmMGC3TObdmW3lx_v9dfQ,THE AFTERMATH,maritime_ships,ships_maritime,83,great_lakes,0,6
+UCsgPO6cNV0wBG-Og3bUZoFA,Free Documentary - History,military_history,mixed_or_other,26,engineering_infrastructure,22,27
+UCsguTvsUeJUbMdCRr0IBf7Q,Explomo,aviation_cars,abandoned_ghost,87,ancient_medieval_history,17,30
+UCshuqhtKmxX1EYnXqFnhw4A,Past POV,weather_natural,mixed_or_other,30,ships_maritime,20,10
+UCsmATBOB8VppEYs6f0cxvlg,History Was Home,roads_infrastructure,survival_stories,80,ancient_medieval_history,60,5
+UCsnsCFJMPIJaUSVP_hLVUCA,Discovery Australia,industry_mining,mixed_or_other,30,industry_mining,27,30
+UCsoUgVvp5l_yCis1OFZIy_Q,Old Iron For Sale,aviation_cars,cars_vehicles,90,decades_nostalgia,3,30
+UCstrXRqOR2dotMpxE81i8Jw,Freaktography,ghost_towns_abandoned,abandoned_ghost,63,survival_stories,17,30
+UCsvOKiFRXrG1AvfSo2RUZKQ,Progress - Science Documentaries,science,mixed_or_other,32,space_science,21,19
+UCsvPM8cM2eQF_wI1_OKXZAQ,The Hidden Docs,disasters,mixed_or_other,23,disasters,17,30
+UCsvqVGtbbyHaMoevxPAq9Fg,Simplilearn,ai_tools_control,finance_ai,50,engineering_infrastructure,7,30
+UCsyVlR4mi8r5-hxl2p_UOSA,Boat watching in the Soo,great_lakes,great_lakes,77,engineering_infrastructure,50,30
+UCt1CZ_bayObTD9IWM_ERQ9w,Mysteries of History,maritime_ships,ancient_medieval_history,43,survival_stories,13,30
+UCt1vrY0TZonHR_tnvBvhUFg,USA In A Map,places_geography,mixed_or_other,0,sleep_history,0,30
+UCtBaqOddsb34a4oUt6yl19g,Globe Cover,cities_architecture,mixed_or_other,3,military_war,3,30
+UCtFNKt_IKBpalOWXuIreW7Q,Exploring Abandoned Mines,industry_mining,industry_mining,77,us_states_places,7,30
+UCtJfsUa_J6DMp-p2eS7hp5w,peahix,old_trades_machines,mixed_or_other,10,finance_ai,3,30
+UCtKLvGbzqAluwUW3Ez_zeQA,Boring History Secrets ,old_trades_machines,ancient_medieval_history,53,survival_stories,47,30
+UCtN8xmc8W3QCkBnjQLPPLkA,Herb-O-Matic,aviation_cars,mixed_or_other,23,abandoned_ghost,17,30
+UCtbtRLZPvMhv37XFEliP1Ng,Mystery Archives,history_general,mixed_or_other,20,survival_stories,20,5
+UCtgfRkr-1Mfb4ROgZMzp0nA,Lockside Canada,roads_infrastructure,engineering_infrastructure,79,ships_maritime,21,28
+UCtrFDttZdb4QxBpQc3fi1Cg,Uncharted Mysteries,archaeology_mysteries,ancient_medieval_history,60,space_science,7,30
+UCtsyt1jFHIkn4ZTurU6sZeg,Life Reclaims,ghost_towns_abandoned,mixed_or_other,35,abandoned_ghost,35,26
+UCu4XcDBdnZkV6-5z2f16M0g,Real Stories,industry_mining,mixed_or_other,7,military_war,7,28
+UCu7oxHVBemRuErORN6P1R6w,Inside Archaeology,archaeology_mysteries,ancient_medieval_history,83,brands_business,3,30
+UCu81UyZ_IVR6Mkf83uboMEA,How the Land Lies,commonwealth_history,mixed_or_other,0,sleep_history,0,1
+UCuBPYGzpIc7kkydj__4Mxgw,COOPSCORNER,regional_us_history,mixed_or_other,10,finance_ai,10,30
+UCuCuEKq1xuRA0dFQj1qg9-Q,Knowledgia,regional_us_history,mixed_or_other,20,military_war,17,30
+UCuED0P77xeI1qxVRA7s1PAw,History Of City,ghost_towns_abandoned,us_states_places,75,abandoned_ghost,25,4
+UCuHD9xewJe3r9eGdjd5z5gw,Recollection Road,nostalgia,mixed_or_other,27,space_science,10,30
+UCuIgDElfIGCvSMJBm7KAusA,Sunset Paradise,nostalgia,mixed_or_other,0,sleep_history,0,30
+UCuJBQl-_LZcFepZ_SFyhXbA,Back to Yesterday,nostalgia,decades_nostalgia,43,brands_business,27,30
+UCuP4rAsGMM3_yOWlVXu_zFw,ARCHIVO INEXPLICABLE,railroads,mixed_or_other,30,engineering_infrastructure,20,10
+UCumcc6xzvvvtfqjorMnLIrQ,FossilPark,science,mixed_or_other,18,space_science,18,11
+UCun_IFCXlnkKcppURIMgSjw,Arthur West,weather_natural,mixed_or_other,20,us_states_places,20,30
+UCupP-eshlH7rLssXLqk_Fcw,Creator Search 2.0,ai_tools_control,mixed_or_other,27,great_lakes,0,30
+UCupqjeZNPaN61K8qgEFr1RQ,Titans of History,aviation_cars,mixed_or_other,17,survival_stories,8,24
+UCutyWKycadno0ffWyF3dZew,John's Money Adventures,finance_control,finance_ai,47,great_lakes,0,30
+UCuw0GgMlZlAsWvpI8PgCN8g,ENDEVR,places_geography,mixed_or_other,8,finance_ai,8,25
+UCvC_jB0Q_LD1-UIZeJFxiaA,The Great British Channel,railroads,mixed_or_other,17,military_war,10,30
+UCvD34fvRZ3QHWSkU1aUM99w,Get.factual,commonwealth_history,mixed_or_other,23,military_war,17,30
+UCvGiiF7ZvZAPPog9uwqlqtQ,Thalassa - France Télévisions,exploration_survival,mixed_or_other,13,ships_maritime,10,30
+UCvIqVAaqpx1Q_e9DzIxgk1A,CFproductions,weather_natural,disasters,80,us_states_places,23,30
+UCvJiYiBUbw4tmpRSZT2r1Hw,Science Channel,space,mixed_or_other,30,sleep_history,10,10
+UCvK4bOhULCpmLabd2pDMtnA,Yes Theory,places_geography,mixed_or_other,13,abandoned_ghost,10,30
+UCvLqn7gYmzsEOZ4LuV7GJ7A,The Flicker Palace,space,military_war,43,ships_maritime,10,30
+UCvOLfP16mTdJxxV5scnQ0ag,Mind The Map,cities_architecture,mixed_or_other,10,engineering_infrastructure,7,29
+UCvPXiKxH-eH9xq-80vpgmKQ,Epic History,maritime_ships,military_war,53,ships_maritime,7,30
+UCvX9elUhyssXelAMhFaqxSg,The Great Bet,business_history,brands_business,77,old_work_and_daily_life,8,13
+UCvk2YbOHOYmwySEBn8ryE_A,Empire Chronicles,history_general,ancient_medieval_history,79,brands_business,50,14
+UCvl5qAsaN6y5XKRcDk3cQYg,Ohio Uncovered,engineering,us_states_places,90,engineering_infrastructure,13,30
+UCvlnj_9lcLWTxaTd1yTCtnw,carchdeacon,industry_mining,industry_mining,50,us_states_places,50,2
+UCvmEISc6e4tLwn8TyS14ncw,Time Team Classics,cities_architecture,ancient_medieval_history,47,industry_mining,10,30
+UCvoz-O3WSS0J66MwNAoqWTg,Whyzzle,places_geography,mixed_or_other,25,abandoned_ghost,25,4
+UCvv0Zy25K_9wj_YyP4nDX3g,Dark Horizon ,disasters,disasters,83,us_states_places,37,30
+UCvwhSVQJzprZ6HUAp4BoSMw,Kosmo DOC [EN],space,space_science,70,disasters,4,23
+UCw3SYO_euO0TSPC_m_0Pzgw,Los Angeles Times,rivers_water,mixed_or_other,13,finance_ai,10,30
+UCw3TvW7aXfHZxwAuYm3UpQg,NUM,science,mixed_or_other,3,space_science,3,30
+UCwNgnSFf66JerNll4tCehIQ,Ohio Unfiltered,nostalgia,us_states_places,90,brands_business,23,30
+UCwO-UgquohXwoe7f0e6lMnw,Invicta,maritime_ships,military_war,50,ancient_medieval_history,47,30
+UCwPHBBwYyWpSlu971Z2xjVQ,WORLD FRAME 4K,disasters,mixed_or_other,30,engineering_infrastructure,17,30
+UCwQXg_sxz7ypU578TCEqGTQ,Empire Atlas,rivers_water,mixed_or_other,29,ancient_medieval_history,29,7
+UCwXxVBEi865odWQ84GV6chw,Unlearn Relearn,great_lakes,mixed_or_other,27,aviation,17,30
+UCwbLDWtOcv7JnTD4sZnXBFA,Old Photo History,cities_architecture,mixed_or_other,13,brands_business,13,30
+UCwc31__g8PVxDt8jaIFRelA,STAR BY STAR,regional_us_history,us_states_places,40,disasters,10,10
+UCwfseM20chBPvmUTL9cL99g,Time Machine,aviation_cars,mixed_or_other,23,ships_maritime,20,30
+UCwhGslE-pAh4fL8MLqbr5Aw,NationalFilmBoardFan,commonwealth_history,mixed_or_other,7,military_war,3,30
+UCwlmbtWW3cEKgrqG9jN8M-Q,Woodland Iron,industry_mining,industry_mining,71,old_work_and_daily_life,14,7
+UCwvka31QONMlK8EEPd3szQQ,JAK DOC,history_general,ancient_medieval_history,50,brands_business,38,8
+UCwyGWbEEoS1pShsGfA4SzPg,Offended Outcast,ghost_towns_abandoned,mixed_or_other,7,us_states_places,7,30
+UCx-X_hRsHTe5eDr7tarpWjg,speichlou,great_lakes,mixed_or_other,10,disasters,10,30
+UCx1O5Jo-C7pu6zivMnghZqQ,Floopfisht,history_general,mixed_or_other,30,disasters,10,30
+UCx88hWQrq8fWZnpsiZZBqnA,Our History,commonwealth_history,military_war,47,disasters,10,30
+UCxAt0KkZZUxgG3yxl-WDM2A,Secret Origins,history_general,ancient_medieval_history,43,survival_stories,13,30
+UCxJjh4fiyZuswyoTM5J3vcA,History Hub,history_general,mixed_or_other,33,brands_business,20,15
+UCxMdBK_huxhqfBx4CQtQ-PQ,Engine Legends,business_history,cars_vehicles,47,brands_business,40,30
+UCxQlOSgukkkogBil3eLAk9A,TPL Media,places_geography,mixed_or_other,13,brands_business,7,30
+UCxUQNFUQoNalvql2X_1HW4A,Origo History,cities_architecture,ancient_medieval_history,50,brands_business,12,8
+UCxX63aPJ8PlTMWutcjguksw,Learn Something New,industry_mining,mixed_or_other,7,brands_business,7,30
+UCxY5uNsAoh7zSRlL5ZXdnOQ,In Bad Company,great_lakes,mixed_or_other,13,ships_maritime,7,15
+UCx_fLcXeordgo95ba-_WVcQ,Rediscover2theworld,commonwealth_history,mixed_or_other,10,us_states_places,7,30
+UCxy-pioJGUMSRB_Oc8Xy2kg,Ink History Explained,industry_mining,mixed_or_other,30,engineering_infrastructure,17,30
+UCxy2n0x1pLbtxJ_YA-5sbSA,Empire Files,old_trades_machines,brands_business,50,sleep_history,25,8
+UCy-hk7mi3aP8FGMOSaGfH_A,Unsolved Archives,great_lakes,mixed_or_other,36,great_lakes,27,11
+UCy3Hgwj12x3fDQUcutNm2DA,Sleepless Historian,sleep_history,ancient_medieval_history,67,sleep_history,40,30
+UCy3_a3doXyTwOoYrAXfbW6w,Drizzle Lane · Sleep Sounds & Stories,old_trades_machines,mixed_or_other,27,decades_nostalgia,23,30
+UCy6jjNXZbkUnfLMb5pZT_xg,Living in Honolulu Hawaii,places_geography,us_states_places,47,finance_ai,7,30
+UCyA2QG2Z1vTqExHXoo8UY6A,History of the Future,space,mixed_or_other,20,ancient_medieval_history,7,30
+UCyAifYIumNpXdKJM5O_olVA,Homemade Documentaries,space,mixed_or_other,14,space_science,14,29
+UCyCSbQ8ycQFpptUz5k6nltw,American Food History,food_medical_history,mixed_or_other,37,ships_maritime,33,30
+UCyMeMOtOMNI7vhyfNCECfAg,StickLens Documentaries,great_lakes,mixed_or_other,25,ships_maritime,20,20
+UCyONk_HMljra5sGXomUhf4g,Failed Megaprojects,engineering,mixed_or_other,33,aviation,33,3
+UCyPqaZQ7pVFpTYE3_Qqh1Bw,World Side,ghost_towns_abandoned,us_states_places,100,survival_stories,33,30
+UCyReaMN4YOBrvhiIeMBbKhw,Fulvetta,places_geography,finance_ai,50,great_lakes,0,2
+UCyX6ev3e3JFuZg1NEad8iPg,The Sterling Archive,history_general,mixed_or_other,10,great_lakes,0,10
+UCyipZE9KDDxjMis9vwzvH4g,Epoch History,commonwealth_history,mixed_or_other,17,military_war,10,30
+UCyjwQ6oz4cqqtEcWGboSU3g,Keith Rucker - VintageMachinery.org,old_trades_machines,mixed_or_other,37,railroads,33,30
+UCyv3IRVhRbMk3ABsjQrPycA,Crimson Foster,commonwealth_history,mixed_or_other,10,military_war,7,30
+UCyvdWMCAGV-tx4XsFdK9s-g,ForSomeReason,railroads,railroads,63,us_states_places,7,30
+UCyxGiMzZ7fDGdZBJgmOcDQw,SISTERS MAGIC AI ,maritime_ships,mixed_or_other,3,decades_nostalgia,3,30
+UCz1bHzkzPnr9Y2vR1JpULbw,Savant USA,rivers_water,us_states_places,83,abandoned_ghost,33,6
+UCz6f-BxqAq_Jt6cUnXFk99Q,Gatlin Allen,nostalgia,brands_business,43,industry_mining,7,30
+UCz8QaiQxApLq8sLNcszYyJw,Firstpost,ghost_towns_abandoned,mixed_or_other,17,true_crime,17,30
+UCz8XQYN-ujza1NQxJIisZug,CHALKLINE,industry_mining,mixed_or_other,23,industry_mining,23,13
+UCzCKlNPTSuXRJLphbllT-5Q,Documentary TV,disasters,mixed_or_other,11,engineering_infrastructure,4,27
+UCzCbc27dDRUJsBk49pGasWQ,What History Ate,food_medical_history,mixed_or_other,33,industry_mining,3,30
+UCzGRMACsgg3RR9d8jCwCX0Q,Jay Peck Guides & Lost Rivers Fishing,rivers_water,mixed_or_other,0,sleep_history,0,30
+UCzHN-FjWDMsgfGPvRq7oy-Q,FOX6 News Milwaukee,great_lakes,mixed_or_other,23,true_crime,10,30
+UCzIZ8HrzDgc-pNQDUG6avBA,IT'S HISTORY,regional_us_history,us_states_places,43,brands_business,17,30
+UCzLqOSZPtUKrmSEnlH4LAvw,Drishti IAS,places_geography,mixed_or_other,10,disasters,3,30
+UCzMO-XMJ371ZtN0_FnKMSiw,NIGHT SIGNAL STORIES,engineering,military_war,60,survival_stories,10,30
+UCzR-rom72PHN9Zg7RML9EbA,PBS Eons,science,mixed_or_other,13,engineering_infrastructure,3,30
+UCzXDiJRHKq3mVMObbx-2PVA,Operators Standing By,business_history,brands_business,100,ancient_medieval_history,29,7
+UCzc3f2GC5AOqZu9kNB6rcnw,Unusual Location,nostalgia,us_states_places,88,brands_business,12,8
+UCzfRvwjgp-c6pwSzYR24AQg,Beyond Atlanta,nostalgia,us_states_places,100,abandoned_ghost,19,16
+UCzirOgADPOz0eapgwBcX9Gw,Unsolved Mysteries - Full Episodes,true_crime_control,mixed_or_other,3,great_lakes,0,30
+UCziuI6GDnIEfatY0dnEjZEw,WonderScope,weather_natural,mixed_or_other,29,disasters,14,7
+UCzl8DP9QwFTh4Yx_y_DHZBg,Screen Door Summers,nostalgia,decades_nostalgia,80,brands_business,20,10
+UCzlc3X70N7mo2IRkT-mpB7g,Official Inquiry,maritime_ships,mixed_or_other,33,ships_maritime,25,12
+UCzpaT9LoY6f0bTQLo4H-grQ,Netafiles,space,space_science,100,great_lakes,0,1
+UCzu16ps1_TGWNYM0xupRlww,InvestWise,finance_control,finance_ai,100,great_lakes,0,2
+UCzunLtUt4ctd0jRqRLlqpkg,DPI_,railroads,railroads,50,cars_vehicles,46,28
+UCzy9V-Cgfpf5GDptJbTge_Q,Black Ink,true_crime_control,true_crime,70,great_lakes,0,30

@@ -1,5 +1,23 @@
 [
 {
+"id": "UC-2OQZM9mLm6e1-WmdVqyYg",
+"name": "Built Origins",
+"country": "United States",
+"about": "Every landmark has a story beneath its surface. Built Origins explores how the structures, systems, machines, materials, and people behind the built world made ",
+"titles": [
+"How One World Trade Center Was Built: Cranes, Concrete, and Steel",
+"How 11 Derricks Built the Empire State Building in 410 Days",
+"How the New York Subway Was Built: Drills, Mules, and Shields",
+"How Chicago Built the John Hancock Center",
+"Rockefeller Center: The Hidden 190-Ton Machine Under Radio City",
+"How the Golden Gate Bridge Was Built: Divers, Derricks and Spinning Wheels",
+"How Four Derricks Built the Sears Tower Without Climbing Cranes",
+"How the Space Needle Was Built With a Crane That Climbed Inside",
+"Chrysler Building: How a 20-Ton Derrick Lifted a 27-Ton Spire",
+"How Eight Australian Cranes Built the Original Twin Towers"
+]
+},
+{
 "id": "UC-7402Qp7T0-ykem9eGHQtg",
 "name": "WildPeak Stories",
 "country": "United States",
@@ -12,6 +30,24 @@
 "WILD VIRUNGA | Why a Lion Fears a Giant That Never Hunts | Wildlife Documentary",
 "Why a Leopard Should Fear a Baboon Protecting Its Young | Wildlife Documentary",
 "WILD AMBOSELI | Why a Lioness Backs Down from Baboons | Wildlife Documentary"
+]
+},
+{
+"id": "UC-92SEwqIUgvSdEor0TFSmg",
+"name": "Forgotten Ironhorse Chronicles",
+"country": "",
+"about": "Welcome to Forgotten Ironhorse Chronicles — exploring the forgotten giants of American railroad history.  Discover legendary steam locomotives, powerful diesel ",
+"titles": [
+"What Happened to the C&O's Alleghenies? The 60 Steam Giants Built to Haul America's Coal",
+"What Happened to the Virginian Railway's 2-10-10-2 Giants? The Locomotives Too Big to Ship Whole",
+"What Happened to Pennsylvania's Q2? The 26 Powerful Duplex Giants Replaced by Diesels",
+"What Happened to B&O's EM-1 Yellowstones? The 30 Wartime Giants That All Disappeared Copy Title",
+"What Happened to America's German ML4000 Diesels? The Hydraulic Giants Built in Munich",
+"What Happened to ALCO's DH643? The Three Diesel-Hydraulic Giants Southern Pacific Tried",
+"What Happened to EMD's DD35 Giants? The Double-Diesel Monsters of the 1960s Horsepower Race",
+"What Happened to EMD's Centennials? The 47 Twin-Engine Giants Built for Union Pacific",
+"What Happened to GE's U50C? The 40 Powerful Diesels That Couldn't Beat EMD's Giants",
+"What Happened to GE's U50? The 5,000-HP Double-Diesel Giant That Railroads Abandoned"
 ]
 },
 {
@@ -43,6 +79,24 @@
 ]
 },
 {
+"id": "UC-H9N2pnJ1ns7Ra85R86MOQ",
+"name": "California Off The Map",
+"country": "",
+"about": "",
+"titles": [
+"15 Things You Can't Do on Your Own Land in California",
+"12 Most HATED Towns in Northern California, Number 2 Will Genuinely Shock You",
+"Northern California's Most Redneck Towns (Yes, They Exist)",
+"The WORST Town in Every California County",
+"11 Infamous California Mob Houses That Are Still Standing Today",
+"12 Hole-in-the-Wall California Burger Joints That Beat Every Chain",
+"No One Wants to Live in These 12 California Towns Anymore",
+"The WORST Town in Every Northern California County",
+"12 California Restaurant Chains That Disappeared (You Forgot #7 Existed)",
+"Central Valley's Most Redneck Towns (Yes, They Exist)"
+]
+},
+{
 "id": "UC-L0JrlQH1a5dKoz7cbFv7Q",
 "name": "MOONLIT FATHOMS",
 "country": "Australia",
@@ -54,6 +108,24 @@
 "Why Did the El Faro ship Sail Directly Into a Hurricane?",
 "what divers really found | history.",
 "The Secret Breakdown of the Titanic’s Wreck"
+]
+},
+{
+"id": "UC-PKuRw7roRyGhSbYiQi2gg",
+"name": "Forestry Giants",
+"country": "India",
+"about": "Forestry Giants is a dedicated YouTube channel exploring the most powerful, reliable, and legendary logging and forestry machines ever built. From vintage skidd",
+"titles": [
+"10 Biggest Firewood Processors Ever Built",
+"10 Biggest Forestry Mulchers Ever Built",
+"10 Most Brutal Firewood Processors Ever Made",
+"10 Most Reliable Stihl Chainsaws Ever Made",
+"10 Most Brutal Tree Spades Ever Made",
+"10 Forgotten Wood Chippers That Were Brilliant",
+"10 BIGGEST Log Skidders of All Time",
+"10 Biggest Chainsaws Still Made Today",
+"10 Wood Chippers With Insane Crushing Power",
+"10 Monster Wood Chippers That Can Swallow Entire Trees"
 ]
 },
 {
@@ -75,6 +147,24 @@
 ]
 },
 {
+"id": "UC-S0RKMxXmo6DnQcBBmz1sw",
+"name": "Forever Love Memories",
+"country": "United States",
+"about": "❤️ Welcome to 80s 90s Love Songs! 🎶  Step back in time and relive the golden era of romantic music with timeless love songs from the 1980s and 1990s. Let the un",
+"titles": [
+"80s Love Songs Playlist 🎵 | Soft Rock Ballads & Feel Good Nostalgic Love Songs",
+"80s Love Songs Playlist ☕ | Soft Rock Ballads & Classic Love Songs Mix",
+"80s 90s Love Songs 📼 | The Soundtrack of Love &Timeless Soft Rock | Cassette of Memories| Vol. 19",
+"90s Love Songs Playlist 💿 Soft Rock Ballads & Nostalgic Love Songs",
+"80s 90s Love Songs 🎄 | Christmas Romance & Soft Rock Ballads | Timeless Love Memories 🎶",
+"80s 90s Love Songs 🎶 | Best Oldies Music | Timeless Classics & Nostalgic Hits",
+"80s Love Songs 🎵 | Soft Rock Ballads & Feel Good Nostalgic Love Songs",
+"80s Love Songs Playlist 🤍 | I Still Remember Her Grace | Soft Rock & AOR Ballads",
+"80s 90s Love Songs 📼 | Soft Rock Ballads & Classic Love Songs | Forever Love Memories 🎶",
+"80s 90s Love Songs 📼 | Heartwarming Classics & Relaxing Rock Ballads | Forever Love Memories 🎶"
+]
+},
+{
 "id": "UC-dok9dN2ZfNJoy4LT6WqSw",
 "name": "They Already Knew",
 "country": "United States",
@@ -93,6 +183,20 @@
 ]
 },
 {
+"id": "UC-enMo7RL0zb4WSSQtgn-vQ",
+"name": "The Grim Record",
+"country": "Brazil",
+"about": "The parts of history that rarely make the textbooks: the traps, punishments, prisons and cruelties people invented when they had power over someone else, and th",
+"titles": [
+"The Deadliest Job in World War II",
+"The Most Feared Seat in a WW2 Bomber",
+"The Most Feared Seat in a Sherman Tank",
+"The Most Feared Job in the Vietnam War",
+"The Deadliest Place at Pearl Harbor",
+"The Doctor Who Lobotomized Thousands"
+]
+},
+{
 "id": "UC-erDKewTkshB4XouT2qrqQ",
 "name": "IndustrialX",
 "country": "",
@@ -108,6 +212,54 @@
 "How Old Freightliner Trucks Are Recycled Into Brand-New Steel Cooking Stoves",
 "How Old Volkswagen Cars Are Recycled Into Brand-New Metal Kitchen Utensils",
 "How Old Ford SUVs Are Recycled Into Brand-New Steel Pipe"
+]
+},
+{
+"id": "UC-f6wEgmFb8gVqLy4sFVsCA",
+"name": "Once a Giant",
+"country": "Pakistan",
+"about": "Once a Giant tells the true stories of the brands you grew up with — how they rose to the top of the world, and how they vanished.  Every week, a new documentar",
+"titles": [
+"The Rise and Fall of Red Lobster: $20 Shrimp Sank 700 Restaurants",
+"The Rise and Fall of Wilko: 400 Stores, Gone in 59 Days",
+"The Rise and Fall of Nortel: Worth C$398 Billion, Bankrupt in 9 Years",
+"The Rise and Fall of Toys\"R\"Us: Buried Under $5 Billion of Debt",
+"The Rise and Fall of Comet: 236 Stores, Gone in 47 Days",
+"The Rise and Fall of Mothercare: 79 Stores, Gone in 69 Days",
+"The Rise and Fall of Compaq: The World's Biggest PC Maker, Gone in 2 Years",
+"The Rise and Fall of Lehman Brothers: $639 Billion, Bankrupt in a Weekend",
+"The Rise and Fall of HMV: Bankrupt Twice, Still Trading",
+"The Rise and Fall of Borders: 1,249 Stores, Gone in 214 Days"
+]
+},
+{
+"id": "UC-nLkFw51KLgvq5_8AjoijQ",
+"name": "The Theater of Machines",
+"country": "Poland",
+"about": "How the machines that built the modern world actually worked.  Behind the world we live in stand machines that someone once had to invent: an engine that kept t",
+"titles": [
+"How the First Steam Engine Worked | Newcomen Engine Animation",
+"How James Watt's Steam Engine Worked | Watt Steam Engine Animation",
+"How Stephenson's Rocket Worked | Rainhill Trials Animation",
+"How Naval Cannons Worked | HMS Victory's 32-Pounder at Trafalgar"
+]
+},
+{
+"id": "UC-pEU9jgYXwic0fA1Q6U0GQ",
+"name": "America Back Then",
+"country": "United States",
+"about": "How did Americans keep food cold before refrigerators, cross the country before highways, or grow old before Social Security? America Back Then explores the eve",
+"titles": [
+"Jesus' Most Powerful Teaching: The Sermon on the Mount Explained | Life-Changing Biblical Truths",
+"The Thermostat Was a Person: Winter in a Coal-Heated House",
+"The Poor Farm, the Pension and Ida May Fuller's First Check",
+"Saturday Night Baths and the Long Fight for Clean Water",
+"The Last Saturday Trip: Sears, Southdale and the Empty Mall",
+"Paid at the Wharf: How Tariffs Ran America for 124 Years",
+"Why Did Old American Homes Have Milk Doors, Coal Chutes and Razor Slots?",
+"Bedrooms on the Roof: Summers Without Air Conditioning",
+"62 Days in the Mud: The 1919 Army Convoy and the Road It Built",
+"The Day America Lived Through Noon Twice"
 ]
 },
 {
@@ -135,6 +287,21 @@
 "50 Things We Loved About 1970s Shopping That Are Gone Forever!",
 "30 Toys From the 1950s We All Begged Our Parents For",
 "100 Things Every 1960s Small Town Had That Are Gone Forever"
+]
+},
+{
+"id": "UC0AuGrnQHvheRFWhpR4Gjwg",
+"name": "Jess the Planner",
+"country": "United States",
+"about": "Where cities, culture, and everyday life come together. 🌆✨  I’m Jessica, a former city planner turned economic development strategist. Through current events, c",
+"titles": [
+"Deep Clean & Declutter With Me | My Entrepreneur Reset Routine",
+"Luxury Meets Culture: 5 Soulful Island Destinations You Need to Visit",
+"Kennedy Center Closure: What Happens to DC's Economy?",
+"Ep.1: Jet-Set Skincare Essentials | Your Travel Glow-Up Begins Here | Oily Sensitive Acne-Prone Skin",
+"7 Mindset Shifts That Changed How I Approach Entrepreneurship",
+"DC Coffee Shop Workday + City Vlog | Productive Day",
+"I Tried Time Blocking My Day as a Solopreneur | Productivity Inspiration"
 ]
 },
 {
@@ -244,6 +411,24 @@
 ]
 },
 {
+"id": "UC0brGo4yZaoHThOdJeLqv-Q",
+"name": "Rebecca Celaya",
+"country": "",
+"about": "",
+"titles": [
+"China Brought Back Moon Rocks From the Far Side — What Scientists Found Is Incredible",
+"7 Terrifying Archaeological Discoveries Hidden Behind Ancient Walls That Shocked the World",
+"Archaeologists Found Evidence That Changes Death Valley’s History",
+"Scientists Used AI to Scan Beneath Jerusalem’s Temple Mount — What They Found Was Unexpected",
+"24,000-Year-Old Discovery in the Yukon Changes What We Know About the First Americans",
+"Earth Built a Nuclear Reactor 2 Billion Years Ago",
+"I Found a Lost Mining Town Where Butch Cassidy May Have Hidden",
+"The Mummy of Ramesses III Revealed How He Was Murdered 3,000 Years Ago",
+"Saudi Arabia's Lost Ancient City and 17,000 Tombs: The Mystery of Khaybar",
+"15,000-Year-Old Texas Discovery Could Rewrite the Story of America's First People"
+]
+},
+{
 "id": "UC0bx6g2YLAiX3BfPkBCpE0w",
 "name": "All Out Engineering",
 "country": "",
@@ -259,6 +444,24 @@
 "The Forgotten Plane That Shot Down 105 German Fighters",
 "4 Warships That Built (and Saved) the British Empire",
 "2+ Hours Of Insane Mega Machines That Don't Look Real"
+]
+},
+{
+"id": "UC0eaZREbiTA732W1xDUJuNw",
+"name": "Industry Dig",
+"country": "Pakistan",
+"about": "Every brand you know started as something small, a garage, a kitchen table, a crazy idea nobody believed in.  Industry Dig uncovers the full stories behind the ",
+"titles": [
+"The ENTIRE History of Coca Cola in 23 Minutes",
+"The ENTIRE  of Costco in 24 Minutes",
+"The ENTIRE History of Amazon in 24 Minutes",
+"How a 17-Year-Old Turned $1,000 Into Subway",
+"The ENTIRE History of Target in 25 Minutes",
+"Walmart Was Never About Stores. It Was About Pennies.",
+"How a Tiny Loom Company Beat Detroit at Its Own Game",
+"How a Hot-Water Bottle Built Honda",
+"3 Engineers, 1 Denny's Booth: How Nvidia Took Over AI",
+"How Porsche Survived War, Prison and Volkswagen | The ENTIRE History"
 ]
 },
 {
@@ -280,6 +483,42 @@
 ]
 },
 {
+"id": "UC0gqhVxK2Y_Yu_JtI5wehZw",
+"name": "Past Time Travels",
+"country": "United States",
+"about": "Welcome to Past Time Travels, a journey into the places, people, inventions, and everyday experiences that shaped earlier generations. We explore forgotten mome",
+"titles": [
+"Why America’s Largest Rail Yard Was Built in Nebraska",
+"How Did Railroad Crews Start a Steam Locomotive From Cold?",
+"How Caboose Crews Survived Winter Blizzards With Only a Stove and Basic Supplies",
+"How Railroad Crews Survived Brutal Winter Cold Inside Old Steam Locomotives",
+"Inside a Railroad Bunk Car: How Work Crews Ate, Slept and Stayed Warm",
+"How Snowbound Train Crews Survived for Days Trapped in a Blizzard",
+"Inside a 1940s Railroad Signal Tower: How One Operator Controlled Dozens of Trains",
+"Inside an American Railroad Water Tower: How Steam Engines Were Filled Before Every Journey",
+"How Railroad Workers Kept Steam Locomotives Running Through Brutal Winter Storms",
+"How Railroad Workers Survived 100-Degree Heat Inside Steam Locomotive Cabs"
+]
+},
+{
+"id": "UC0iHhki_s-sNfcH2v1IcPCg",
+"name": "Blueprint Error",
+"country": "United States",
+"about": "Ancient Problems. Modern Solutions.  Welcome to Blueprint Error. We explore human evolution, anthropology, and the hilarious, bizarre, and fascinating ways our ",
+"titles": [
+"How Did Humans Discover Aluminum?",
+"What Did Ancient Humans Do For Pleasure?",
+"Titanium Was Discovered in 1791. Why Couldn't Anyone Make It?",
+"How Did Humans Invent Radio?",
+"How Did Humans Invent 3D Printing?",
+"How Did Humans Invent Video Games?",
+"How Did Humans Build the First Robot?",
+"How Did Humans Invent Airplanes?",
+"How Did Humans Invent Cameras?",
+"How Did Humans Invent Elevators?"
+]
+},
+{
 "id": "UC0rGE4kiKfQfOj_F7cUeCLg",
 "name": "Histly",
 "country": "",
@@ -289,6 +528,39 @@
 "The ENTIRE Pacific War Explained | From Pearl Harbor to Surrender",
 "The ENTIRE American Civil War Explained | From Fort Sumter to Appomattox",
 "The ENTIRE American Revolution Explained | From the Tea Party to Yorktown"
+]
+},
+{
+"id": "UC0rksW8owV3dhku5ZqYe9lg",
+"name": "TOEFL iBT MasterPrep",
+"country": "Canada",
+"about": "Welcome to TOEFL iBT Mastery — your #1 destination to crack the TOEFL iBT exam and score 100+ on your first attempt. Whether you're applying to top US, Canadian",
+"titles": [
+"TOEFL 2026: 7-Day Study Plan (New Format)",
+"TOEFL 2026: Everything That Changed (New Tasks + 1–6 Score Scale)",
+"TOEFL Listen and Repeat Practice Test 2026 (28 Sentences)",
+"TOEFL Reading Practice Test 2026 (New Format) with Answer...",
+"TOEFL Writing Practice Test 2026: Campus Life Tasks (#67)",
+"TOEFL Writing Practice Test 2026: Campus Life Tasks (#64)",
+"TOEFL Reading Practice Test 2026: Climate Reading Mix (#110)",
+"TOEFL Reading Practice Test 2026: Cities Mind Brain (#109)",
+"TOEFL Reading Practice Test 2026: Urban Planning (#107)",
+"TOEFL Writing Practice Test 2026: Campus Life Tasks (#60)"
+]
+},
+{
+"id": "UC0uQTWWjkQ7Y7hBKdtMegMQ",
+"name": "Rust & Revive ",
+"country": "",
+"about": "",
+"titles": [
+"This is Not a Restoration It's Rejuvenation ",
+"I Restored This 100-Year-Old Rusty Machine! Incredible Rust Removal and Restoration ",
+"I Restarted This world's Smallest Working Stove ",
+"Nobody Could Identify This Rusty Mystery Tool... Until Now Restoration Work ",
+"ASMR- Extremely Rusty and Destroyed Guillotine Restoration #restoration ",
+"Can I Make This Rusty Guillotine Cut Again Restoration Work ",
+"World Sharpest Gigantic Knife Restoration Work "
 ]
 },
 {
@@ -310,6 +582,52 @@
 ]
 },
 {
+"id": "UC16LH3PTQ-nf56rjw4d-Rbw",
+"name": "DOMOOORE",
+"country": "United States",
+"about": "At least 1% better than yesterday.",
+"titles": [
+"I Finally Made $10,000 in One Month of Trading",
+"The Worst Trading Month of My Life",
+"I Made $17,500 in ONE Trade... Then My Life Fell Apart",
+"Every Trader’s Worst Nightmare",
+"I Lost 5 LIVE Accounts in 48 Hours",
+"I Made $7,500… Then Blew All My Trading Accounts",
+"I RISKED EVERYTHING ON MY BIRTHDAY",
+"The Worst Trading Week of My Life",
+"10 Things Trading Taught Me The Hard Way",
+"My Biggest Trading Month Ever"
+]
+},
+{
+"id": "UC19dYPicG2q_N3P_nU2IWEQ",
+"name": "Michigistory",
+"country": "",
+"about": "Welcome to Michigistory, a poorly named but well-produced podcast where we keep you from falling asleep while telling the true stories of some of Michigan's mos",
+"titles": [
+"Michigistory: The Full Story of The Edmund Fitzgerald",
+"The Ancient \"Old Copper Complex\""
+]
+},
+{
+"id": "UC1C9z_VtpPEab-D3z57F1JQ",
+"name": "Once Upon an American Year",
+"country": "Netherlands",
+"about": "American history, one year at a time. Watch original archival footage in year-by-year documentaries, vintage American TV commercials, and specials on shopping m",
+"titles": [
+"Vintage American TV Commercials | 1970s–1980s Ads & PSAs (Part 1)",
+"1956 in America | Eisenhower, the Cold War & Everyday Life",
+"1960 in America | Kennedy, Civil Rights & the Space Age",
+"Vintage American TV Commercials | 1950s–1970s (Part 13)",
+"Films They Showed Us in School | Rules, Quiet & Cheating (Episode 2)",
+"The Future We Were Promised | Cars, Satellites & Telephones (Episode 2)",
+"Vintage American TV Commercials | Sunbeam, Xerox & Betty Furness (Part 15)",
+"Vintage American TV Commercials | Remington, Ford & Coca-Cola (Part 16)",
+"Vintage American TV Commercials | Alka-Seltzer, Ford & Folgers (Part 19)",
+"Vintage American TV Commercials | 1950s–1970s (Part 13)"
+]
+},
+{
 "id": "UC1FacRSjmTY4dg1WqVUmBZQ",
 "name": "holofractal",
 "country": "",
@@ -325,6 +643,24 @@
 "The Law of One Physics: Ra, the Eye of Horus, and the Holographic Universe",
 "Is Earth Growing? A Thought Experiment",
 "Is The Sun a Black Hole?"
+]
+},
+{
+"id": "UC1LRchQfW_FqTKJ9sqkdazg",
+"name": "Pixel Guy",
+"country": "United States",
+"about": "",
+"titles": [
+"How Stolen Pond Ice Built Modern Cities—And Tore a Hole in the Sky: The History of Refrigeration",
+"Why Roman Concrete Lasts 2,000 Years While Modern Concrete Crumbles: The History of Concrete",
+"How a Cloth Merchant's Secret Lens Revealed an Invisible Universe: The History of the Microscope",
+"How Eavesdropping on Sputnik Created GPS (And Why It Stayed Classified)",
+"How a Hand-Cranked Oak Barrel Conquered the Abyss: The History of the Submarine",
+"How Wet Fishing Nets, Corpse Shrouds, and Paper Wasps Built Civilization: The History of Paper",
+"How Slicing One Rope Flipped Cities Upside Down: The History of the Elevator",
+"How \"Useless\" Sparks Saved the Titanic—And Unlocked Wi-Fi: The History of Radio",
+"How Exploding Billiard Balls Wrapped the Planet: The History of Plastic",
+"How Blowing Cold Air Into Molten Iron Built the Modern World: The History of Steel"
 ]
 },
 {
@@ -416,6 +752,24 @@
 ]
 },
 {
+"id": "UC1_cjSYJron-jIEDdOL3Wdg",
+"name": "Shadows of Old America",
+"country": "United States",
+"about": "Welcome to Shadows of Old America — where forgotten history comes back to life.  Explore the untold stories of 1920s and 1930s America, from the Great Depressio",
+"titles": [
+"Why American Kitchens Went Open Concept: The Servants We Forgot",
+"Why Every American House Built Before 1900 Was 10 Feet Tall",
+"How Americans Slept 100 Years Ago: Bedtime in 1926",
+"America Had No Official Time Zones Until 1883 — How Anyone Kept Time",
+"Christmas in 1926 America: How Ordinary Families Survived the Holidays",
+"How Ordinary Americans Cooked Sunday Dinner in 1926",
+"A Day in 1930 America: The Morning the Banks Locked Their Doors",
+"How Ordinary Families Survived a 102°F Heatwave 100 Years Ago",
+"The Brutal Saturday Night Ritual of 1926 Working Families",
+"Buying Shoes in 1926 America: What Footwear Was Like 100 Years Ago"
+]
+},
+{
 "id": "UC1erom3S2iyW_419djsGw4w",
 "name": "cvsrrailfan",
 "country": "",
@@ -431,6 +785,77 @@
 "By Dawn's Early Light: The White House Nuked!",
 "General Norman Schwazkopf On Saddam Hussein",
 "Unita: Through The Veils"
+]
+},
+{
+"id": "UC1g-HxiolTNMrLkwAs69Dxw",
+"name": "Black Psychology",
+"country": "United States",
+"about": "#psychology #blackgenxwomen  I Talk About Memories of Black People from the 1970s and 80s. If you grew up in that era, this channel is for you.  Disclaimer: Thi",
+"titles": [
+"Why 55 Is The Most Important Age for Gen X Men",
+"Gen X Men Are Quitting Everywhere — Here's Why",
+"5 Things Gen X Men Stopped Doing After 55. Nobody Noticed.",
+"Gen X Men Are Getting Old: Here's What Nobody Tells You About It",
+"Gen X Men Stopped Trying: Everyone Expected ANGRY Men. The Data Found Something Else",
+"Realizing You Will D.i.e Changes Gen X Men — And Why It's the Best Thing Ever",
+"Harsh Realities of Being a 59-Year-Old Gen X Man",
+"Gen X Men Stopped Telling the Truth in Exit Interviews & HR Can't Figure Out Why They're Leaving",
+"Gen X Men Learned This the Hard Way: Keep These 6 Things Private",
+"Gen X Men Stopped Dating, Marrying, Trying — The Data Shocked Researchers"
+]
+},
+{
+"id": "UC1gTnyOkibzEoz4gfPcYIqg",
+"name": "Airport Terrace America",
+"country": "",
+"about": "Airport Terrace America explores the golden age of aviation and the forgotten airports of 1925–1970. Step inside vintage airports, Art Deco terminals, observati",
+"titles": [
+"From a Houseboat to Miami City Hall: The Pan Am Terminal at Dinner Key",
+"Floyd Bennett Field: The Rise and Fall of NYC's First Airport",
+"Why Newark Airport Moved Its Entire 1935 Terminal on Wheels",
+"How Tiny Gore Field in Montana Launched 8,000 WWII Warplanes",
+"How Memphis Airport Went From 6 Packages to 2 Million Every Night",
+"How 16 Planes Got Trapped Overnight at Chicago’s Meigs Field",
+"How Katrina Uncovered New Orleans Lakefront’s Hidden 1934 Terminal",
+"The Hidden 1940 Marine Air Terminal Still Standing at LaGuardia",
+"How Wichita’s Art Deco Terminal Became an Air Force Base and Museum"
+]
+},
+{
+"id": "UC1j-8Z0_rpDLkwzwf0-hb7g",
+"name": "Forgotten Turbine",
+"country": "United States",
+"about": "Welcome to Forgotten Turbine — uncovering the hidden secrets of aircraft engines.  Explore forgotten aircraft engine components, mysterious mechanical failures,",
+"titles": [
+"The Forgotten Master Rod That Powered WWII Aircraft — So Why Did It Disappear?",
+"Why WWII Aircraft Engines Needed TWO Spark Plugs Per Cylinder",
+"The Brilliant WWII Supercharger That Was Too Complicated to Survive the Jet Age",
+"America Built a Brilliant Aircraft Carburetor — So Why Did It Disappear?",
+"The Air-Turbine Starter Boeing Tried to Drop — Until the 777X Went Back",
+"What Happened to the B-17 Turbosupercharger? The Dental-Alloy Wheel Still Flying",
+"The PW1100G Turbine Disk Flaw: How Microscopic Dust Grounded Hundreds of Jets",
+"The Rise and Fall of Curtiss Electric: The Hub Airlines Ripped Off Their Wings",
+"What Happened to Wright's Dynamic Damper? The Loose Crankshaft Weight Still Flying",
+"This Tiny Metal Ring Made 1930s Fighters Faster — Without More Horsepower"
+]
+},
+{
+"id": "UC1nQzjKp6qVhb58dNyU3q0A",
+"name": "Young Black Farmer Stories",
+"country": "United States",
+"about": "🌾 Welcome to Young Black Farmer Stories — a channel dedicated to powerful fictional stories about young Black farmers, rural life, perseverance, hard work, hidd",
+"titles": [
+"His Brothers Took 160 Acres—Then a Young Black Farmhand Made the 20 “Worthless” Acres Pay",
+"A Black Farmhand Bought a $9,200 Farm—Then a Dealer Wanted What Was Inside the Locked Barn",
+"THEY SOLD A “HAUNTED” FARM BARN FOR $900—THEN A BLACK BOY FOUND WHAT WAS HIDDEN ABOVE THE BEAMS",
+"A Farm's Irrigation Failed in a Heat Wave—Then a Black Farmhand Bought 18 Scrap Motors",
+"His Brothers Sold Grandpa's Old Farm Workshop—Then a Collector Recognized the Machine Inside",
+"His Father Sold Him a Calving Barn for $10—Then a Blizzard Threatened 12 Newborn Calves",
+"They Were About to Demolish an Old Apple Packing House—Then 9 Orchards Needed It",
+"A Rancher Signed Off on 200 Calves—Then His Youngest Hand Refused to Mark 14 Lost",
+"A Cattle Buyer Dismissed 12 Calves—Then a Young Farmer Organized 58 Across 5 Farms",
+"A Rancher Sold 48 Cattle Panels for $420—Then Needed 126 Calves Loaded by Friday"
 ]
 },
 {
@@ -629,6 +1054,42 @@
 ]
 },
 {
+"id": "UC2cBdL9BEIbRfhTV9mhzfTw",
+"name": "Cents on the Dollar",
+"country": "",
+"about": "In 1963, Studebaker closed its plant in South Bend, Indiana. Thousands of workers had spent decades earning a pension they were told would last the rest of thei",
+"titles": [
+"The $1.1 Billion Deal for Roadway and the 30,000 Truckers Who Lost Their Jobs",
+"International Harvester: The Health Care Promise Navistar Cut and the 30-Year Fight That Followed",
+"If You Worked at Allis-Chalmers, This Is What Happened to Your Pension and Health Care",
+"Who Got Paid When Hostess Shut Down? 18,500 Jobs Lost, Over $800 Million in Sales",
+"Pillowtex's Pension Plans Held 59 Cents on the Dollar Then 7,650 Jobs Ended on July 30, 2003",
+"Why Lincoln Savings Was One of the Worst Bank Deals in America!",
+"A&P Went Bankrupt Twice in Five Years. What Happened to the 21,000 People in Its Pension Plans",
+"The Airline That Ruled America's Skies Ran Out of Cash in 5 Days. Where Did the Money Go?",
+"24 Things an American Worker Could Count On in 1965 And How Many Are Left Today",
+"25 American Companies That Promised a Pension for Life And What Their Workers Actually Got"
+]
+},
+{
+"id": "UC2iFf2sKOAivvcFFyCWlY_w",
+"name": "Odd Atlas Files",
+"country": "United States",
+"about": "Odd Atlas Files explores the strange geography of America — mysterious towns, forgotten places, odd state facts, local legends and unsolved cases, nostalgic loc",
+"titles": [
+"Michigan's Upper Peninsula Is More Dangerous Than You Think...",
+"Wisconsin Is Hiding Something More Dangerous Than You Think...",
+"Lake Superior Is WAY More Dangerous Than People Think...",
+"Duluth Is Hiding Something More Dangerous Than You Think",
+"Indiana Is Hiding Something More Dangerous Than You Think...",
+"Maine Is Hiding Something More Dangerous Than You Think",
+"What's Really Under Chicago Will Shock You",
+"Lake Erie Is Hiding Something More Dangerous Than You Think…",
+"What's Really Hiding In New Hampshire Will Shock You",
+"Lake Huron Is Hiding Something More Dangerous Than You Think"
+]
+},
+{
 "id": "UC2kbH0r94emIBtlji3YJ-SQ",
 "name": "History Of Britain",
 "country": "United Kingdom",
@@ -680,6 +1141,20 @@
 ]
 },
 {
+"id": "UC38StU0FyoHihoZFizDhNmQ",
+"name": "كواليس الثروة | Behind The Wealth",
+"country": "United Arab Emirates",
+"about": "# كواليس الثروة | Behind The Wealth  **وراء كل ثروة حكاية... ووراء كل إمبراطورية أسرار لا يعرفها الكثيرون.**  مرحباً بكم في **كواليس الثروة **، حيث تتقاطع حكايا",
+"titles": [
+"ترك المدرسة بسبب الفقر... فصنع المليارات من بيع الدونات | قصة دانكن Dunkin",
+"قصة صب واي (Subway) | من مطعم فاشل إلى إمبراطورية بمليارات الدولارات",
+"RyanAir - أكثر شركة طيران مكروهة في العالم",
+"قصة فيديكس (FedEx) | كيف راهن بآخر 5000 دولار من أموال شركته في لاس فيغاس.. فأنقذ إمبراطورية فيديكس!",
+"قصة رولكس (Rolex) | إمبراطورية الساعات الفاخرة وأكثر الأعمال سرَية في العالم",
+"قصة كروكس (Crocs) | كيف تحوّل الحذاء القبيح إلى إمبراطورية بمليارات الدولارات؟"
+]
+},
+{
 "id": "UC38kQlOJHBnKNg2PAlI0XbA",
 "name": "Postmortem Lab",
 "country": "United States",
@@ -695,6 +1170,19 @@
 "How a Fire Spread to 7 Towers and Killed 168 in Hong Kong (Wang Fuk Court Fire)",
 "Why The Mexican Navy Ship Smashed Into The Brooklyn Bridge: What Really Happened (Cuauhtémoc)",
 "The Deadliest Hijacking Before 9/11: Ethiopian Airlines Flight 961"
+]
+},
+{
+"id": "UC39LTOI-K1aEpX-ZRWtwzlA",
+"name": "Oregon Postcards",
+"country": "United States",
+"about": "Welcome to Oregon Postcards, your friendly guide to the most peaceful, beautiful, and surprisingly affordable places to live and retire in Oregon.  Every week w",
+"titles": [
+"12 Oregon Restaurant Chains That Disappeared (You Forgot #7 Existed)",
+"12 Oregon Towns Growing WAY TOO FAST   What Went WRONG",
+"10 Legendary Small Town Oregon Eateries Worth Driving Hours For",
+"12 Small Town Oregon Seafood Shacks Locals Drive 3 Hours For",
+"These are 13 Things You Can't Do on Your Own Land in Oregon"
 ]
 },
 {
@@ -728,6 +1216,24 @@
 ]
 },
 {
+"id": "UC3H0dJ8cYesockhkQqHIgHg",
+"name": "A DIME HISTORY",
+"country": "New Zealand",
+"about": "Every Story Has a Surprise! 🔍  Welcome to A DIME HISTORY — your gateway to the fascinating history behind everything!  Ever wondered how cars, machines, technol",
+"titles": [
+"The Full History of Ford How One Man Put the World on Wheels",
+"The Full History of Harley-Davidson | How Two Friends Built a Motorcycle Empire",
+"The Full History of the Train | The Invention That Connected Nations",
+"The History of Photography: When Humans First Captured Time",
+"The Full History of The Ship - How Boats Connected Civilizations Across Oceans",
+"The Full History of The Toilet - The Invention That Transformed Human Civilization",
+"The Full History of The Excavator - From Steam Shovels to Giant Earth-Moving Machines",
+"The Full History of Nike: From Running Shoes to a Global Empire",
+"The History of Money: How Humans Invented Something Worthless",
+"The History of Prisons: How Punishment Changed Through Time"
+]
+},
+{
 "id": "UC3H5Sva35QJEZB9-k0fcmvg",
 "name": "History In Bones",
 "country": "Slovakia",
@@ -743,6 +1249,24 @@
 "How People Actually Survived the Night Before Electricity",
 "Why Medieval Blacksmiths Barely Touched Swords",
 "Ancient Olympic Athletes Trained Naked, Oily… and Won a Plant"
+]
+},
+{
+"id": "UC3I3Cc2x4fKta3MlVTacixg",
+"name": "Canada Recharted",
+"country": "",
+"about": "Discover the Canada you never knew!  Welcome to Canada Recharted, where we uncover the extraordinary geography, hidden history, and surprising facts behind one ",
+"titles": [
+"Why Edmonton Is the Opposite of Every Canadian City",
+"Why Calgary Is Canada’s Odd One Out",
+"Why Victoria Is Canada’s Odd One Out",
+"Why Ottawa Is Canada’s Odd One Out",
+"Montreal, Eh? Canada’s Most Un-Canadian City?",
+"Why Vancouver Is Canada’s Odd One Out",
+"Think You Know Winnipeg, Eh? 20 Surprising Geography Facts",
+"The Unbelievable Geography of Canada",
+"Retired, Eh? 20 Small Canadian Towns You’ll Wish You’d Seen Sooner",
+"20 Crazy Geography Facts About New Brunswick, Canada"
 ]
 },
 {
@@ -863,6 +1387,23 @@
 ]
 },
 {
+"id": "UC3naKByKZN_JzgqUndRlBjw",
+"name": "Once We Flew",
+"country": "United States",
+"about": "Every flight has a story, and behind every journey are the people who made it possible.  On this channel we explore all kinds of aircraft. Whether you're an avi",
+"titles": [
+"20 Rules 1960s Airline Pilots Followed That Would Be ILLEGAL Today",
+"20 Things Airline Pilots Did in the Cockpit in the 1980s That Would NEVER Happen Today",
+"20 Things Stewardesses Did in the 1970s That Would Shock Passengers Today",
+"The World’S Largest Electric Plane Just Flew — And Its First Flight Cost Only $5",
+"The Airbus A380 Has A Hidden Deck Most Passengers Never See",
+"25 Things Every 1970s Flight Had That Are Gone Today",
+"25 Things Every 1970s Airport Had That Completely Disappeared",
+"20 Things Airlines Gave You For Free In The 1960S",
+"20 Things Airline Pilots Did in the 1970s That Would Be UNTHINKABLE Today"
+]
+},
+{
 "id": "UC3npkF5aS-x-Y-Zpami6lnw",
 "name": "Grandpa’s Machines",
 "country": "United States",
@@ -951,6 +1492,24 @@
 ]
 },
 {
+"id": "UC47fEf3I6ks5NVeI26ysQGw",
+"name": "Old Ways Survival",
+"country": "",
+"about": "How did people survive brutal winters, long blackouts and hard times before the power grid existed? Old Ways Survival brings back the forgotten skills of pionee",
+"titles": [
+"How Pioneers Survived -35°F Prairie Winters in a House Made of Dirt",
+"How Mountain Men Survived -40°F Winters Alone With No Cabin",
+"How Vikings Survived -30°C Winters Living With Their Animals (-22°F)",
+"How Old-Timers Survived -20°F Winters Without Electricity (9 Tricks That Still Work)",
+"12 Appalachian Tricks Old-Timers Used to Survive -10°F Nights With No Heat",
+"The 1930s Survival Kitchen: 15 Depression Meals That Fed a Family for Pennies",
+"How Medieval Peasants Survived -20°C Winters With No Chimney (Middle Ages Life)",
+"How Ice Age Humans Survived -40° Nights With Only Fire and Fur",
+"Surviving -50°C Arctic Nights With No Wood: How The Inuit Did It (-58°F)",
+"13 Foods to STOCKPILE That NEVER Expire (Old-Timers Knew This)"
+]
+},
+{
 "id": "UC48p_iKI7V3MBLZSVusR9Jw",
 "name": "Under Your Feet",
 "country": "Spain",
@@ -1023,6 +1582,24 @@
 ]
 },
 {
+"id": "UC4_71Fpwff5QjGP0LaX_04A",
+"name": "American Ironworks",
+"country": "United States",
+"about": "Welcome to American Ironworks — where horsepower meets history. We tell the stories of the machines that built a nation — from tractors that fed the world to lo",
+"titles": [
+"Why Railroads Leave Old Spikes Scattered Beside the Tracks",
+"Why Railroads Leave Piles of Old Ties Beside the Tracks for Years",
+"Why Railroads Leave Freight Cars Rusting on Empty Tracks for Years",
+"Why Railroads Leave Abandoned Tracks Rusting With Trees Growing Through Them",
+"Why Are Freight Cars Different Colors? (Brown vs Black vs Silver)",
+"Why Freight Trains Stop Right Across the Road and Just Sit There",
+"Why So Many Freight Cars Roll Past You Completely Empty",
+"Why Railroads Leave Broken Fences Standing Beside the Tracks for Decades",
+"Why Railroads Leave Empty Signal Towers Standing Beside the Tracks for Decades",
+"Why Big Boy 4014 Got Parts Regular Big Boys Didn't"
+]
+},
+{
 "id": "UC4dc2qq2fqUKUyTHKT3h82w",
 "name": "Tuck Mystery Sleep",
 "country": "",
@@ -1032,6 +1609,24 @@
 "Who Worked While Medieval Towns Slept? | Boring History for Sleep",
 "Why Medieval People Woke Up at 2 AM Every Night | Boring History for Sleep",
 "Out After Dark Was a Crime in Medieval Towns | Boring History for Sleep"
+]
+},
+{
+"id": "UC4jCYfXQ7Hsf03D-PwdXX5Q",
+"name": "Faded Postcard America",
+"country": "",
+"about": "An old postcard shows the view someone wanted to send home: a busy main street, a grand hotel, a stretch of open country.  Faded Postcard America is about the t",
+"titles": [
+"The Rise and Fall of Gatlinburg, the Town the Park Built",
+"Route 66: The Rise and Fall of the Mother Road",
+"The Rise and Fall of the Tommy Bartlett Show, Wisconsin Dells",
+"Buffalo: The City of Light That Lost Half Its People",
+"After the Bypass, a Family Bought a Motel in Seligman, Arizona",
+"The Rise and Fall of the Pike, Long Beach's Seaside Playground",
+"Dyess, Arkansas: The Farm Colony Where the Price Came Later",
+"The Fall and Rise of a Texas Crossroads Called Luckenbach",
+"The Rise and Fall of Tucumcari’s Route 66 Motel Strip",
+"The Rise and Fall of the Steel Mill in Bethlehem, PA"
 ]
 },
 {
@@ -1046,6 +1641,56 @@
 "10 SECRET Warships That Looked Like the Future but Never Took Over the Seas",
 "10 Scientific Discoveries That Seemed Revolutionary Until Someone Checked the Evidence",
 "The Military Machines That Were More Trouble Than the Enemy"
+]
+},
+{
+"id": "UC4sP0JSwdsNg2lC73e-wlzQ",
+"name": "Vintage Motors Vault",
+"country": "Greece",
+"about": "Welcome to Vintage Motors Vault, the home of rare classics, forgotten legends, and the incredible stories behind the world’s most iconic cars. If you love old c",
+"titles": [
+"20 Things Drivers Did in the 1970s That Are Now ILLEGAL",
+"25 The STUPIDEST Cars of the 1970s You NEVER SEEN Before",
+"Driving Was Better in the 1970s - Until Seven Things Changed",
+"1980s German Car Features That Were Way ADVANCED Than America",
+"10 Things You Did on 1970s Road Trips That Could Get You Arrested Now",
+"Owning a Car Was BETTER in 1973 - Five Things Changed That",
+"10 WORST Cars of the 1970s That Americans Bought Anyway",
+"20 Old Truck Features That Modern Trucks STILL CAN'T Match",
+"10 WORST Cars of the 1950s That Failed Miserably",
+"20 Car Features From the 1980s That Were WAY Advanced For Their Time"
+]
+},
+{
+"id": "UC4v1nEKhHWX9u4dmG3gTKtw",
+"name": "Boardroom Blackfiles",
+"country": "Pakistan",
+"about": "Welcome to Boardroom Blackfiles — where we uncover the untold stories behind billion-dollar businesses.  Explore the rise and fall of famous brands, billionaire",
+"titles": [
+"Why the World's Biggest Investment Bank Could Not Be Saved",
+"RadioShack vs Apple: The Fight It Never Had a Chance To Win",
+"The Rise and Fall of Nokia  How a Mobile Giant Lost Everything",
+"The Rise and Fall of Kodak: How a Giant Lost Everything",
+"The Fall of Blockbuster: Why They Failed While Netflix Won",
+"How a Golden Company Turned Into the Biggest Fraud in History"
+]
+},
+{
+"id": "UC5-1Mf2hhH-vo_uGT4lBC6w",
+"name": "Miner49er",
+"country": "United States",
+"about": "Come with me, as I search out and explore old mines dug out of the ground by the brave men of the west! Or, if for no other reason, come with me, as I risk cave",
+"titles": [
+"Mega Deep Mine !!! Danger !!! - part two",
+"Investigating an Old Abandoned Mine Shaft - I was NOT Ready for This!!!",
+"Lost Abandoned Mine Found",
+"What is this Dead Body doing in an Abandoned Mine?",
+"Deep, Dark Abandoned Mine — Too Dark to See!",
+"Discovered Abandoned Artifacts Deep in this Old Western Mine",
+"I Nearly Fell Into An Abandoned Mine!",
+"100+ Year Old Mine Discovered in Remote Desert",
+"We Found a Fresh Kill Inside an Abandoned Mine",
+"I Discovered Cool Artifacts in this Abandoned Mine"
 ]
 },
 {
@@ -1064,6 +1709,24 @@
 "Pia Wurtzbach confirms relationship with Marlon Stockinger",
 "Alex Gonzaga posts photo of rumored BF",
 "Arci Muñoz not ready to move on after split with boyfriend"
+]
+},
+{
+"id": "UC55925c80JqgabjjHGiKLVw",
+"name": "The Blind Spot",
+"country": "Peru",
+"about": " ",
+"titles": [
+"Everything You know About the Maya Is Wrong",
+"10 Aztec Myths You Still Believe (That Archaeologists Disproved)",
+"Titanic: What Really Happened That Night | Documentary",
+"What the Old West Was Really Like | Documentary",
+"What Did They Eat on the Oregon Trail? | Documentary",
+"Life on the Oregon Trail | Documentary",
+"The California Gold Rush | Documentary",
+"The Fall of the Knights Templar | Documentary",
+"The Black Death: Europe's Deadliest Plague | Documentary",
+"The Catholic Church in the Middle Ages | Documentary"
 ]
 },
 {
@@ -1105,6 +1768,42 @@
 "about": "Forgotten Foundations is for history buffs, map lovers, and anyone who’s ever passed an old bridge or abandoned rail line and wondered what was there before.  F",
 "titles": [
 "Why Pennsylvania Abandoned 13 Miles of Its Own Turnpike"
+]
+},
+{
+"id": "UC5FkNF3FwNdfmuJKEcxBLEw",
+"name": "Geography Explored",
+"country": "",
+"about": "Welcome to Geography Explored! Subscribe for more videos",
+"titles": [
+"What’s Hiding In The Deep South Will Catch You Off Guard Even Locals Have No Idea",
+"Why So Few People Live In West Texas",
+"45 Weird Geography Facts About The Texas-Mexico Border",
+"What’s Hiding In The Deep North Will Catch You Off Guard Even Locals Have No Idea",
+"The East Coast Is Hiding Something That Even Locals Don’t Know About",
+"Why Northern America is Emptier Than Southern Canada",
+"Oregon’s Geography is Insane and Nobody Talks About It",
+"Why So Few People Live in Northern Oklahoma (It’s Not The Weather)",
+"Why So Few People Live in Northern Texas (It's Not the Weather)",
+"45 Geography Facts About the Coldest States In America"
+]
+},
+{
+"id": "UC5FwlH1SAi8UBVz1bczpeBQ",
+"name": "Internet Crime Files",
+"country": "United States",
+"about": "",
+"titles": [
+"When He Found Something Disturbing Inside an Abandoned Hospital",
+"When Campers Had to Call 911 in the Middle of the Night",
+"They Realized Something Was Hunting Them",
+"They  Found Something Disturbing… So They Called 911",
+"Women Camping Alone Who Had Terrifying Encounters at Night",
+"Urban Explorers Who Should Have Turned Back",
+"I Heard Someone Outside Their Tent at Night",
+"Hunters Who Were Attacked by Angry Strangers in the Woods",
+"She Abandon Camp in the Middle of the Night",
+"A Stranger Walked Toward Her Daughter in Their Own Backyard"
 ]
 },
 {
@@ -1198,6 +1897,41 @@
 ]
 },
 {
+"id": "UC5jy1AfyyVKtMCq4rFKqVFA",
+"name": "History Unfolded",
+"country": "United States",
+"about": "Welcome to History Unfolded — the entire history of the world's great nations, empires and turning points, told in long-form documentaries.  From the rise and f",
+"titles": [
+"The ENTIRE History of Civilisation Collapse — Why Great Empires All Fall the Same Way",
+"The ENTIRE History of the Vietnam War — The War America Won on the Battlefield and Lost at Home",
+"The ENTIRE History of the Cold War — The War That Was Never Fought (But Changed Everything)",
+"The ENTIRE History of JFK — Killed in Broad Daylight (And the Questions That Never Died)",
+"The ENTIRE History of Ghana — The Stool Britain Could Never Find",
+"The ENTIRE History of the Opium Wars — How Tea, Silver and a Drug Brought Down an Empire",
+"The ENTIRE History of the Dutch East India Company — Worth $7.9 Trillion, Then Bankrupt",
+"The ENTIRE History of the CIA After 9/11 — Black Sites, Drones and a $52 Billion Secret",
+"The ENTIRE History of the Crusades — The Holy War That Made Europe Rich (And Broke the Middle East)"
+]
+},
+{
+"id": "UC5jzrREF3QRhN28UHTmrIbQ",
+"name": "Forgotten Denim",
+"country": "South Korea",
+"about": "👖 Welcome to **Forgotten Denim** – bringing forgotten jeans brands of the 1970s and 1980s back to life!  ✨ Rediscover the golden age of American denim, when Jor",
+"titles": [
+"Whatever Happened to Fiorucci? The Disco-Era Jeans Store Every 70s New York Fashion Girl Loved",
+"Whatever Happened to Dittos? The Heart-Seam Jeans Every 70s American Teen Girl Wore to School",
+"Whatever Happened to Lawman Jeans? The Rocker Jeans Every 80s American Teen Girl Wore to Concerts",
+"Whatever Happened to Chic Jeans? The Comfortable Jeans Every ’80s American Mom Wore to the Store",
+"Whatever Happened to Acid-Wash Jeans?The Bleached Denim Every American Teen Girl Wanted in the 1980s",
+"Whatever Happened to Bell-Bottom Jeans? The Flared Jeans Every 70s American Woman Wore Everywhere",
+"Whatever Happened to Levi's Bend Over? The Stretch Pants Every 70s and 80s American Mom Wore Daily",
+"Whatever Happened to Miller's Outpost? The Jeans Store Every California Teen Shopped At in the 80s",
+"Whatever Happened to County Seat? The Jeans Store Every 80s American Teenager Shopped at the Mall",
+"Whatever Happened to Landlubber? The Hip-Hugger Jeans Every 70s American Girl Wore All Summer"
+]
+},
+{
 "id": "UC5oPc9zA1cq8O3oRZvF_lkA",
 "name": "UnderMine Explorations",
 "country": "",
@@ -1234,6 +1968,42 @@
 ]
 },
 {
+"id": "UC5vH3Goef09AUi6sZKtbBng",
+"name": "Forgotten American Weapons",
+"country": "United States",
+"about": "Forgotten American Weapons is a dedicated media property uncovering the lost, experimental, and overlooked history of U.S. small arms. From prototypes that neve",
+"titles": [
+"10 Forgotten Store-Brand Guns — And Who REALLY Made Them",
+"15 Forgotten American Air Rifles Built to Hunt — Not Just Shoot Tin Cans",
+"10 Gun-Storage Mistakes That Can Ruin the Weapon You're Counting On",
+"15 Forgotten Single-Shot Shotguns That Fed American Families When Money Was Tight",
+"15 Forgotten Deer Rifles Our Fathers Trusted to Fill the Freezer",
+"15 Forgotten Lever-Action Rifles That Kept American Families Fed Through Hard Times",
+"15 Forgotten .22 Squirrel Rifles That Raised a Generation of Country Hunters",
+"15 Forgotten Air Rifles That Earned Their Keep on American Farms",
+"15 Forgotten Double-Barrel Shotguns Our Grandfathers Refused to Sell",
+"25 Winter Survival Tools American Homesteaders Relied On When Snow Cut Them Off"
+]
+},
+{
+"id": "UC5xJXLswexVhxEwcAmV5CnA",
+"name": "Restoration Chanel",
+"country": "United States",
+"about": "Welcome to Restoration Chanel – a channel dedicated to restoring old, rusty, broken machines and tools back to life.  From abandoned diesel engines, vintage mot",
+"titles": [
+"Restoration old broken abandoned Flycam DJI PHANTOM 3 drones | Restore flycam falls after finding it",
+"Restoration Burned Damaged Yamaha P5000S Professional Power Amplifer - Can I Bring It Back to LIFE?",
+"Restoration A Forgotten Rusty Heavily Damaged SANAKY Freezer to better than new",
+"Restoring a Abandoned the broken Down HONDA Sport MINIBIKE Vehicle For Poor Boy",
+"Restoration Short-Circuit Burned & Rusted California Professional Stereo Digital Power Amplifier",
+"Can This Rotted Loncin Horizontal Engine Be Saved? Extreme Rust Restoration & Fabrication",
+"100 Years Old Rusted Brother Treadle Sewing Machine – Extreme Barn Find Restoration & Fabrication",
+"Restoring a Completely Rusted, Rotted Honda Super Cub – Can This Legendary Scrap Metal Live Again ?",
+"Can This Destroyed Out Honda Generator Ever Work Again ? Restoring a Rotted Generator from the Dead!",
+"💡Forgotten for 30 Years… Can This Completely Rusted Burned DCA Demolition Hammer Be Saved ?"
+]
+},
+{
 "id": "UC6Bv_ao56LZSaNFvERZE9Ig",
 "name": "Hushfall True Crime",
 "country": "United States",
@@ -1252,6 +2022,24 @@
 ]
 },
 {
+"id": "UC6C0Cf6DF3irVQygW-mwlpQ",
+"name": "Forgotten Jewelry Stories",
+"country": "United States",
+"about": "💎 Welcome to **Forgotten Jewelry Stories** — where America's forgotten jewelry comes back to life!  ✨ Discover the fascinating history of vintage jewelry, antiq",
+"titles": [
+"Whatever Happened to Lisner Jewelry? The Lucite Earrings Every 1950s American Housewife Owned",
+"America Forgot Marcel Boucher: The Cartier Craftsman Who Brought Paris Brooches to Main Street",
+"The Tragic End of Coro: The World's Biggest Costume Jewelry Maker That Went Bankrupt in America",
+"Why American Women Stopped Wearing the Charm Bracelet — The Jewelry Every 1950s Girl Collected",
+"America Forgot Joseff of Hollywood: The Jeweler Who Rented Gold to Every Golden Age Movie Star",
+"America Forgot Miriam Haskell: The Woman Whose Fake Pearls Hollywood Stars Wore Over Real Ones",
+"Whatever Happened to Marvella Pearls? The Faux Pearls Every American Bride Wore Down the Aisle",
+"Whatever Happened to Weiss Jewelry? The Rhinestone Brooch Every 1950s American Woman Pinned On",
+"Whatever Happened to Sarah Coventry? The Home Party Jewelry in Every American Mother's Jewelry Box",
+"The Tragic End of Carolee: The Department Store Jewelry Brand Every Working Mom Wore to the Office"
+]
+},
+{
 "id": "UC6Qfal_ffk0H-ofkDHF6FhA",
 "name": "Landform Logic",
 "country": "United States",
@@ -1267,6 +2055,24 @@
 "Why Japan Is Bracing for a Quake in One Undersea Trench",
 "Why Kazakhstan Built a Wall Across a Dying Sea",
 "Bolivia Has No Coast, So Why Does It Still Keep a Navy of 5,000 Sailors?"
+]
+},
+{
+"id": "UC6U5Xkob-adDQyFlryo_JsQ",
+"name": "History Unscripted",
+"country": "United States",
+"about": "Welcome to History Unscripted.  ​We unearth the authentic chronicles, colossal events, and world-shaping truths of human history. This is history presented in i",
+"titles": [
+"🏨 THE FORBIDDEN 105-STORY EMPTY HOTEL IN NORTH KOREA",
+"What Is Hidden Under 2 Miles of Ice in Antarctica?",
+"The Dark Cold War Experiments Done on Ordinary People",
+"The last dragon Awakens after 1000 years fantasy documentary ",
+"The abandoned submarine base hidden inside a russian mountain ",
+"🔴 WHAT IF WE FIND PROOF OF INTELLIGENT LIFE UNDER MARS' SURFACE?",
+"What If North Korea Completely Opened Its Borders Tomorrow?",
+"Deep beneath the endless green canopy of the Amazon rainforest ",
+"The Underground City Network Beneath the Streets of London!!",
+"Antarctica looks like a frozen, empty world"
 ]
 },
 {
@@ -1297,6 +2103,16 @@
 ]
 },
 {
+"id": "UC6mgjEniA-4qOlCL30qGYJw",
+"name": "River Valley Room - City of Edmonton",
+"country": "Canada",
+"about": "",
+"titles": [
+"Mar 01, 2023   Executive Committee",
+"Nov 22, 2022 - Urban Planning Committee"
+]
+},
+{
 "id": "UC6ohDWCRJdOzcWwvm9gucgA",
 "name": "Fork Lore",
 "country": "United States",
@@ -1312,6 +2128,21 @@
 "The History of Gilgeori Toast — The US Flour Relief That Built Korea’s Morning Hustle",
 "The History of Korean Corn Dogs — The Street-Stall Rebellion Against US Fair Food",
 "The History of Buldak Fire Noodles — The Gamble That Set the World on Fire"
+]
+},
+{
+"id": "UC6wXsg1NdPfz7cQU_NcNqiw",
+"name": "Jake Reports on Britain",
+"country": "Mexico",
+"about": "This channel explores the history of British industry, iconic brands, and the companies that once made Britain a global manufacturing powerhouse.  Through histo",
+"titles": [
+"30 British Companies That Made Products That Lasted 50 Years — Then Vanished",
+"25 British Brands That Moved Production Overseas — And Left Their Hometowns Behind",
+"What Christmas Eve Was Like in 1959 in UK (30 Things That Are Gone Forever)",
+"30 Meals British Mums Made When Money Was Tight",
+"30 THINGS FROM THE 1970S in the UK, KIDS TODAY WILL NEVER UNDERSTAND...",
+"30 BIZARRE BRITISH HOME ITEMS THAT MADE NO SENSE... Then Vanished",
+"China's New Invention That Could Make Solar Panels Obsolete"
 ]
 },
 {
@@ -1404,1435 +2235,21 @@
 ]
 },
 {
-"id": "UC7K2WlyS6Gf58DjDcIvWEhw",
-"name": "90_sec_finance",
-"country": "",
-"about": "90 Sec Finance — daily stock breakdowns in about 90 seconds.  Every trading day we break down the stocks that matter: earnings reactions before the open and aft",
-"titles": [
-"AI Interconnect Earnings (MRVL, CRDO) — Marvell Raised Its Guide, Credo Beat: Both Sold Off",
-"AST SpaceMobile (ASTS) Update: Down 40% Since October, Zero New Satellites — $26.85: Dip or Trap?",
-"NIO (NIO) Fell 7.3% to $2.68 on a Profit Beat — the Q4 Guide Cut Is the Real Story to Judge",
-"Symbotic (SYM) $39.99 After First Profit Year — $22.3B Backlog, Stock Down 55%: Coiled or Broken?",
-"Qualcomm (QCOM) $166.60, Down 2.4%: $5B Data Center Bet vs Handsets Down 26% — Dip or Trap?",
-"Check Point Software (CHKP) $162.77: AI Growth +38% vs a Flat Q4 Guide — Is the Trough Call Right?",
-"Honeywell (HON) $236.28 +1.03%: Debut Quarter Adj EPS +34%, Guide Raised — Is the Rerating Real?",
-"Prudential (PUK) $25.51 Trades Below Its Own Embedded Value — $7B of Returns by 2027: Too Cheap?",
-"Tencent Music (TME) Down 44% in a Year Despite Record Profits — $10.27: Bargain or Value Trap?",
-"NetEase (NTES) at $105.37: $26.1B Net Cash, a Rare Q3 Miss, Ananta Jan 15 — Bargain or Trap?"
-]
-},
-{
-"id": "UC7Rtyq1OHGmLPV0dtZp47kA",
-"name": "Wisconsin Memory Mile",
+"id": "UC7IrFW4GhXmlDYZyfEhD4HQ",
+"name": "Hidden Ledger History",
 "country": "United States",
-"about": "Welcome to Wisconsin Memory Mile, where every mile has a story worth remembering.  Rediscover the Wisconsin of yesterday, from forgotten amusement parks and leg",
-"titles": [
-"Why 28 WWII Submarines Were Built in Wisconsin",
-"How Wisconsin’s Northwoods Became Bootlegger Country",
-"10 Wisconsin Places Where Gangsters Hid in Plain Sight",
-"Why Wisconsin Once Had Nuclear Missiles Hidden in Plain Sight",
-"Why America Put WWII Aircraft Carriers on Lake Michigan",
-"What Happened to Wisconsin's Germans When America Went to War",
-"Why America Built a 7,000-Acre WWII Factory in Wisconsin",
-"What Wisconsin Built to Help America Win WWII",
-"Why America Ordered 258 Ships From a Small Wisconsin Town During WWII",
-"What Wisconsin’s Breweries Did When America Banned Beer"
-]
-},
-{
-"id": "UC83zWTSipmCaWInyZ3OWnGA",
-"name": "HereisWhAI",
-"country": "",
-"about": "",
-"titles": [
-"Why Egypt Can't Leave The Nile",
-"PATAGONIA Is Empty For A Reason, BUT WHY?",
-"Why Brazil Built Its Capital In The Middle Of NOWHERE",
-"WHITTIER, Alaska: Why 272 People Let a Mountain Lock Them In",
-"WHY Canada Is MOSTLY EMPTY ?"
-]
-},
-{
-"id": "UC8TQrjN3_nxtXWXKclQFltg",
-"name": "The Engineering Archive",
-"country": "United States",
-"about": "Welcome to The Engineering Archive — where extraordinary machines, forgotten inventions, and ingenious engineering come back to life.  Why were old machines bui",
-"titles": [
-"Why Old Machines Were Built So Ridiculously Heavy",
-"Why Making Something Perfectly Flat Is Almost Impossible",
-"Engineers Built a Gearbox That Shouldn't Work — But It Does",
-"The Forgotten Machine That Made Modern Manufacturing Possible",
-"The Tiny Mechanical Error That Can Ruin a Million-Dollar Machine",
-"Why Giant Engines Need Crankshafts That Weigh Hundreds of Tons",
-"The Strange Gearbox That Works Without Conventional Gears",
-"Why Making Something Perfectly Round Is Almost Impossible",
-"The 1970s “Digital” Clock That Worked Without Electronics",
-"Why Old Machine Tools Were Built With So Much Cast Iron"
-]
-},
-{
-"id": "UC8W5CCZ-fs58pMaqExESTrA",
-"name": "Umber Dossier",
-"country": "United Kingdom",
-"about": "Umber Dossier is a disaster documentary channel. We tell the true stories behind history's worst disasters – shipwrecks, maritime tragedies and beyond – calmly,",
-"titles": [
-"An Oil Tanker Rebuilt for Ore: The Loss of Stellar Daisy | Disaster Documentary",
-"The Wreck No One Saw Sink: Edmund Fitzgerald | Disaster Documentary",
-"31 Lost To One Hatch: Marine Electric | Disaster Documentary",
-"Why Did the Rescue Pass the Moby Prince By? | Disaster Documentary",
-"1373 Aboard, No Power: Viking Sky | Disaster Documentary",
-"How an Engine Fire Sank the Achille Lauro | Disaster Documentary",
-"Why Did the Derbyshire Vanish Without a Trace? | Disaster Documentary",
-"How Sailing Into a Hurricane Sank the El Faro | Disaster Documentary",
-"How a Sharp Turn Sank the Sewol | Disaster Documentary",
-"Star Princess: Six Minutes to Disaster | Disaster Documentary"
-]
-},
-{
-"id": "UC8dgtca_ltYgGt6W8HsO1WA",
-"name": "Epic Exploration ",
-"country": "United States",
-"about": "Epic Exploration is an exploration and adventure youtube channel created in 2022 by several friends of many years. We explore some of the most interesting, stra",
-"titles": [
-"Exploring Abandoned Trains in the Woods | Explore Gone Wrong - New Jersey",
-"Disturbing Find Inside an Abandoned House | What Happened Here? - New Jersey",
-"Old RIFLE Found Inside an Abandoned Time Capsule Mansion - New York",
-"Exploring an Abandoned Daycare | So MUCH Left Behind - Delaware",
-"Exploring a Massive ABANDONED Ship Graveyard - New Jersey",
-"My House Burned Down | Fire Awareness",
-"Massive Abandoned 100 Year Old Factory Complex - Pennsylvania",
-"Exploring a Mysterious Abandoned Bank | Massive Basement",
-"Exploring One of the MOST Haunted Locations in the U.S. | Fort Mifflin - Philadelphia",
-"Exploring an Abandoned Trampoline Park & Laser Tag Center"
-]
-},
-{
-"id": "UC8kCQ7F8KwX1R2wMYZkzjYw",
-"name": "Still Inside",
-"country": "Latvia",
-"about": "Still Inside tells the true stories of American and Allied servicemen who went missing in the Second World War, Korea and Vietnam, and were found decades later.",
-"titles": [
-"Workers Dug a Power Line Trench in Germany After 78 Years — An American Soldier Was Still There",
-"They Tore Down a Building on Tarawa After 75 Years — 30 Marines Were Still Under It",
-"WW2 Plane Found Under a Palau Reef After 59 Years - 8 Men Were Still Inside",
-"Builders Dug in Belgium After 45 Years — A WW2 Pilot Was Still There",
-"A Field Near Amsterdam Hid a B-24 for 53 Years — The Co-Pilot Was Still Under the Mud",
-"Families on Tarawa Live on Top of a WWII Grave — Hundreds of Marines Are Still Inside the Island",
-"Pilot Flies Father's Remains Home 52 Years After a Vietnam War Shootdown",
-"USS Oklahoma: 388 Sailors Buried as Unknowns for 74 Years - Then DNA Named Them",
-"Korean War Remains Returned in 55 Boxes After 68 Years - Only One Dog Tag Was Inside",
-"Missing WW2 Soldiers Found Under a Parking Lot After 71 Years"
-]
-},
-{
-"id": "UC8rO03krpZVG90hU2NXDQXg",
-"name": "Offpage TV",
-"country": "India",
-"about": "History's wildest true stories — in 60 seconds.  Offpage TV turns the events and rulers that shaped our world into short animated history documentaries: America",
-"titles": [
-"Why Didn't Greece Get Constantinople? Three Reasons, One Defeat",
-"Nalanda: Why Did the World's First University Burn?",
-"The Donora Smog of 1948: The Fog That Killed a Town",
-"Indus Script: The Language Nobody Can Read",
-"The Great Blizzard of 1888: The Storm That Buried New York",
-"The 1811–12 New Madrid Earthquakes: The River That Ran Backwards",
-"The 1938 New England Hurricane: The Storm Nobody Saw Coming",
-"The Great Fire of 1910: How Two Days of Wind Burned 3 Million Acres",
-"The 1928 Okeechobee Hurricane: The Lake That Drowned Its Towns",
-"The Great Dayton Flood 1913: The River That Rewrote a City"
-]
-},
-{
-"id": "UC8ruGXf5P4nx5EIvxA_V6DQ",
-"name": "Mr Carter's Human Geography Class",
-"country": "Canada",
-"about": "This channel is your go-to resource for AP® Human Geography exam prep. Every video is built to break down complex material into clear, focused reviews that actu",
-"titles": [
-"The Missing Heat Problem in Climate Science Explained",
-"Earthquake Resistant Buildings Explained",
-"Earthquake Swarms Explained",
-"Tigris and Euphrates Water Disputes",
-"Build Back Better in Disaster Recovery Explained",
-"Smallholder Productivity Paradox Explained",
-"Coastal Flooding Explained",
-"Cascading Natural Disasters Explained",
-"The Fifteen-Minute City Conspiracy Theory Explained",
-"Valdivia Earthquake (1960) Explained"
-]
-},
-{
-"id": "UC8tK1-8iqtdx77cIkeAWnUQ",
-"name": "Skyquake",
-"country": "United States",
-"about": "Subscribe:)",
-"titles": [
-"Bridge Creek 1999: The Most Violent Tornado Ever Recorded",
-"The Day a Wedge Tornado Erased Vilonia, Arkansas | Vilonia 2014",
-"The Day a 318 MPH Tornado Hit Greenfield, Iowa  — Greenfield 2024",
-"The Tornado Its Own Scientist Rated F6 - Xenia 1974",
-"The Town That Was Destroyed Twice In One Day | Cordova, Alabama 2011",
-"The Day The Warning Came Too Late | Plainfield, Illinois 1990",
-"The Town That Got Hit by TWO Tornadoes in One Afternoon",
-"The Deadliest Tornado America Forgot — St. Louis 1896",
-"The EF5 That Turned Parkersburg Into a Nightmare (2008)",
-"The F5 That Hit Tupelo in the Dark | 1936 Tornado Documentary"
-]
-},
-{
-"id": "UC8vFlw1cq_B0a60BLsWFHPQ",
-"name": "The Lost Permanent Way",
-"country": "Kazakhstan",
-"about": "Detailed historical documentaries exploring Britain’s lost railways, abandoned branch lines, and the enduring legacy of the Beeching Axe.   We examine the rise,",
-"titles": [
-"WHAT'S LEFT OF ALL 92 MILES OF THE GREAT CENTRAL MAIN LINE",
-"NOTTINGHAM VICTORIA 1967: THE GRAND STATION BRITAIN LOST",
-"WHY BRITAIN'S FIRST ELECTRIC MAIN LINE WAS ABANDONED IN 1981",
-"THE NIGHT A BORDER VILLAGE STOPPED THE WAVERLEY ROUTE'S LAST TRAIN",
-"WHATEVER HAPPENED TO THE ATLANTIC COAST EXPRESS",
-"HOW ALDWYCH TUBE STATION CLOSED IN 1994 AND NEVER QUITE DIED",
-"THE LOST RAILWAY STATION BRITAIN BUILT FOR ONE HOLIDAY CAMP",
-"WHEN BRITAIN'S DUKES HAD THEIR OWN PRIVATE RAILWAYS",
-"WHAT HAPPENED TO THE RAILWAY UNDER LADYBOWER RESERVOIR?",
-"8 LOST RAILWAYS BRITAIN IS FINALLY BRINGING BACK"
-]
-},
-{
-"id": "UC92zUt1wT2uqRVmz5kAfDFA",
-"name": "Deep Sea Mechanics",
-"country": "United States",
-"about": "Welcome to Deep Sea Mechanics — where extreme engineering meets the mysteries of the deep ocean! 🌊⚙️ ​From nuclear submarines and stealth naval technology to de",
-"titles": [
-"INSIDE A NUCLEAR SUBMARINE! ⚓ How It Works | Full 3D Engineering Documentary",
-"Aircraft Carrier Explained: Inside the World's Most Powerful Floating War Machine!"
-]
-},
-{
-"id": "UC93glS4nXo4HLX99Qj_GyMg",
-"name": "FactBlast",
-"country": "",
-"about": "Mind-blowing facts about animals, space, science, history and the human body. New Shorts every day, plus a weekly deep-dive. Subscribe and get blasted with fact",
-"titles": [
-"Edmund Fitzgerald: The Last Words Before 29 Men Vanished",
-"Who Invented the Engine? The Inventor Who Vanished at Sea | History of the Engine",
-"D.B. Cooper: The Perfect Crime the FBI Never Solved",
-"Amelia Earhart Disappearance: Her Last Hours and the 2026 Search",
-"Pearl Harbor: The Warnings America Ignored (7:02 AM, Dec 7, 1941)",
-"10 Deadliest Animals in America (#1 Will Surprise You)"
-]
-},
-{
-"id": "UC9EJfqqSf4lMWFQpRhOC1uA",
-"name": "Forgotten Cars ZA",
-"country": "United States",
-"about": "🔔 Inscreva-se para mais conteúdo incrível!  ",
-"titles": [
-"10 Cars Everyone Was Driving in South Africa in the 1960s",
-"The 10 WORST cars that EVERYONE drove in South Africa in 1975!",
-"The 10 Worst FAMILY CARS in South Africa in the 1960s (#6 Was a Disaster) | Forgotten Cars",
-"The FASTEST POLICE Cars in SOUTH AFRICA in the 1960s",
-"15 of the DUMBEST Cars Ever Made in South Africa - #3 Went ATOMIC",
-"10 Cars in South Africa That Became RARE CLASSICS! (If You Own One, Never Sell It)",
-"10 WORST CARS Everyone Was Driving in South Africa in the 1950s",
-"Top 10 SLOWEST CARS Sold in South Africa in the 1960s - Forgotten Cars ZA",
-"10 SPORTS CARS Nobody in South Africa Wanted in the 1960s, Left Forgotten",
-"10 Cars EVERYONE Was Driving in SOUTH AFRICA in the 1950s"
-]
-},
-{
-"id": "UC9H-Vw2ZZRyC1i8nd4ZV2Eg",
-"name": "Atlas of the Unexpected",
-"country": "India",
-"about": "Atlas of the Unexpected makes documentaries about extraordinary engineering, hidden places, wildlife, and everyday life around the world.  We begin in China, wh",
-"titles": [
-"Three Gorges: What Happens When You Stop a River? | EP01",
-"Why Costa Rica’s Sea Turtles Leave the Ocean | EP03",
-"China Is Rebuilding Its Rivers | Three Gorges EP02",
-"Iceland’s Land Is Still Being Made | Iceland EP01",
-"Fortress Cities: Built to Keep the World Out | Beautiful Cities EP02 | 4K",
-"Cities That Live on Water | Beautiful Cities EP01 | 4K",
-"China’s $168 Billion River Project—and the Countries Downstream | Three Gorges EP03",
-"The Streets That Tell America’s Other Story | America Beyond the Familiar EP12",
-"Why America’s Cities Look So Different | America Beyond the Familiar EP11",
-"America Above the Valleys | America Beyond the Familiar EP10"
-]
-},
-{
-"id": "UC9NQXPU25OSEAW1J3lw4pJQ",
-"name": "Uncovered Planet 4k",
-"country": "United States",
-"about": "Welcome to Planet Uncovered — a cinematic 4K documentary journey into the most unreal, mysterious, and extraordinary places on Earth.  Explore landscapes that l",
-"titles": [
-"Our Blue Planet | The Hidden Life That Connects Earth’s Oceans | Full Episode in 4K",
-"What Happens When the Ocean Creates a Wave Too Powerful to Survive? | Full Documentary",
-"Inside The Pacific Ocean: A World Of Giants, Deep Sea Creatures & Hidden Ecosystems|Full Documentary",
-"RUSSIA | How Do People Live Where Winter Can Kill? | 4K Documentary",
-"CHUKOTKA: The Coldest and Most Dangerous Land in the World | 4K Travel Documentary",
-"THE BERMUDA TRIANGLE | What’s Really Beneath the World’s Most Mysterious Waters? | 4K Documentary",
-"Chengdu from the Saddle | Just Me and the City",
-"BLUE PLANET II | What Connects Life Across the World’s Oceans? | 4K DOCUMENTARY",
-"How I Make My YouTube Videos | Behind the Scenes of My Editing Workflow",
-"HIMALAYA | What Lies on the Road to Everest Yaks, Glaciers and the Trek to Base Camp |4K Documentary"
-]
-},
-{
-"id": "UC9cchpYC6J8AuhHv50i-hmw",
-"name": "Quiet Nights in Old Japan",
-"country": "Japan",
-"about": "Slow, gentle stories from old Japan — its medicine, its towns, and its quiet nights — to help you fall asleep.  Each episode is a long, calm walk through one sm",
-"titles": [
-"The Year in an Edo Household | Sleepy History for Bedtime",
-"The Cats of Edo | Cozy History for Sleep",
-"Toothbrushes and Blackened Teeth in Old Japan | A Quiet History for Bedtime",
-"Lending Libraries and Little Books of Old Japan | Gentle History for Sleep",
-"The Cats of Edo, Fireflies, and an Old Pantry | 2 Hr 20 Min of Sleep Stories from Old Japan",
-"The Life of Sakamoto Ryōma, Slowly | 2 Hours of Calm History for Sleep",
-"An Afternoon at the Tea House | A Calm Story for Sleep",
-"Tea Houses, Incense, and the Sweets of Old Japan | 2 Hr 20 Min of Sleep Stories from Old Japan",
-"The Life of Toyotomi Hideyoshi, Slowly | 2 Hr 10 Min of Calm History for Sleep",
-"White Rice and the Edo Sickness | Gentle History for Sleep"
-]
-},
-{
-"id": "UCA-1Y1UTuJMXUpkik92TPBA",
-"name": "MEGMANTLE",
-"country": "United States",
-"about": "Engineering disasters, failed megaprojects and the biggest engineering mistakes in history - explained.  MEGMANTLE tells the true stories behind the world's mos",
-"titles": [
-"Engineering Mistakes That Cost Billions"
-]
-},
-{
-"id": "UCA-B-DDetYTuab59Ad0yxxg",
-"name": "The Unknown Archives",
-"country": "Indonesia",
-"about": "Welcome to The Unknown Archives — where history's darkest mysteries, forgotten stories, and unexplained events come to light.  From mysterious disappearances an",
-"titles": [
-"50,000 Soldiers Marched Into the Sahara — and Vanished",
-"The People Who Vanished Without A Trace | Full Documentary",
-"5 Ghost Ships That Never Came Home",
-"5 Cold War Planes That Vanished Mid-Air",
-"Ancient Mysteries Science Can't Explain | Full Documentary",
-"5 Ghost Submarines Lost in the Abyss",
-"6 Expeditions That Vanished Without a Trace"
-]
-},
-{
-"id": "UCA-Q4lR6h9fE1jbH_fORLQg",
-"name": "America's Lost Iron",
-"country": "United States",
-"about": "Welcome to **America's Lost Iron** — where forgotten machines and untold American stories come back to life.  Discover the incredible history of vintage tractor",
-"titles": [
-"What Happened to the Case Steam Traction Engine? The Racine Giant That Plowed the Prairie",
-"What Happened to the Hart-Parr Tractor? The Iowa Machine That Gave the Tractor Its Name",
-"What Happened to the Lombard Log Hauler? The Steam Crawler of the Maine Woods",
-"What Happened to the Aermotor Windmill? The Chicago Windmill on Every Ranch",
-"What Happened to the Deering Twine Binder? The Machine That Tied Wheat by Itself",
-"What Happened to Du Pont Farm Dynamite? When America Blasted Stumps to Make Farms",
-"What Happened to the Deering Twine Binder? The Machine That Tied Wheat by Itself",
-"What Happened to the McCormick Reaper? The Machine That Built Chicago",
-"What Happened to the Rumely OilPull? The Kerosene Giant of the Prairie",
-"What Happened to the Hercules Stump Puller? The Iowa Machine That Cleared the Cutover"
-]
-},
-{
-"id": "UCA4yHVmKiOmBOHLLCn-QERw",
-"name": "Industrial Evolution",
-"country": "United States",
-"about": "Industrial Evolution  Welcome to Industrial Evolution — where the world’s greatest structures come to life.  From billion-dollar megaprojects to ancient castles",
-"titles": [
-"Inside the Parthenon — Ancient Greeks Built a Temple That Has No Straight Lines",
-"How Singapore Poured 500 Million Tons of Sand to Build an Impossible City",
-"Inside the Great Pyramid — How the World's Largest Megaproject Was Built With Primitive Tools",
-"Inside Eltz Castle: How This 850-Year Impossible Castle Was Built on a Single Rock",
-"How China Built a Bridge With NO Pillars That Shouldn't Be Able to Stand",
-"How Japan Conquered the Ocean - Tokyo Bay’s Impossible Highway Construction Full Process",
-"How South Korea Conquered the Ocean – Building Impossible Airports, Undersea Tunnels and Sea Bridges",
-"Inside Sagrada Família — How Spain Finished the World’s Tallest Church After 144 Years",
-"Inside CN Tower — How Canada Built a 553m Giant in Just 40 Months",
-"How Westminster Abbey Was Built: The Insane Engineering of the 1200s"
-]
-},
-{
-"id": "UCA72gOZqh3hr8GgIOZsxWdw",
-"name": "Right of Way Files.",
-"country": "United States",
-"about": "Right of Way Files tells the history of American railroads, one complete story per video.  A loop where the track crosses over itself. A tunnel that took twenty",
-"titles": [
-"In 1961, Two American Railroads Bought German Diesels. By 1968, All 6 Were Retired",
-"In 1946, New York Central Raced Its Best Steam Engine Against a Diesel. By 1956, All 27 Were Scrap",
-"In 1926, Union Pacific Built 88 Engines With 12 Driving Wheels. Nobody Else Wanted One",
-"In 1964, ALCO Built Its Biggest Diesel. Union Pacific Bought All 3 and Retired Them by 1970",
-"Santa Fe Steam Engines Could Bend Around Curves… So Why Did Nobody Else Build One?",
-"In 1944, the PRR Q2 Rolled Out on 4-4-6-4 Wheels. No Other Railroad Ever Built One",
-"Virginian 2-10-10-2: 20 Driving Wheels. Nobody Ever Built Another",
-"In 1945, the Baldwin Centipede Rode on 24 Wheels. By 1948, Nobody Wanted Another",
-"4,300 Horsepower Through Oil: Why ALCO Built Only 3 DH643s",
-"In 1952, Norfolk & Western Tested Its Steam Against Diesels. It Was a Tie — Steam Lost Anyway"
-]
-},
-{
-"id": "UCADD4uOma9evUKAXqt6o_LA",
-"name": "Railway Archives",
-"country": "Australia",
-"about": "Welcome to Railway Archives...    Here you will find a collection of mainly full-length railway films predominately older than 30 years. Many earlier uploads ar",
-"titles": [
-"Main Line Steam Routes - Steam in the 1960s (Volume One) 1988",
-"Main Line Steam Routes - Steam in the 1960s (Volume Two) 1988",
-"STEAM - British Railways (BR) UK Railway Archives (1991)",
-"The Railway Age - Steam from the Capitals (1993) UK",
-"London's Lost Stations - 1890's to 1990's - UK Railway Archives",
-"British Locomotives 1959 - UK Railway Archives",
-"The Railway Age - Southern 'The Holiday Line' 1993 UK Railway Archives",
-"Highland Rail Festival Scotland 2003 UK - Widescreen Footage",
-"Didcot - Home of the GWR Society - 20 Year Anniversary 1987 UK",
-"Settle and Carlisle Railway (in Preservation 1987-1993) Action Video UK"
-]
-},
-{
-"id": "UCAEL_A3qzT1wAqThfawNe_g",
-"name": "Andrea Wolenhaupt",
-"country": "",
-"about": "",
-"titles": [
-"10 MOST HATED Towns in Washington You Should NEVER Move To",
-"12 Hidden Fairy Tale Villages in Washington So Unreal You'll Forget You're in AMERICA",
-"10 Hidden Washington Towns You Can Still Retire On Social Security Alone",
-"12 Best Places to Live in Pacific North West if You Hate Crowds",
-"10 MOST HATED Towns in Idaho You Should NEVER Move To",
-"Top 12 Oldest Towns in Washington That Still Exist",
-"10 Washington Cities Where Brand-New Homes Sit Empty With ZERO Buyers (2026)",
-"10 Places in Oregon Where People Vanished Without a Trace",
-"12 Hole-in-the-Wall Washington Seafood Shacks That Beat Every Chain",
-"10 Towns in Washington State So Rare They Don't Seem Real"
-]
-},
-{
-"id": "UCAGg5YTXw0FJsC3dSrMdtPw",
-"name": "Pure Cold War",
-"country": "France",
-"about": "How close did we come to nuclear disaster? What really happened behind closed doors at the CIA and the KGB? And what was it like to live behind the Iron Curtain",
-"titles": [
-"Soviet-Afghan War: The War That Changed the World",
-"1967: Six Days in June | Part 2",
-"1967: Six Days in June | Part 1",
-"Why Soviet Nuclear Reactors Still Lie in the Arctic",
-"The Fall of the USSR: Gorbachev and Yeltsin’s Power Struggle",
-"Mao Zedong: How a Revolutionary Built a Dictatorship",
-"Soviet Submarines: Their Reactors’ Final Arctic Voyage I Part 4",
-"Space Race: How America Turned Astronauts Into Cold War Heroes",
-"Fidel Castro’s Daughter: Why She Rejected His Revolution",
-"Soviet Submarines: Kursk, From Russian Pride to Disaster I Part 3"
-]
-},
-{
-"id": "UCAU-a8_KKcBduHjGqOyw75g",
-"name": "Dollar Atlas",
-"country": "Pakistan",
-"about": "Dollar Atlas tells the money stories behind the world's biggest bets: $100 billion cities nobody lives in, megaprojects that went wrong, and the personal financ",
-"titles": [
-"Saudi Arabia Will Pay $16 Billion to STOP Building This City",
-"Americans Spent a RECORD $13.1 Billion on Black Friday… Here's the Catch",
-"$33B Promise, $231B Reality: California's Bullet Train Problem 🚄",
-"Dubai Built the Whole World in the Sea. Almost Nobody Lives There.",
-"China's $100B City Was Empty. Then Scammers Moved In 🏙️",
-"New 401(k) Limits for 2027: $25,500 (and Up to $37,250 If You're 60-63)"
-]
-},
-{
-"id": "UCAUv42fb9euG8jipzcO51vA",
-"name": "Jackson Hunter",
-"country": "United States",
-"about": "Stocks, crypto, music.  If you have enough reasons, you can do the most incredible things. ",
-"titles": [
-"They’re Gonna Cancel Me for Saying This… And That’s How I Know I’m Right",
-"Nobody Believes Men Get Narcissistically Abused",
-"Hertz Short Squeeze November 4, 2026 $htz",
-"Watch This Before Monday | Hertz Stock Short Squeeze $htz",
-"Jackson Hunter at Lucky Strike Hollywood 9/11/26",
-"Robinhood Took Away the Buy Button Again $htz Hertz Stock",
-"Stop Calling Everyone a Narcissist (You’re Hurting Real Victims",
-"Why Is Everyone So Dysfunctional Right Now? (Seriously)",
-"Robinhood Isn’t Letting Customers Buy $HTZ Options | Hertz Stock",
-"99% of Your Problems Are Your Fault (And That’s Good News)"
-]
-},
-{
-"id": "UCAZR_DQqSmCpA_-fnHpOGYg",
-"name": "日本残像録",
-"country": "Japan",
-"about": "かつての栄光、消えゆく風景、忘れられた物語。  「日本残像録」は、時代の流れとともに失われた日本の記憶をたどるチャンネルです。  かつて全国を席巻した有名企業、地元で愛されたチェーン店、姿を消した懐かしいブランド、衰退した観光地や街並み。  あれほど人気だったのに、なぜ消えてしまったのか？ あの頃の賑わいは、どこへ行っ",
-"titles": [
-"【絶滅寸前】北海道発の消滅危機チェーン10選 店舗数が激減した本当の理由とは？【日本地理】",
-"【絶滅寸前】広島県発の消滅危機チェーン10選 店舗数が激減した本当の理由とは？【日本地理】",
-"【日本地理】栄光からの転落劇！実は倒産していた埼玉県発の有名企業15選 CMで見たあの企業も!?",
-"【日本地理】栄光からの転落劇！実は倒産していた兵庫県発の有名企業15選 CMで見たあの企業も!?",
-"【日本地理】栄光からの転落劇！実は倒産していた千葉県発の有名企業15選 CMで見たあの企業も!?",
-"【絶滅寸前】新潟県発の消滅危機チェーン10選 店舗数が激減した本当の理由とは？【日本地理】"
-]
-},
-{
-"id": "UCAZUJvLJRgGPcTflQNQOkvQ",
-"name": "True Survival Stories",
-"country": "",
-"about": "",
-"titles": [
-"They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her",
-"The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon)",
-"The Most UNBELIEVABLE Plane Crash Survival Story Ever Told (a 17-yr Old Girl Alone in the Amazon)",
-"The Most INSANE Castaway Story You’ve Never Heard (6 Boys Lost on a Pacific Island For 15 Months)",
-"A Hurricane Tore Her Fiancé Off the Boat and She Sailed Alone for 41 DAYS (the True Story of Adrift)",
-"Daniel Radcliffe's Jungle Was a TRUE Story… and the Real Man's Feet Were Rotting Off in the Amazon",
-"5 IMPOSSIBLE Falls Nobody Should Have Survived (One Crashed Through a Train Station Roof)",
-"84 Days Alone in the Alaskan Winter With a Pocketknife and the Army Had Given Him Up for DEAD",
-"A Pilot Misread ONE Number and 54 People Went Down in the Amazon Where Nobody Was Looking for Them",
-"She Fell 6 Miles With No Parachute and LIVED… She Was Never Even Supposed to Be on That Plane"
-]
-},
-{
-"id": "UCAmLG1_MktdmPVY7HeqP3SA",
-"name": "Science Corner",
-"country": "Pakistan",
-"about": "",
-"titles": [
-"Albert Einstein and Theory of relativity   Full Documentary HD",
-"The History of Earth   Full Documentary HD",
-"The Mona Lisa || The Secrets of Mona Lisa || Leonardo da Vinci Famous Painting~ Documentary",
-"Alexander The Great. Complete Documentary of Worlds great leader. Alexander III of Macedonia",
-"History of Rome ~ Episode 7 Documentary",
-"History of Rome ~ Episode 6",
-"Roman History ~ Episode 5 History Documentary",
-"History of Rome ~ Episode 4 ~ Roman history Documentary",
-"History of Rome ~ Episode 3 ~Roman History documentary",
-"History of Rome ~ Episode 2 ~ Roman History Documentary"
-]
-},
-{
-"id": "UCAnF3xj7DZTn7YiQ4gvpPjw",
-"name": "Historia Sub Luna",
-"country": "United States",
-"about": "Historia Sub Luna — History Beneath the Moon  Discover history beyond the familiar stories.  Through deeply researched, immersive documentaries, we explore the ",
-"titles": [
-"The Complete History of Soviet Manufacturing",
-"Hoover Dam: How America Built the Impossible | Full Documentary",
-"The Complete History of the Panama Canal",
-"The Complete History of America's Transcontinental Railroad",
-"The American City That Went Bankrupt: The Rise and Fall of Stockton",
-"How America Became the Arsenal of Democracy"
-]
-},
-{
-"id": "UCArQhPQhQc8begljIfZSN5A",
-"name": "Lunch Bucket Towns",
-"country": "",
-"about": "Lunch Bucket Towns tells the stories of American cities that grew up around one plant: the company that came to town, the paychecks that built whole neighborhoo",
-"titles": [
-"How GM Built and Destroyed an Entire American City: Saginaw, Michigan",
-"How One Company Built and Destroyed an Entire American City: Danville, Virginia",
-"How Two Companies Built and Destroyed an Entire American City: Dayton, Ohio",
-"How One Company Built and Abandoned an Entire American City: Reidsville, North Carolina",
-"How One Company Built and Abandoned an Entire American City: Eden, North Carolina"
-]
-},
-{
-"id": "UCArp6Dr--vZkz-4H1D9u2Lw",
-"name": "The Ambition Audit",
-"country": "United States",
-"about": "Welcome to The Ambition Audit, your premier destination for deep-dive business documentaries and corporate case studies. We explore the big ideas, bold decision",
-"titles": [
-"The $100B AI Lie: Inside the Data Center Crash",
-"$500B+ Invested: Why Mega-Projects Fail and What We Learn From Them",
-"Why NEOM's The Line Was Cut by 98% (The True Cost)",
-"China Built Homes Even 1.4 Billion People Can't Fill?",
-"Istanbul Canal: 15 Years, One Bridge, Zero Canal",
-"Channel Tunnel: Forecast 15.9M Riders. It Got 2.9M",
-"Heathrow's Runway Has Been Delayed Longer Than Most Flights",
-"Indonesia Built a Jungle Capital. The President Stayed Home",
-"Fukushima's 40-Year Cleanup Keeps Slipping. Now What?",
-"Dubai's New Airport Was Planned for 160M. It Got 1.6M"
-]
-},
-{
-"id": "UCAwWWHSC-jAorB2mgSwF6wg",
-"name": "Firos Khan",
-"country": "",
-"about": "Welcome to **MEGA STRUCTURES** — where engineering meets the impossible. 🏗️🌍  Explore the world’s most **extraordinary megaprojects, massive structures, and eng",
-"titles": [
-"The 100,000 Year Nuclear Tomb Can This Underground Vault Survive Forever",
-"The Insane 18 km Tunnel Under the Baltic Sea  Fehmarnbelt Megaproject",
-"Why China is Building a $50B Railway Through the Clouds",
-"The $20B Sinking Airport: How 900 Hydraulic Jacks Save Kansai",
-"AMERICA NEVER FAILS 🇺🇸  The Impossible Hoover Dam Bypass Bridge  900 Feet Above the Colorado River",
-"JEDDAH TOWER The Impossible 1 Kilometer Skyscraper That Nearly Failed!",
-"What Happens When a Mega Dam Faces a Massive Earthquake",
-"Inside the DOOMSDAY VAULT The Arctic's Secret Seed Fortress!",
-"How Mega-Platforms Survive the Ocean’s Most Violent Waves",
-"Inside Tokyo’s Underground Flood Fortress 🇯🇵  The Engineering Marvel Beneath Japan"
-]
-},
-{
-"id": "UCB3FWlfe8mIEUyux1VlvTwQ",
-"name": "ProtoFauna",
-"country": "United States",
-"about": "Welcome to ProtoFauna.  We reconstruct the complete history of animal life on Earth—from Earth's earliest microscopic organisms 550 million years ago to the ape",
-"titles": [
-"How This 90-Foot Dinosaur Turned Its Tail Into a 70 MPH Weapon | Diplodocus ",
-"The 2-Ton Armored Boulder of the Permian | Scutosaurus",
-"Why No Jurassic Predator Could Touch This 40-Foot Giant | Brachiosaurus",
-"Why Nothing Could Escape This 50-Foot Cretaceous Sea Monster | Mosasaurus",
-"Why This 20-Ton Hornless Rhino Dwarfed Every Mammoth | Paraceratherium ",
-"Surviving Extinction: The Great Dying to the Dawn of Dinosaurs | Full Documentary",
-"Why This 1-Ton Hoofed Beast Had the Biggest Predator Skull on Land | Andrewsarchus",
-"Why This 60-Foot Terror Whale Hunted Other Whales | Basilosaurus",
-"Why This 42-Foot Monster Snake Ruled the Earth After Dinosaurs | Titanoboa ",
-"Conquest of Land: 375 to 290 Million Years Ago | Full Documentary"
-]
-},
-{
-"id": "UCBGTgMDKUAQknUyzMteLH8g",
-"name": "HOA FILES",
-"country": "United States",
-"about": "Welcome to HOA FILES! 🏡⚖️  Behind every peaceful neighborhood lies a story waiting to be uncovered.  At HOA FILES, we bring you gripping, cinematic stories of H",
-"titles": [
-"I Inherited a Mountain Resort, HOA Collected Rent for 10 Years—Then I Found What They Owed Me!",
-"I Inherited 240 Acres — HOA Built a $4.8M Golf Course and Clubhouse on My Ranch!",
-"HOA Tried to Control My 5,100-Acre Lake — Then an Old Map Changed Everything!",
-"I Inherited My Uncle's 186-Acre Ranch — HOA Built 4 Rental Cabins on My Land!",
-"I Inherited My Father’s Private Road — Then a 60-Year-Old Letter Revealed the HOA’s Big Mistake!",
-"I Inherited a 1140-Acre Estate — Then the HOA Learned Their Private Golf & Clubhouse Were on My Land",
-"HOA Said NO Christmas Lights Before Thanksgiving—Then I Found What the HOA Forgot It Owned!",
-"I Bought 11,500 Acres Outside the HOA — They Had No Idea I Owned Their Only Bridge!",
-"Our HOA Drained a 50-Year-Old Lake — What They Found Made 84 Homeowners Millionaires!",
-"I Bought a Historic Golf Course at 69: Here Is What I Learned | A Secret Reality Check"
-]
-},
-{
-"id": "UCBHrmJfNDdmn_2glG23Ts1w",
-"name": "The Unwritten Atlas",
-"country": "",
-"about": "",
-"titles": [
-"This Park Sits Inside a SLEEPING SUPERVOLCANO! 8 TERRIFYING Secrets of Yellowstone",
-"What Is Lake Mead HIDING Beneath Its Water? 15 Secrets the Drought Revealed",
-"Bodie — the town the state KEEPS BROKEN on purpose! 18 DARK secrets",
-"The STRANGEST Rock in the West Was Named After the Devil by Mistake! 9 Secrets of Devils Tower",
-"Colorado River: The Experiment That BROUGHT IT BACK! 14 CHILLING Secrets of a Dry Delta",
-"What Is HIDDEN Under the Quabbin? 17 DARK Secrets of Massachusetts",
-"The Great Lakes SWALLOWED 12 Ships in 4 Days! 16 DARK Secrets of the White Hurricane",
-"The Great Lakes Are HIDING 6,000 SHIPS! 13 DARK Secrets",
-"The HOTTEST PLACE on Earth Is HIDING SOMETHING! 12 CHILLING Secrets of Death Valley",
-"Monte Sierpe: 5,200 HOLES Nobody Can EXPLAIN! 10 DARK Secrets"
-]
-},
-{
-"id": "UCBKuvYdJhnjw5G2rwhj1eLA",
-"name": "Old World Living",
-"country": "Brazil",
-"about": "Exploring how people lived, built, and survived in the Old World .",
-"titles": [
-"Bad Neighborhoods in Victorian England",
-"Inside Britain's Forgotten Back to Back Houses",
-"Bad Neighborhoods in Tudor England",
-"Inside Henry VIII’s Big English Castle 🏰 45,000m2/484,000sqft",
-"Could Marie Antoinette’s Versailles Be Built Today?",
-"Every British House Style From Tudor to Edwardian Explained",
-"Early American Home Features Were Absolutely Bizarre",
-"Where Did Americans Live Before McMansions Existed?",
-"The Deadliest Jobs of the Industrial Era",
-"Beautiful Buildings With a Brutal Purpose: The Forgotten Victorian Workhouses"
-]
-},
-{
-"id": "UCBQwX8MLPckvO3frip_x2lg",
-"name": "Splot",
-"country": "United States",
-"about": "Get to know America, one state and city at a time. Discover places you’ve never heard of, compare the cost of living, and find out why people are moving.  We ex",
-"titles": [
-"9 Arizona Towns About to Boom - Buy Before Everyone Finds Out",
-"10 Florida Towns Where Finished Homes Are Rotting With No Buyers (2026)",
-"10 Affordable New Mexico Towns Retirees Wish They'd Found Sooner",
-"16 Underrated Arizona Towns Retirees Are Discovering Before Everyone Else",
-"9 Texas Places That Look Like They Belong in the Caribbean",
-"10 California Cities You'll Wish You Moved to Sooner",
-"10 Beautiful Mountain Towns That Are Still Surprisingly Cheap",
-"7  Texas Towns Where Finished Homes Are Rotting With No Buyers (2026)",
-"10 Cheapest States in America Where $1,000 a Month Still Goes Far",
-"10 Freest States in America—Where the Government Actually Leaves You Alone"
-]
-},
-{
-"id": "UCBXHcQiD1L-qzhN_82PSTeg",
-"name": " History of the 906",
-"country": "United States",
-"about": "This channel is about the upper peninsula of Michigan history everything from mining, historic crimes, Rail roads, Ghost towns and anything in-between. hope you",
-"titles": [
-"The Pulpwood Era Upper Peninsula Logging History",
-"Upper Peninsula Logging After 1980 Upper Peninsula Logging History, Episode 7",
-"When Logging Went Mechanical Upper Peninsula Logging History",
-"Where the Wood Goes Upper Peninsula Logging History",
-"The Logging Railroads of the Upper Peninsula",
-"The Dollar Bay Witch Murder of 1938 | The Killing of Marian Doyle",
-"The 1912 Trout Lake Train Wreck Soo Line Train No  7",
-"Pequaming, Michigan | Henry Ford’s Lost Sawmill Town",
-"When Ford Logged the U P  Michigan’s Lost Automotive Lumber Empire",
-"Shelldrake, Michigan The Lost Sawmill Town Of Whitefish Bay"
-]
-},
-{
-"id": "UCBhRFCi3_K02gn0xR-j5lKg",
-"name": "WONDERCLUE",
-"country": "United States",
-"about": "🌎 **WELCOME TO WONDERCLUE — WONDERING THE IMPOSSIBLE!**  Ever wondered how the impossible becomes reality? Discover incredible engineering marvels, massive mega",
-"titles": [
-"How Could Japan Keep a 96,000 km Cable in Space?",
-"How They Built Hoover Dam 2 Years Early | Full Documentary",
-"How Did Egypt Build a River in the Middle of the Sahara Desert?",
-"How does Volvo build electric and diesel trucks on the same assembly line?",
-"How the Entire US Power Grid Stays in Sync?",
-"How A Hair Thin Glass Fibers Carry the World's Internet?",
-"How Humanoid Robots Are Learning to Work Like Humans?",
-"How Starlink Turns Space Into an Internet Network?",
-"How America Built an Airport That Never Stays in One Place?",
-"How Far Can We Dig Beneath the Earth's Surface?"
-]
-},
-{
-"id": "UCBiX-9z92SIkMerxZnqXHzQ",
-"name": "Snoozy Science",
-"country": "United States",
-"about": "Welcome to Snoozy Science, where science slows down.  Long-form documentaries about dangerous places, volcanoes, prehistoric Earth, the deep ocean and space, to",
-"titles": [
-"The Eruption 500x Stronger Than Hiroshima That No Warning System Could Detect",
-"Why Earth’s Deepest Lake Gets Stranger the Deeper You Go: Lake Baikal",
-"The Forgotten Megaquake That Shifted Earth's Axis and Shortened the Day",
-"The Deadliest Volcano of the 20th Century Is Waking Up Again",
-"The Deadliest Freshwater Lake on Earth: Lake Victoria",
-"The Eruption That Froze People into Statues in Seconds: Guatemala 2018",
-"Why the Appalachian Rainforest Gets Deadlier the Deeper You Go",
-"Gold Isn’t From Earth — Where It Actually Came From Is Terrifying",
-"The Monsters Lurking Beneath Papua New Guinea’s Rivers",
-"Why Scientists Still Can’t Explain Wyoming’s Devils Tower"
-]
-},
-{
-"id": "UCBkmdjhVy3isxFx3M1CDESA",
-"name": "Atlas Archive Stories",
-"country": "",
-"about": "Welcome to Atlas Archive Stories—where the places, products, people and ideas that shaped our world come back to life.  From famous brands and remarkable invent",
-"titles": [
-"20 Abandoned Hospitals and Asylums and What Happened Inside Them",
-"20 Stores Every American Family Visited Before Shopping Malls Took Over",
-"25 Lost American Products Your Grandparents Knew by Heart (NO AI)",
-"12 Terrifying Caves and the Reason Each One Is Now Closed",
-"15 Abandoned Airports and Why They Closed",
-"15 Abandoned Theme Parks and What Went Wrong",
-"20 Abandoned Factories and What They Used to Make",
-"These 20 Canals, Dams and Bridges Built American Industry",
-"30 Made-in-USA Products Forever Connected to One American City",
-"25 Five-and-Dime Stores That Once Ruled Main Street America — Then Vanished"
-]
-},
-{
-"id": "UCC2u79SjY_40blpl9qSd4fA",
-"name": "Historic Pix",
-"country": "United States",
-"about": "",
-"titles": [
-"World War 2 D Day 1944 First Wave Omaha Beach in Normandy, France. (Colorized)",
-"31 BEFORE AND AFTER Photographs (Historical Pictures)",
-"1940s: New England Town | Home Video Recording",
-"Enfants du Vietnam (1900) – A Rare Glimpse of Childhood in Colonial Vietnam",
-"The ENTIRE History of WW2 in 19 Minutes",
-"All Footage of Omaha Beach & D-Day, World War 2, 1944 in Normandy, France [4k, 60fps]",
-"Hindenburg Disaster [4K, 60fps] - HD Colorized & Upscaled",
-"WW2: Real Footage | Preparing for D-Day, 1944 (Colorized & Upscaled)",
-"WW2: Real Footage | D-Day Landings 1944 (Colorized & Upscaled)",
-"World War 2 D-Day Landings in Normandy, France (June 6th, 1944)"
-]
-},
-{
-"id": "UCCGbgc_FOOtNG8jiuVf4Sgg",
-"name": "LostInventions",
-"country": "India",
-"about": "",
-"titles": [
-"What Happened to the Liberty Ship Engine The Obsolete British Steam Design That Built 2,710 Ships",
-"What Happened to the Triple Expansion Steam Engine",
-"What Happened to the Victory Ship Engine   The Turbine That Replaced the Liberty's Old Steam Design",
-"What Happened to the Iowa Class Reduction Gears The Giant Gears That Let America's Last Battleships",
-"What Happened to Titanic's Engines, The Turbine That Could Only Go Forward",
-"What Happened to the Voith Schneider Propeller The 1920s Egg Beater Drive That Still Moves the World",
-"What Happened to the Uniflow Steam Engine The German Idea That Drives a Lake Michigan Car Ferry",
-"What Happened to Doxford Engines",
-"What Happened to The Knight double-sleeve-valve engine?",
-"What Happened to Railroad Friction Bearings"
-]
-},
-{
-"id": "UCCRQneGez7F3Q4ZV93czWkw",
-"name": "Where America Went for Fun",
-"country": "United States",
-"about": "Welcome to Where America Went for Fun, a fully owned media property. All content is original and produced exclusively by our team. We explore lost amusement par",
-"titles": [
-"40 Secrets of 1970s Carnival Games That Players Never Knew",
-"40 Things 1970s Carnival Workers Knew That Visitors Never Did",
-"50 Things Every 1970s Bowling Alley Had That Have Completely Disappeared",
-"40 LOST Roadside Attractions American Families Once Drove Hours to See",
-"25 Carnival Prizes 1970s Kids Spent Their Last Dollar Trying to Win",
-"20 Pool Hall Characters 1970s Regulars Never Forgot",
-"25 Code Words 1970s Carnival Workers Used Right in Front of You",
-"25 Secrets Behind 1970s Carnival Sideshows That Fooled the Crowds",
-"30 Tricks 1970s Pool Hustlers Used to Make You Think You Could Win",
-"30 Things 1970s Carnival Ride Operators Knew That Riders Never Did"
-]
-},
-{
-"id": "UCCTVvey2OhpYno2CNacPnxw",
-"name": "The History Untold",
-"country": "",
-"about": "Untold stories from history — the deaths, disappearances and decisions the official record leaves out. Every claim is checked against the record; fact and rumou",
-"titles": [
-"2 Million Dead? The Hidden Death Toll of Australia's Colonisation",
-"Who Killed Lal Bahadur Shastri? The Tashkent Mystery (1966)"
-]
-},
-{
-"id": "UCCYLOAEIUYJrVc9m7IpYLDw",
-"name": "spark jikin",
-"country": "",
-"about": "",
-"titles": [
-"Super Tornado :  Documentary on the World's Biggest and Most Deadly Tornadoes",
-"The Panama Canal :  Documentary on the Construction of the Panama Canal (Full Documentary)",
-"The Deadly Fever :  Documentary on America's Yellow Fever Disaster (Full Documentary)",
-"SR-71 Spy Plane : Documentary on the Development of the Lockheed SR-71 Blackbird",
-"The New Theory of Evolution : Documentary on the Evolving Theory of Evolution",
-"Multiverse : Documentary on String Theory, Multidimensional Universe, and the Grand Unified Theory",
-"Underwater Killers : Documentary on Hunters and Prey Under the Sea",
-"History of the Chinese Empire : Documentary on the Empire of China (Full Documentary)",
-"Disaster at Mont Blanc : Documentary on the Mont Blanc Glacier Tragedy",
-"The Deepest Depths of the Ocean : Documentary on the Mariana Trench"
-]
-},
-{
-"id": "UCCZEBvOdc5IqQwrAT-bjECQ",
-"name": "Usta History",
-"country": "",
-"about": " ",
-"titles": [
-"The ENTIRE History of Islam in 17 Minutes",
-"The ENTIRE History of the Philippines in 17 Minutes | How a Colony Became a Country",
-"The ENTIRE History of Somalia in 17 Minutes",
-"The ENTIRE History of Buddhism in 17 Minutes",
-"The ENTIRETY of the Vietnam War, Explained",
-"The ENTIRE History of Italy in 17 Minutes",
-"The ENTIRE History of Australia in 17 Minutes",
-"The ENTIRE History of Germany in 17 Minutes",
-"The ENTIRE History of China in 17 Minutes",
-"The ENTIRE History of Iran in 17 Minutes"
-]
-},
-{
-"id": "UCC_f9ORdpoAEaac7PutKnSw",
-"name": "Dark Americana",
-"country": "United States",
-"about": "Dark Americana uncovers the darkest, strangest, and most forgotten true stories from American history — vanished colonies, deadly disasters, Wild West legends, ",
-"titles": [
-"The Gunfight Never Happened in the O.K. Corral | Tombstone 1881",
-"The Oil Leases Were Legal. The Bribes Sent Him to Prison | 1921",
-"Eight Minutes: A Tent Soaked in Gasoline Killed at Least 167 | 1944",
-"She Could Hear the Ship. The Ship Could Not Hear Her. | Earhart 1937",
-"The Fox Sisters: Two Girls Who Talked to the Dead",
-"The Cardiff Giant: A 10-Foot Fake That Fooled America",
-"Famous for Capone, He Couldn't Catch This Killer | Cleveland 1935",
-"Arrested in 90 Minutes Over a Missing Plate | Oklahoma City 1995",
-"Three Clues Caught the Night Stalker — Shoe, Bullets, Fingerprint",
-"The Only Man Who Could Explain It Was Murdered on Live TV | JFK 1963"
-]
-},
-{
-"id": "UCChsrgFQ6faQYaWXgjvVMyg",
-"name": "The Silent Cosmos – David Attenborough",
-"country": "United States",
-"about": " Welcome to The Silent Cosmos – David Attenborough! 🚀  Explore the endless beauty of space with mesmerizing cosmic ambience, deep space sounds, and breathtaking",
-"titles": [
-"One Year Without Sunlight: Earth Freezes",
-"The Great Attractor: Something Massive Is Pulling Our Galaxy Toward It",
-"It's Over: How the Sun Will Die and What Will Happen to Earth",
-"You Are Made of Ancient Stars",
-"23 Hidden Black Holes Revealed — ESA's Biggest Map of the Milky Way",
-"Pakistan Makes History! The First Pakistani Astronaut in Space",
-"BepiColombo Survived Mercury! The Software Glitch That Nearly Ruined the Mission",
-"The Moon Landing Was Real - Here's the Proof (Apollo 11, 1969)",
-"Where Did the Oxygen Go? 37 Galaxies Have a Cosmic Mystery",
-"Is There Life Beneath Europa's Frozen Surface?"
-]
-},
-{
-"id": "UCD2-k56r1PV3MVcmCIVmVtA",
-"name": "Tremor & Tide",
-"country": "Mexico",
-"about": "Tremor & Tide tells the stories of Earth's most extreme moments: the ones that happened long before us, the ones we lived through, and the ones scientists are w",
-"titles": [
-"Why Was Hunga Tonga So Powerful? The Answer Was Underwater",
-"What Caused the Permian Extinction? It Wasn't the Lava",
-"The Ice Age Flood That Reshaped the Northwest in Days",
-"How Strong Can an Earthquake Get? Earth Has a Limit",
-"La Palma Erupted for 85 Days. Why No Mega-Tsunami?",
-"What Caused the Dust Bowl's Worst Storm? Black Sunday 1935",
-"Why Did Mexico City Shake So Hard in 1985? Blame the Lake",
-"Could the Power Grid Survive the 1859 Solar Storm?",
-"How Loud Was Krakatoa? The Proof Is on Paper",
-"What Lives at the Bottom of the Mariana Trench?"
-]
-},
-{
-"id": "UCDK1PuUp5PgHPgVQ-drVGWA",
-"name": "Once A Garage",
-"country": "United Kingdom",
-"about": "Every giant company started small, sometimes in a garage.  Once A Garage tells the real stories behind the world’s biggest brands. We cover how they started, th",
-"titles": [
-"The ENTIRE History of WWE in 29 Minutes",
-"The ENTIRE History of NFL in 27 Minutes",
-"The ENTIRE History of Basketball In 25 Minutes",
-"The ENTIRE History of Marvel Studio in 24 Minutes",
-"The ENTIRE History of DC in 26 Minutes",
-"The ENTIRE History of ECW in 25 Minutes",
-"The ENTIRE History of Baseball in 27 Minutes",
-"The ENTIRE History of WCW in 25 Minutes",
-"The ENTIRE History of GTA in 23 Minutes",
-"The ENTIRE History of Kung Fu in 26 Minutes"
-]
-},
-{
-"id": "UCDiaOmfWc6fSpBFefXvjwhw",
-"name": "Scribbology",
-"country": "United States",
-"about": "What's really going on inside the stuff you use every day. We sketch it out piece by piece until it clicks. Subscribe for weekly videos and daily shorts.  ",
-"titles": [
-"7 Physics Facts That Sound Fake (But Aren’t)",
-"How The Cloudy Liquid Everyone Wanted to Throw Out Became Kevlar",
-"Cures That Hurt: When Harm Looked Like Healing",
-"How Toys Ended Up Changing Daily Life",
-"Engineering Disasters That Started as Sensible Fixes",
-"How Do Astronomers Find Things They Can't See?",
-"Can an Engine Run Without Air? Rockets, Jets and Turbos Explained"
-]
-},
-{
-"id": "UCDpSKBB8cwGVPuCqKKTQemg",
-"name": "Sketchbook USA",
-"country": "",
-"about": "Welcome to Sketchbook USA — American history, drawn to life!  We tell the ENTIRE history of America's biggest subjects — the American Revolution, the Civil War,",
-"titles": [
-"The ENTIRE History of California in 50 Minutes",
-"The ENTIRE History of the Wild West in 50 Minutes",
-"The ENTIRE History of New York in 50 Minutes",
-"How Did America Build the World's Strongest Navy?",
-"Why Did One Speech Keep Europe Out of America?",
-"Why Did America Sink Its Fastest Ship on Purpose?",
-"Why Do Americans Really Celebrate Thanksgiving?",
-"The ENTIRE History of Prohibition in 50 Minutes",
-"The ENTIRE History of the Gold Rush in 50 Minutes",
-"The ENTIRE History of Texas in 50 Minutes"
-]
-},
-{
-"id": "UCDvNt0tCNxRpLiHCWAobAdA",
-"name": "Topex ",
-"country": "United States",
-"about": "🎬 Welcome to Topex – Ranking the World, One List at a Time! 🌍  At Topex, we uncover the most fascinating facts, stories, events, and personalities from around t",
-"titles": [
-"The Untold Story of Air Supply – How Two Struggling Musicians Conquered the World",
-"The Dark Mystery Behind The Shangri Las’ Tragic Story",
-"The Secret Pain Behind Karen Carpenter That Shocked the World",
-"How One Song Turned The Beatles Into Rock Legends",
-"Cassette Tapes & Mixtapes The Lost Art of Sharing Music",
-"Before Spotify 9 Ways People Discovered New Music",
-"Teen Bedrooms in the 1970s The Music, Posters and Memories We Never Forgot",
-"9 Songs That Take You Straight Back to Them",
-"The Heartbreaking Journey Of The Crystals And The Dark Shadow Of Phil Spector",
-"Motown’s First #1 Hitmakers… Then Erased"
-]
-},
-{
-"id": "UCDytilf8lhg8QuIy-gVE27w",
-"name": "Forgotten Iron Docs",
-"country": "United States",
-"about": "Welcome to Forgotten Iron Docs.  Here, we uncover forgotten historical events, extreme engineering missions, and the untold stories of heavy machinery and survi",
-"titles": [
-"Hoover Dam's Forgotten Iron Graveyard: 89 Machines Abandoned in 1936",
-"Bitterroot Mountains 1937: How One Man Cut 200 Miles of Road in 144 Days",
-"They Tried to Walk a 1954 Giant Out of the Mud After 20 Years",
-"1954 Page 721 Dragline: Dead for 20 Years — Can We Get It Running?",
-"Why a 9-Million-Lb Coal Shovel Was Buried in Kentucky",
-"Why 74 Mining Giants Were Left in a Desert Ghost Yard",
-"Why This 1881 Forest Machine Was Deadlier Than Any Saw",
-"The 1914 Train So Strong It Ripped Freight Cars Apart",
-"Why 1923 Steam Shovels Like This Vanished Forever",
-"100,000-Lb Big Bud vs. Today's 913 HP John Deere 9RX"
-]
-},
-{
-"id": "UCE2t7nHuJ38sLaXGDgXZ7uw",
-"name": "Discovering Wisconsin",
-"country": "United States",
-"about": "Welcome to Discovering Wisconsin, your everyday guide to finding the best places to live in the Badger State. From charming small towns and peaceful retirement ",
-"titles": [
-"17 FORBIDDEN Places in Wisconsin You're Not Allowed To Visit",
-"The Best Old-School Meat Markets in Wisconsin (and why)",
-"12 Creepiest Towns in Wisconsin - Documented Cases Only",
-"Why Wisconsin Is the Opposite of Most U.S. States",
-"The Dark Story of Wisconsin's Most Famous Resort Town: The Wisconsin Dells",
-"Wisconsin Is About To Have A VERY Strange Winter...",
-"10 Legendary Small-Town Wisconsin Supper Clubs Worth Driving Hours For",
-"15 Wisconsin Towns That Are Slowly Dying (And Why)",
-"The Last 12 Great Polish Kitchens in Wisconsin (#1 Isn't Where You'd Expect)",
-"The BEST Hole-in-the-Wall Wisconsin Burger Joints That Beat Every Chain"
-]
-},
-{
-"id": "UCEDfvk8alhoUzhT21SNPxsA",
-"name": "Structures Untold",
-"country": "",
-"about": "",
-"titles": [
-"Why London Demolished Its Grandest Palaces",
-"Why Britain Destroyed Its Own Country Houses",
-"The London We'll Never See Again",
-"The Berlin We'll Never See Again | 5 Lost Architectural Wonders",
-"The London Landmarks That No Longer Exist",
-"London's Lost Palaces: Part 2",
-"The San Francisco We'll Never See Again",
-"The Lost Mansions of Fifth Avenue",
-"The Paris We'll Never See Again",
-"The Soviet Palace That Was Too Ambitious to Build"
-]
-},
-{
-"id": "UCEUmOrGKRzsPpHkrZ4AooKQ",
-"name": "Walter Reed--Woodworking",
-"country": "",
-"about": "Want every strong, clever corner joint in one place instead of guessing at the bench? 45 Genius Wood Corner Joints Every Carpenter Should Know is the complete s",
-"titles": [
-"Geologist Just Out What Hamilton, Ontario Is Hiding",
-"Geologist Just Found Out What Southwestern Ontario Is Hiding",
-"Eastern North Carolina Is Hiding Something Nobody Talks About",
-"Geologist Just Found Out What Vancouver Island Is Hiding",
-"The East Midlands Is Hiding Something Nobody Talks About",
-"Yorkshire Is Hiding Something Nobody Talks About",
-"West Virginia Is Sitting On the Most Valuable Land in Human History",
-"Central Florida Is Hiding Something Nobody Talks About",
-"Indiana Is Hiding Something Nobody Talks About",
-"Southeast Michigan Has a Geographic Secret Nobody Talks About"
-]
-},
-{
-"id": "UCEVfX3Gi1JXQTZeeL9GSQEQ",
-"name": "Easy Documentary Knowledge",
-"country": "France",
-"about": "🌟 Welcome to Easy Documentary Knowledge – Your gateway to the world of discovery and learning! 📚🌍  Embark on an exhilarating journey through the realms of scien",
-"titles": [
-"Inside the Mennonites: The Hidden Society That Refuses Modern Life - Full Documentary",
-"Japan's Darkest Day: The Earthquake, Tsunami and Nuclear Meltdown - Full Documentary",
-"The World’s Most Dangerous Volcanoes: Where Will the Next Disaster Strike? - Full Documentary",
-"Yakutsk: The World’s Coldest City Faces Disaster - Full Documentary",
-"The Next Global Disaster: Could The Day After Tomorrow Become Reality? - Full Documentary",
-"Scientology Exposed: The Secrets Behind Hollywood's Most Controversial Church - Full Documentary",
-"Jehovah's Witnesses: The Dark Side of a Global Religious Empire - Full Documentary",
-"Inside LEGO: The Secrets of a Billion-Dollar Empire - Full Documentary",
-"The Mormon Church: Inside a World of Secret Rituals and Billions - Full Documentary",
-"The Freemasons: What Really Happens Behind Closed Doors? - Full Documentary"
-]
-},
-{
-"id": "UCEnvwdpvVn-vGjtBjgjtOrA",
-"name": "Throughput",
-"country": "United States",
-"about": "Throughput explains the physical systems the world runs on.  Every video takes one real industry — shipping, steel, mining, machine tools, freight, energy, manu",
-"titles": [
-"The Giant Steel Forgings Behind the Nuclear Power Comeback",
-"Why the Grid Is Waiting Years for These Giant Transformers",
-"The Rare Earth Bottleneck - Why the World Is Struggling to Catch Up to China",
-"The Giant Floating Docks That Lift Ships Out of the Ocean",
-"Why America Built Submarines on a Lake",
-"Your Toothpaste Is Made of the Same Black Sand as a Fighter Jet",
-"The secret to modern chips? Water cleaner than you've ever seen",
-"The Wind Turbines Growing Faster Than the Ships Built to Install Them",
-"Why Your Food Depends on Natural Gas Prices",
-"Why LNG Carriers Are the Most Important Ships You’ve Never Heard Of"
-]
-},
-{
-"id": "UCEoEMlLE1o27-y66sIRVxsQ",
-"name": "HiddenHistoryForSleep",
-"country": "Norway",
-"about": "Welcome to HiddenHistoryForSleep  I'm your tired old teacher, guiding you through history’s forgotten storms, Great Lakes shipwrecks, and frontier survival stor",
-"titles": [
-"Why Lake Erie is the Deadliest of Them All",
-"The Real Reason Ships Sink in the Great Lakes",
-"Why The Great Lakes Are Deadlier Than The Ocean",
-"The Terrifying Mountain Hidden Beneath Lake Superior",
-"What We Would See If We Drained the Edmund Fitzgerald",
-"What Lies at the Deepest Point of Every Great Lake?",
-"America's Most Violent Lakes: The Dark History of the Edmund Fitzgerald",
-"The Ancient Discovery Divers Found Under Lake Huron",
-"Why Lake Erie Still Terrifies Scientists",
-"Lake Erie Is Hiding Something Nobody Talks About"
-]
-},
-{
-"id": "UCEok2wY_h5OBJ6qrK_23W7w",
-"name": "Deep Documentary",
-"country": "India",
-"about": "🎥 Welcome to Deep Documentary! Friends We dive deep into the world's most mysterious, historical, and shocking true stories. From unsolved crime cases and major",
-"titles": [
-"The Greatest Prison Escape In History। Deep Documentary",
-"\"THE CONJURING: Face-to-Face with Terror | The Real Perron Family Pictures💀।Deep Documentary",
-"World’s Most HAUNTED Doll | Real Story of Annabelle | Deep Documentary",
-"Deep Sea Mysterious That Science Can't Explain! Deep Documentary",
-"एक रहस्यमय भूतिया घर। जहां रहते है 200 से अधिक आत्मा। Sarah Winchester Horror। Deep Documentary",
-" INDIA's BIGGEST* Mysterious CASE | (2001) Haryana।DeepDocumentary।",
-"INDIA's BIGGEST* Mysterious CASE | (1992) Ajmer Rajasthan।  Deep Documentary",
-"The Amityville Horror(1979) | Hollywood Biggest Unsolved Horror Story? Deep Documentary",
-" 350 students drowned and lost their lives in the sea. Deep Documentary।",
-"Halala Documentary in Islam। The Untold Truth of Islamic Culture– Full Documentary। Deep Documentary"
-]
-},
-{
-"id": "UCEpZdpr0nUBqvvkCb4CsFUw",
-"name": "Imperium History",
-"country": "Pakistan",
-"about": "Every nation has a story. Every empire has a rise and a fall. And every war leaves behind events that change the course of history forever.Welcome to Imperium H",
-"titles": [
-"The Entire History Of RUSSIA In 45 minutes",
-"The California Gold Rush: The Entire History (1848–1855) | Documentary",
-"The Civil War: How America Nearly Destroyed Itself | The ENTIRE History",
-"The ENTIRE History of US Wealth in 9 minutes. #History #US",
-"How America Took 55% of Mexico's Land | Manifest Destiny | The ENTIRE History",
-"Andrew Jackson: The President Who Changed America | Full Documentary",
-"Could America Survive? The First 6 Presidents | The ENTIRE History",
-"How the U.S. Constitution Was Created (1783–1789) | Full Documentary | Entire History",
-"How America Escaped the British Empire | The Entire History of the American Revolution",
-"The Entire History of the CIA (1941–Today)"
-]
-},
-{
-"id": "UCEvci7TmHR1DoO1EIlDPjpw",
-"name": "Strong Information",
-"country": "India",
-"about": "Welcome to StrongInformation ! 🌍  Your ultimate destination for powerful, gripping, and deeply inspiring documentaries. At Strong Docs, we bring incredible real",
-"titles": [
-"LOST CIVILIZATIONS OF THE ANCIENT WORLD I THEIR RISE, FALL & HIDDEN Mysterious (In Just  25minutes)",
-"HOW THE WORLD'S STEAM TRAINS WERE BUILT ~ AND CHANGED EVERYTHING | 2D ANIMATED DOCUMENTARY",
-"HOW 10,000 PEOPLE LIVE IN THIS FLOATING CITY | The World’s LARGEST CRUISE Ship",
-"How China Built a Highway Under the Sea — And How It Survives Water Pressure",
-" AT ALASKA -45°C: ONE NIGHT of a TRAIN ENGINEER ",
-"BURJ AL ARAB: HOW DUBAI BUILT A $1B HOTEL ON OPEN WATER (IMPOSSIBLE ENGINEERING)",
-"WHAT IF WE TURNS SAHARA INTO A FOREST?",
-"HOW ENGINEERS PUMP WATER 828 METERS INTO THE SKY ",
-"HOW 10,000 PEOPLE LIVE ON A GAINT LUXURIOUS CRUISE SHIP IN THE MIDDLE OF THE OCEAN!",
-"HISTORY OF THE WORLD FIRST BIGGEST TANK EVER BUILT HITLER’S 188-TON MONSTER !"
-]
-},
-{
-"id": "UCF5fxUGHNBoNa5QlBeOAt2g",
-"name": "Hackley Historian",
-"country": "Pakistan",
-"about": "Every nation has a story. Every empire has a secret. And behind every historical event, there's a story worth telling!  Welcome to Hackley Historian – where his",
-"titles": [
-"The ENTIRE History of the AZTEC Empire in 26 Minutes",
-"The ENTIRE History of the COMANCHE Empire in 43 Minutes",
-"The ENTIRE History of TEXAS in 41 Minutes ",
-"The ENTIRE History of the VEITNAM WAR Explained in 27 Minutes"
-]
-},
-{
-"id": "UCFBK-ETmqkuJ8kyzWSP8gpg",
-"name": "Then the Doors Closed",
-"country": "",
-"about": "Welcome to **Then the Doors Closed** — where we uncover the stories behind the things America once loved, and discover what happened when they disappeared.  Fro",
-"titles": [
-"The Real Reason Kodak Disappeared It Wasn't the Digital Camera",
-"The Real Reason Toys R Us Disappeared It Wasn't Amazon",
-"The Real Reason Pan Am Disappeared || It Wasn't the Oil Crisis",
-"The Real Reason Woolworth's Disappeared || It Wasn't Walmart"
-]
-},
-{
-"id": "UCFGbFxED1ZssIePFzToxRxA",
-"name": "Atlas One",
-"country": "Netherlands",
-"about": "Welcome to Atlas One - your destination for high-quality documentary films about the world around us.  Every documentary explores the stories behind our planet,",
-"titles": [
-"He Was Left Behind on a Deserted Island for 4 Years",
-"Two Men Survived 2 Years in the Desert: True Survival Story",
-"16 Months Alone on a Deserted Island After Escaping Pirates",
-"18 Months Stranded on a Remote Island: The General Grant Shipwreck",
-"Their Ship Sank. They Spent 8 Months Fighting to Survive",
-"150 People Survived a Shipwreck. Their Only Hope Was a Deserted Island Sailors Feared",
-"26 Years on a Deserted Island: The Man Who Refused to Be Rescued",
-"The Fishing Trip That Turned Into a 9 Month Survival Nightmare",
-"3 Years in the Arctic: The Expedition That Became a Fight for Survival",
-"2 Years Alone on the Island of Demons: The Woman Who Survived"
-]
-},
-{
-"id": "UCFHCIwkD234jVg_JActeEvg",
-"name": "WhenYouSruggleToSleep",
-"country": "South Korea",
-"about": "A quiet journey into a forgotten past, for the nights you struggle to sleep.  This is a sleep history channel that tells the story of Korea's ancient past in a ",
-"titles": [
-"[History for Sleep] Prologue: In Search of a Lost History | Meeting Hwanung at Neunggatan EP.01",
-"[잠 안올 때 듣는 역사] 잠들기 전, 5천년 전으로 | 능가탄에서 환웅을 만나다",
-"[History for Sleep] 10,000 Years Ago, Bakdal Plain (Part 1) | Meeting Hwanung at Neunggatan EP.02",
-"[Korean History for Insomnia] Episode 2: Who were the Hwan Tribe? ② | Meeting Hwanung at Neung-ga...",
-"[Korean History for Sleep] Who Were the Hwan People Pt.1 | Meeting Hwanung at Neunggatan EP.04",
-"[Korean History for Sleepless Nights] Episode 2: Who Are the Hwan Tribe? ① | Meeting Hwanung at N...",
-"[History for Sleep] Bakdal Plain, 10,000 Years Ago (Part 2) | Meeting Hwanung at Neunggatan EP.03",
-"[잠 안올 때 듣는 역사] 제1화 1만 년 전 밝달평원 ② | 능가탄에서 환웅을 만나다 EP.03",
-"[잠 안올 때 듣는 역사] 제1화 1만 년 전 밝달평원 ① | 능가탄에서 환웅을 만나다 EP.02"
-]
-},
-{
-"id": "UCFN6r1FAzIoza_XHKmvIz2Q",
-"name": "Medieval Sisters",
-"country": "United States",
-"about": "",
-"titles": [
-"What Christmas Morning Was REALLY Like for Servants of a Victorian Great House",
-"How Rich Families Survived Freezing Winters in Victorian Mansions",
-"How Victorian Servants Survived Freezing Nights in the Attic",
-"What Victorian Great Houses Did With Servants Who Grew Too Old to Work",
-"How Victorian Servants Kept a Snowed-In Mansion Alive During the Great Blizzard of 1891",
-"How Victorian Laundry Maids Washed a Great House's Linen in Freezing Winter",
-"How Did Medieval Monks Survive Winter Inside Freezing Stone Monasteries?",
-"How Victorian Servants Prepared a Great House for Christmas While the Family Slept",
-"How Victorian Servants Kept a 40-Room Mansion Warm All Winter",
-"What Ordinary Life Was Like Inside a Victorian Workhouse, 180 Years Ago"
-]
-},
-{
-"id": "UCFYfu-jRFTKZKFe7kEaolOw",
-"name": "Once Grand",
-"country": "United States",
-"about": "Welcome to Once Grand — where America’s forgotten luxury comes back to life.  We explore the grand hotels, historic resorts, magnificent mansions, luxury estate",
-"titles": [
-"Inside America's 12 Largest ABANDONED Gilded-Age Palaces Left Behind",
-"11 American Resorts That Were Once 5-Star — Now Completely Abandoned",
-"Inside America's 10 Most Lavish Megamalls Left to Rot ABANDONED",
-"Investigating The ABANDONED Gilded Age Mansions Where A Dynasty Vanished",
-"Inside 10 ABANDONED Gilded-Age Mansions of Newport: What's Left Today",
-"Inside America's Largest ABANDONED Luxury Resorts | With EVERYTHING Left Behind",
-"America's Most Decayed ABANDONED 5-Star Resort | Left Silent for 30 Years",
-"Inside America's Largest ABANDONED Luxury Hotels | Why Nobody Steps Inside",
-"Inside America's Largest ABANDONED 5-Star Mega-Resort | Grossinger's",
-"Nobody Wants These 11 Five-Star Resorts Anymore — What Went"
-]
-},
-{
-"id": "UCFzF_jPIOHvyqPx_pykIv4Q",
-"name": "Quantayo",
-"country": "Nigeria",
-"about": "Physics, made clear. ⚛️  Quantayo breaks down the big ideas of physics into simple, visual explanations anyone can follow, from Newton's laws and energy to ligh",
-"titles": [
-"Why Test Tubes Don't Crack in Fire (But Your Glass Does)",
-"Why Do Astronauts Float With Almost 90% Gravity?",
-"What Is El Niño? (And Why 2027 Could Be Hot)",
-"Why Is July Summer When Earth Is 5 Million km Farther Away?",
-"All of Physics Explained in 16 Minutes With One Cup of Tea",
-"What Is Gravity, Really? A Clock 33 cm Higher Explains It",
-"In 2029, an Asteroid Will Pass Closer Than Our TV Satellites",
-"Why the Silence of Space Means Humanity Is in Danger",
-"Why Don't Rockets Fly Straight Up? The 28,000 km/h Answer",
-"What Is a Black Hole? 3 Hours to the Edge, Then 12.8 Seconds"
-]
-},
-{
-"id": "UCGAcdi8U6Abtcfgl5jLTGuQ",
-"name": "WBAY TV-2 | Green Bay, WI",
-"country": "United States",
-"about": "Welcome to WBAY's official YouTube channel. WBAY is your First Alert Station for Northeast Wisconsin. Subscribe for local news, weather, health, sports -- infor",
-"titles": [
-"'Mother's Milk': AEW wrestler explains her signature move",
-"Packers-Rams game looms as must-win in crowded playoff race",
-"Wisconsin deer harvest rises 3.3% despite fewer hunters",
-"Packers’ playoff path faces steep climb after loss to Rams",
-"Gov. Evers reflects on his legacy and Wisconsin's next steps",
-"Scammers pose as pastor to trick church members into buying gift cards",
-"One Green Bay couple has housed Gamblers players for 11 years",
-"See how a spacecraft's asteroid impact left a stadium-size crater",
-"Why Brown County says court backlog costs taxpayers $6M a year",
-"Packers call final six games a 'one-game season' after Rams loss"
-]
-},
-{
-"id": "UCGigFHW0CoiqEPTTwxW6GyA",
-"name": "Steel and Ash",
-"country": "",
-"about": "Steel and Ash is a documentary series about the structures and machines that hold the modern world up - and the ones that came down.  Every episode starts with ",
-"titles": [
-"Surfside: The Condo Tower That Fell in 12 Seconds | Champlain Towers South (Full Story)",
-"Costa Concordia: The Salute, the Rock and the Night the Ship Went Down",
-"Challenger Disaster 1986: 73 Seconds, 7 Lost and the O-Ring Warning (Full Story)",
-"Sunshine Skyway 1980: The Bridge a Freighter Broke, 35 Dead (Full Story)",
-"2 ENGINEERS DIED: How the Holland Tunnel Solved the Deadly Air Problem Under the Hudson",
-"602 DEAD: The \"Fireproof\" Theatre That Became a Death Trap",
-"22,000 DEAD: The Panama Canal's Two Failures and How It Was Finally Built",
-"The Dust Bowl: How Plowing the Prairie Created a Black Blizzard (Full Story)",
-"San Francisco 1906: The Earthquake, the Fires and the Insurance Rule (Full Story)",
-"Apollo 1 Fire 1967: Three Astronauts, One Spark, and the Hatch That Would Not Open (Full Story)"
-]
-},
-{
-"id": "UCGm6BsCAzr_UhLkwDAUecQg",
-"name": "Geo Zoom",
-"country": "",
-"about": "Lost ships, crashed planes and forgotten trains — found on Google Earth.  Geo Zoom zooms in from space to the strangest wrecks on our planet and tells the true ",
-"titles": [
-"Why Has Nobody Removed This Ship in 50 Years?",
-"Why Is This Plane Still Sitting in an Arctic Lake?",
-"TV & Living Room Wipe-Down | Satisfying Cleaning Routine",
-"Why Are These Trains Still Rotting in the Arabian Desert?",
-"Who Bombed the Sapona? We Checked the Flight 19 Legend"
-]
-},
-{
-"id": "UCGpfHfM1f2PsTp76lzSaFzA",
-"name": "The Mind Autopsy Docs",
-"country": "United States",
-"about": "True crime, mystery and dark psychology documentaries — one case, one mind, one mystery at a time. New documentaries every week.",
-"titles": [
-"The Woman Who Vanished Over the Pacific — Amelia Earhart's Last Flight",
-"115 People Vanished From an Island — And Left One Word Behind | The Mind Autopsy Docs",
-"Bhopal Gas Tragedy: The Night the Gas Came — The World's Worst Industrial Disaster | Documentary",
-"The Man Who Jumped Out of a Plane With $200,000 — And Vanished"
-]
-},
-{
-"id": "UCGvMsxou8eoJ482jev8I59g",
-"name": "Built in China",
-"country": "",
-"about": "Built in China is a documentary channel about the scale of what China is building, and what it means for the rest of the world.  Ports, power grids, high-speed ",
-"titles": [
-"China’s Steel Replacement Has a Hidden Problem",
-"China's 597-Meter Ghost Tower Is Rotting? The Truth About Goldin 117",
-"China Built Its Cities With Sea Sand. Who Checks the Steel Now?",
-"China Built a 57-Story Skyscraper in 19 Days. Now Look at It.",
-"China Wrapped Its Cities in Foam. Now the Skin Is Falling Off.",
-"Is China's Glass Bridge Boom Already Failing? Was It All a Scam?"
-]
-},
-{
-"id": "UCGzsUJkhouep7OAVCyjNDDw",
-"name": "Onyx Docs",
-"country": "Pakistan",
-"about": "Deep visual dives into true crime, dark history, modern tech, and unexplained phenomena. New documentaries uploaded every two days. ",
-"titles": [
-"My Boss Called Me No Indispensable Expert After 22 Years— His Federal Contracts Started Slipping...",
-"China's Electric Airliner Has No Fuel… So How Does It Fly?",
-"oftware Crashed This Fighter Jet Twice. Now Sweden Lets AI Fly It",
-"Was Last Week's Chaos an AI Cyberattack? The Truth About the \"Vulnpocalypse\"",
-"Two Nuclear Submarines Vanished With 228 Men — What Really Happened?",
-"How One Forgotten Server Cost Knight Capital $460 Million in 45 Minutes"
-]
-},
-{
-"id": "UCH1AtTF6z4jQEWYjSU5ZBrg",
-"name": "Priced Out America ",
-"country": "",
-"about": "🇺🇸 Priced Out America: THE REAL COST OF LIVING IN AMERICA  America is getting more expensive. But how much longer can everyday Americans keep up?  Skyrocketing ",
-"titles": [
-"Number Of Homeless Americans Has Exploded! People Are On The Streets With No Hope!",
-"Millions Of People Are Being Laid Off... No One Is Hiring And People Are Running Out Of Money!",
-"Unemployed for 2 YEARS! Many Give Up Looking Because There Are NO MORE Jobs!",
-"We Can’t AFFORD to Eat Anymore! Grocery Prices Are BREAKING Families!",
-"Americans Are Skipping Meals and Giving Up Meat To Afford To Eat!",
-"Millions Are Falling Behind On Car Payments Just Months After Buying!",
-"Restaurants Hiked Menu Prices, Now They’re Going Bankrupt!",
-"Homes That CAN'T Sell Are Now Being FORECLOSED On By Banks!",
-"American Healthcare Is KILLING Us! Insurance Claims Being DENIED",
-"People Can’t AFFORD Life Anymore… Even With a FULL-TIME Job!"
-]
-},
-{
-"id": "UCH695R3ryZ0UP_YIOl6A51g",
-"name": "Beyond The History",
-"country": "India",
-"about": "BEYOND THE HISTORY  The Past Holds More Than We Know.  Welcome to Beyond the History — where the past comes alive through powerful documentaries, untold stories",
-"titles": [
-"Biggest Archaeological Discoveries of 2026",
-"Ice Mummy Found in Canada: Who Was Kwäday Dän Ts’ìnchi?",
-"Why Ships Never Cross the South Pacific",
-"Indonesia’s Lost Human History: Java Man & the Flores Hobbit",
-"How a Country With No Rivers Built an Empire — And Ran Out of Water",
-"How the Inca Melted 100-Ton Stones Without Iron or Wheels",
-"The Hidden Secrets of Greece That Will Shock You",
-"Finland Built a Nuclear Waste Vault Designed to Last 100,000 Years",
-"What's Hidden Beneath Saudi Arabia's Desert? | Full Documentary",
-"What's Hiding Under Greenland's Ice?"
-]
-},
-{
-"id": "UCH6T4AVydSJMHuSOErAVHRw",
-"name": "Shots Fired West",
-"country": "United States",
-"about": "The Wild West was lawless — and we've got the stories to prove it. Shots Fired West uncovers the true crimes, infamous outlaws, and brutal justice of the Americ",
-"titles": [
-"LITTLE BIGHORN 1876 — How 210 Men Vanished in Under an Hour",
-"COFFEYVILLE, KANSAS 1892 — How Unarmed Townspeople Wiped Out the Dalton Gang in 12 Minutes",
-"MAGGIE VALLEY, NORTH CAROLINA — The Rise and Fall of Appalachia’s Most Legendary Moonshine Valley",
-"Jim Tom Hedrick: The Outlaw Moonshiner Who Became the Face of a Legal Whiskey Brand",
-"5 Wild West Figures History Left Behind [FULL DOCUMENTARY]",
-"Claude Dallas:  The Cowboy Who Killed Two Game Wardens and Became a Folk Hero",
-"Big Haley Mullins: The Moonshiner the Law Arrested But Could Never Move",
-"FLORENCE, IDAHO 1862 — How Nine Thousand Miners Built a Town the Law Couldn’t Reach",
-"VALLECITO STAGE STATION 1858 — How a Bride’s Wedding Dress Became Her Burial Gown",
-"JB Rader: Popcorn Sutton’s Right-Hand Man Who Became a Living Legend"
-]
-},
-{
-"id": "UCHDtJjx438igT-jHij1fRWQ",
-"name": "Made it ",
-"country": "Nigeria",
-"about": " Welcome to our channel — where the world's most extraordinary engineering, advanced technology, and giant machines come to life.   Discover how these technolog",
-"titles": [
-"The Giant Mining Trucks Only Japan Could Build",
-"This Is Why Everyone Is Visiting China in 2026 🇨🇳 | Culture, Business & Stunning Cities",
-"The Biggest Japanese Bulldozer in the World. What Can This Monster Do?",
-"Top 10 china Electric Vehicles Taking Over The world In 2026",
-"Japan's Giant Mining Machine: How Does It Move Mountains?",
-"Top 10 Most Dangerous and Powerful Machines in the World | Ingenious Engineering Machines",
-"The World's Biggest Excavator. How Does This Giant Machine Move an Entire Mountain?",
-"The Most Powerful Locomotive Only Japan Could Build",
-"America's Most powerful locomotive:  How Does It Pull Such Heavy Trains ?",
-"How The World's Largest Cargo Ship Carries 24,000 Containers"
-]
-},
-{
-"id": "UCHGFeBHN43Fm1xzYuwCLr8Q",
-"name": "Then It Became ",
-"country": "",
-"about": "Every big thing started as something simple. A fallen log. A hole in the ground. A rope and a pulley.  On this channel, we take the simplest version of somethin",
-"titles": [
-"How Ancient People Made 16 Everyday Things With Almost Nothing"
-]
-},
-{
-"id": "UCHHS1N4fiB5ZUgjJz0zyPyQ",
-"name": "Upstate Unknown",
-"country": "United States",
-"about": "",
-"titles": [
-"10 Places in the Catskills Where People Vanished Without a Trace",
-"10 Cold Cases in Upstate New York Police Still Can't Solve",
-"10 Abandoned Asylums in New York With Disturbing Histories",
-"10 Lakes in New York That Hold Dark Secrets",
-"10 Creepy Forests in New York You Should Never Enter Alone",
-"10 Haunted Lighthouses on New York's Great Lakes Shore",
-"10 Cursed Lakes in New York Locals Won't Swim In",
-"10 Most Haunted Places in Upstate New York Locals Avoid",
-"10 Abandoned Military Sites Hidden in New York",
-"10 Forgotten Railroad Towns in Upstate New York"
+"about": "Hidden Ledger History goes back to the very first moment. Who found it? Was it an accident, a mistake, or someone’s lifelong obsession? How did it leave one sma",
+"titles": [
+"How a Forgotten Jar Became Wine | The Hidden History of Wine",
+"The Drink Kings Tried to Kill | The Hidden History of Coffee",
+"From Temple Smoke to a Whale’s Gut | The Hidden History of Perfume",
+"People Were Executed Over Salt | The History of Salt",
+"Why Britain’s Tea Drinkers Turned Against Sugar",
+"History of Oil and Petrol: From a Burning Pool in Iraq to $100 a Barrel",
+"History of Tobacco | The Bug Poison We Learned to Love",
+"The Man Behind Your Ballpoint Never Got Rich | History of the Pen",
+"Before Passwords, There Was a Wooden Key | The Hidden History of Locks",
+"Your Tea Has a Criminal Record | The Hidden History of Tea"
 ]
 }
 ]

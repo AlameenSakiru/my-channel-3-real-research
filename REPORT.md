@@ -913,6 +913,17 @@ Number 10 passes the rule, but Lived Inside published a destroyer video five day
 | Cold War missile cruiser / aircraft carrier 1960s | 0 | [USS Oriskany 1966 Yankee Station Vietnam F-8 Crusader, A-4, A-1, A-3, National Archives NARA, Airail](https://www.youtube.com/watch?v=6TQ4h5YPxMM) (80,672) | 1 | 0 | 1,474 | [What Working a 1960s Navy Carrier Flight Deck Was Really Like](https://www.youtube.com/watch?v=B9kMgHk4skk) (1,474) |
 | Soviet submarine crew | 7 | [Inside Russia’s Typhoon Submarine in the Early 2000s I SLICE HISTORY / FULL DOCUMENTARY](https://www.youtube.com/watch?v=MOLmb9wE69c) (4,212,776) | 10 | 0 | 35 | [The Horrifying Fate of the World's Deepest-Diving Submarine](https://www.youtube.com/watch?v=tsxVyG8RFFo) (7,092) |
 
+### Tuning the plan for the 14-day target
+
+Measured from the sample (files: results/extra_fast_start_*.csv):
+
+- **13 new channels reached 1,000 subscribers within 30 days of their first upload.** They had 6 to 21 videos (typically 11), and most published 2 to 6 videos in their first three days. Only one English-language channel did it inside 14 days.
+- **Pace among channels 7 to 30 days old:** up to 2 uploads a week, 2 of 53 at 1,000 subscribers (4%); 2 to 4 a week, 7 of 65 (11%); 4 to 7 a week, 4 of 37 (11%); more than 7 a week, 0 of 13.
+- **Views take about a week to build.** On small channels in the leading niches, 3.8% of videos aged 2 to 4 days had passed 50,000 views, 6.0% at 7 to 14 days and 7.3% at 14 to 30 days. A video published after day 7 adds little by day 14.
+- **Hits come early or mostly not at all.** Of 70 new channels with a 30,000-view video, the first such video was among the first 3 uploads in 38 cases and among the first 6 in 53 (76%).
+
+What that means for 14 days: publish 3 videos on day one, then one every 2 days, so that 6 are out by day 7 and 9 by day 14; put the strongest topics first; and if any video passes about 10,000 views in its first four days, make the next videos close relatives of it. This front-loads the plan. It does not change the estimate much: 14 days remains roughly a one-in-twenty outcome.
+
 ---
 
 ## What this research cannot tell you

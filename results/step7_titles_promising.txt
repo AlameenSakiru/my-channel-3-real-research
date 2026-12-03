@@ -1,0 +1,80 @@
+[promising] channels: 406 | titles: 8459 | breakouts: 1617 | baseline breakout rate: 19.1% | videos with 50k+ views: 607 (7.2%)
+feature | titles_with | channels_with | breakouts_with | breakout_rate_pct | rate_without_pct | baseline_pct | lift_vs_baseline | p_value | share_with_50k_views_pct | share_50k_without_pct | small_sample
+starts with Why | 640 | 176 | 149 | 23.3 | 18.8 | 19.1 | 1.22 | 0.005 | 9.2 | 7.0 | 
+only | 69 | 59 | 16 | 23.2 | 19.1 | 19.1 | 1.21 | 0.388 | 8.7 | 7.2 | 
+truth / real reason / actually / really | 360 | 146 | 81 | 22.5 | 19.0 | 19.1 | 1.18 | 0.095 | 13.1 | 6.9 | 
+a decade (e.g. 1970s) | 628 | 95 | 141 | 22.5 | 18.8 | 19.1 | 1.17 | 0.027 | 8.9 | 7.0 | 
+ALL CAPS word (4+ letters) | 1352 | 224 | 292 | 21.6 | 18.6 | 19.1 | 1.13 | 0.011 | 8.5 | 6.9 | 
+america / american / us | 1170 | 246 | 245 | 20.9 | 18.8 | 19.1 | 1.1 | 0.087 | 7.5 | 7.1 | 
+contains 'why' anywhere | 925 | 240 | 193 | 20.9 | 18.9 | 19.1 | 1.09 | 0.152 | 7.2 | 7.2 | 
+first | 85 | 65 | 17 | 20.0 | 19.1 | 19.1 | 1.05 | 0.835 | 4.7 | 7.2 | 
+most | 464 | 158 | 92 | 19.8 | 19.1 | 19.1 | 1.04 | 0.688 | 12.3 | 6.9 | 
+hiding / hidden / secret | 405 | 145 | 79 | 19.5 | 19.1 | 19.1 | 1.02 | 0.838 | 8.1 | 7.1 | 
+any of most/biggest/last/first/only | 890 | 293 | 173 | 19.4 | 19.1 | 19.1 | 1.02 | 0.796 | 9.2 | 6.9 | 
+never / nobody / no one | 481 | 198 | 94 | 19.5 | 19.1 | 19.1 | 1.02 | 0.806 | 8.1 | 7.1 | 
+starts with What | 525 | 136 | 102 | 19.4 | 19.1 | 19.1 | 1.02 | 0.851 | 7.0 | 7.2 | 
+a number (not a year) | 2934 | 360 | 573 | 19.5 | 18.9 | 19.1 | 1.02 | 0.48 | 7.8 | 6.8 | 
+abandoned / forgotten / lost | 929 | 248 | 181 | 19.5 | 19.1 | 19.1 | 1.02 | 0.763 | 7.1 | 7.2 | 
+what happened / what they found | 396 | 107 | 75 | 18.9 | 19.1 | 19.1 | 0.99 | 0.927 | 4.8 | 7.3 | 
+hype words | 383 | 115 | 71 | 18.5 | 19.1 | 19.1 | 0.97 | 0.768 | 10.2 | 7.0 | 
+danger words | 981 | 292 | 180 | 18.3 | 19.2 | 19.1 | 0.96 | 0.516 | 7.0 | 7.2 | 
+biggest / largest | 197 | 102 | 36 | 18.3 | 19.1 | 19.1 | 0.96 | 0.761 | 5.1 | 7.2 | 
+full documentary / documentary | 358 | 46 | 66 | 18.4 | 19.1 | 19.1 | 0.96 | 0.738 | 4.5 | 7.3 | 
+separator ( : | - or dash ) | 3461 | 343 | 631 | 18.2 | 19.7 | 19.1 | 0.95 | 0.085 | 5.1 | 8.6 | 
+still | 183 | 116 | 33 | 18.0 | 19.1 | 19.1 | 0.94 | 0.706 | 8.2 | 7.2 | 
+starts with How | 631 | 149 | 112 | 17.7 | 19.2 | 19.1 | 0.93 | 0.364 | 7.3 | 7.2 | 
+nobody talks about / no one talks about | 91 | 28 | 16 | 17.6 | 19.1 | 19.1 | 0.92 | 0.708 | 4.4 | 7.2 | 
+a year (e.g. 1913) | 712 | 186 | 121 | 17.0 | 19.3 | 19.1 | 0.89 | 0.133 | 6.2 | 7.3 | 
+question mark | 1076 | 210 | 176 | 16.4 | 19.5 | 19.1 | 0.86 | 0.014 | 3.9 | 7.7 | 
+last | 87 | 66 | 14 | 16.1 | 19.1 | 19.1 | 0.84 | 0.471 | 6.9 | 7.2 | 
+for sleep / to fall asleep | 50 | 19 | 8 | 16.0 | 19.1 | 19.1 | 0.84 | 0.574 | 2.0 | 7.2 | 
+two sentences (. ? ! mid-title) | 1132 | 211 | 178 | 15.7 | 19.6 | 19.1 | 0.82 | 0.002 | 5.8 | 7.4 | 
+length under 50 characters | 1547 | 271 | 292 | 18.9 | 19.2 | 19.1 | 0.99 | 0.79 | 9.4 | 6.7 | 
+length 50 to 90 characters | 6116 | 401 | 1179 | 19.3 | 18.7 | 19.1 | 1.01 | 0.541 | 6.8 | 8.2 | 
+length over 90 characters | 796 | 139 | 146 | 18.3 | 19.2 | 19.1 | 0.96 | 0.56 | 5.9 | 7.3 | 
+video under 15 min | 1788 | 196 | 292 | 16.3 | 19.9 | 19.1 | 0.85 | 0.001 | 3.8 | 8.1 | 
+video 15 to 30 min | 3461 | 299 | 707 | 20.4 | 18.2 | 19.1 | 1.07 | 0.011 | 8.1 | 6.5 | 
+video 30 to 60 min | 2571 | 235 | 499 | 19.4 | 19.0 | 19.1 | 1.02 | 0.651 | 7.1 | 7.2 | 
+video over 60 min | 636 | 79 | 119 | 18.7 | 19.1 | 19.1 | 0.98 | 0.787 | 11.8 | 6.8 | 
+
+Biggest breakouts (by views):
+4,400,000 | x3666.67 | aviation               | TALEYE                     | The Last 77 Seconds of the Florida Learjet 60 Before The Crash
+1,376,915 | x77.33  | world_places_geography | Ultima Terra               | CONGO | The Largest and Most Dangerous Rainforest in Africa | 4K Documentary
+1,339,312 | x7.23   | military_war           | Lived Inside               | The Real Life Inside a T-34 in the Russian Winter
+1,149,023 | x26.54  | brands_business        | Hungerwise                 | The Most Embarrassing Food Failures In History
+1,127,567 | x26.05  | brands_business        | Hungerwise                 | Every Restaurant Chain That Completely Destroyed Itself
+1,018,279 | x14.93  | old_work_daily_life    | American Old Times         | How America’s Loggers Lost Their Most Valuable Logs Underwater Before Chainsaws
+  972,675 | x39.22  | military_war           | The Entire War             | The ENTIRE History of the Vietnam War in 17 Minutes
+  960,000 | x27.43  | military_war           | Pure Cold War              | Soviet-Afghan War: The War That Changed the World
+  925,000 | x817.5  | aviation               | American Engine Files      | 33 Hours Flying Blind Engineering Secrets Of Lindbergh’s Spirit Of St  Louis
+  916,181 | x44.46  | engineering_infrastructure | CIVILDETECTIVE Failure Spe | BROOKLYN COLLAPSE: They Dug Next to a 1930 Cellar Wall. This is Why it Fell.
+  891,000 | x11.18  | brands_business        | The Backstory              | What Really Happened to Every Product Trump Put His Name On
+  862,000 | x10.82  | brands_business        | The Backstory              | What Really Happened to Every Building Trump Put His Name On
+  732,158 | x10.31  | us_states_places       | Unseen Planet TV           | DRIVING THE LOST HIGHWAY | America's Forgotten Towns
+  715,000 | x53.25  | cars_vehicles_machines | Restoration Chanel         | Restoration old broken abandoned Flycam DJI PHANTOM 3 drones | Restore flycam falls after finding it
+  686,000 | x791.23 | cars_vehicles_machines | AbsoluteCine               | The World's Biggest Engine — How Do You Even Start It?🔥🚀
+  657,886 | x49.0   | cars_vehicles_machines | Restoration Chanel         | Restoration Burned Damaged Yamaha P5000S Professional Power Amplifer - Can I Bring It Back to LIFE?
+  656,293 | x570.69 | aviation               | Vintage Wings              | The Boeing 377 Stratocruiser Was Luxurious, But Dangerous
+  630,000 | x7.9    | brands_business        | The Backstory              | What Really Happened to Every Plane Trump Bragged About
+  629,000 | x42.09  | world_places_geography | Earth Unknown              | Living in CHINA: How People Live in a Future Country Amid Destructive Floods | 4K Travel Documentary
+  611,000 | x8.14   | cars_vehicles_machines | Skills Restoration         | Everyone Was Wrong 😳 100+ Year-Old Mystery Restoration
+  589,000 | x13.61  | brands_business        | Hungerwise                 | Every Type of Steak Explained
+  566,241 | x3.06   | military_war           | Lived Inside               | Three Months Inside a German Tiger Tank
+  541,536 | x18.23  | brands_business        | Matt Greyson               | Why Australia Closed Almost All Its Refineries
+  530,000 | x643.2  | military_war           | Time Machine               | D-Day’s Giant Guns: The Day the USS Texas Takes On the Atlantic Wall - Full History Documentary
+  521,670 | x28.98  | us_states_places       | Places of the Past         | The History of Minnesota
+  515,000 | x14.71  | military_war           | Pure Cold War              | 1967: Six Days in June | Part 2
+  509,894 | x543.6  | us_states_places       | Discoverize USA            | Top 10 US Towns Where Sin is Legal - America's Biggest Sinful Towns
+  508,000 | x14.51  | military_war           | Pure Cold War              | 1967: Six Days in June | Part 1
+  507,000 | x14.49  | military_war           | Pure Cold War              | Why Soviet Nuclear Reactors Still Lie in the Arctic
+  501,000 | x68.71  | great_lakes            | HiddenHistoryForSleep      | Why Lake Erie is the Deadliest of Them All
+  498,000 | x63.99  | brands_business        | The Business Seagull       | The Dark Business of the Snap-on Truck
+  489,000 | x9.21   | engineering_infrastructure | Old Alignment              | In 1956, Wyoming Told Washington Not to Build I-80 Here. It Opened in 1970 and Closed in Four Days
+  488,000 | x6.5    | cars_vehicles_machines | Skills Restoration         | Nobody Thought This Machine Could Work Again
+  480,000 | x11.09  | brands_business        | Hungerwise                 | Fast Food Exposed: Every Scandal That Shocked The Nation
+  478,000 | x6.0    | brands_business        | The Backstory              | What Really Happened to Every Casino Trump Put His Name On
+  474,000 | x5.95   | brands_business        | The Backstory              | What Really Happened to Every Golf Course Trump Put His Name On
+  470,000 | x8.85   | engineering_infrastructure | Old Alignment              | For 111 Years People Dug in a Colorado Creek for a Lost Locomotive. The Railroad Rebuilt It in 1880
+  464,000 | x6.18   | cars_vehicles_machines | Skills Restoration         | My Most Challenging Restoration – I Almost Quit
+  460,789 | x45.51  | military_war           | Reich on Record            | They Asked Rundstedt What Surprised Germany About Russia. He Named One Thing.
+  452,000 | x10.44  | brands_business        | Hungerwise                 | Every Luxury Food That Was Once Dirt Cheap Explained

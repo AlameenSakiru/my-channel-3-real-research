@@ -1,0 +1,80 @@
+[america] channels: 103 | titles: 2112 | breakouts: 434 | baseline breakout rate: 20.5% | videos with 50k+ views: 194 (9.2%)
+feature | titles_with | channels_with | breakouts_with | breakout_rate_pct | rate_without_pct | baseline_pct | lift_vs_baseline | p_value | share_with_50k_views_pct | share_50k_without_pct | small_sample
+ALL CAPS word (4+ letters) | 286 | 55 | 78 | 27.3 | 19.5 | 20.5 | 1.33 | 0.002 | 14.3 | 8.4 | 
+hiding / hidden / secret | 174 | 40 | 44 | 25.3 | 20.1 | 20.5 | 1.23 | 0.106 | 13.8 | 8.8 | 
+for sleep / to fall asleep | 16 | 7 | 4 | 25.0 | 20.5 | 20.5 | 1.22 | 0.658 | 0.0 | 9.3 | yes
+separator ( : | - or dash ) | 655 | 84 | 148 | 22.6 | 19.6 | 20.5 | 1.1 | 0.119 | 9.0 | 9.3 | 
+america / american / us | 373 | 71 | 84 | 22.5 | 20.1 | 20.5 | 1.1 | 0.299 | 9.9 | 9.0 | 
+a year (e.g. 1913) | 215 | 47 | 48 | 22.3 | 20.3 | 20.5 | 1.09 | 0.496 | 5.1 | 9.6 | 
+truth / real reason / actually / really | 120 | 42 | 27 | 22.5 | 20.4 | 20.5 | 1.09 | 0.586 | 9.2 | 9.2 | 
+hype words | 73 | 24 | 16 | 21.9 | 20.5 | 20.5 | 1.07 | 0.768 | 5.5 | 9.3 | 
+still | 48 | 34 | 10 | 20.8 | 20.5 | 20.5 | 1.01 | 0.961 | 8.3 | 9.2 | 
+danger words | 226 | 71 | 47 | 20.8 | 20.5 | 20.5 | 1.01 | 0.922 | 9.3 | 9.2 | 
+a decade (e.g. 1970s) | 456 | 49 | 95 | 20.8 | 20.5 | 20.5 | 1.01 | 0.865 | 9.4 | 9.1 | 
+a number (not a year) | 948 | 89 | 195 | 20.6 | 20.5 | 20.5 | 1.0 | 0.983 | 8.6 | 9.6 | 
+nobody talks about / no one talks about | 73 | 17 | 14 | 19.2 | 20.6 | 20.5 | 0.93 | 0.768 | 5.5 | 9.3 | 
+contains 'why' anywhere | 189 | 58 | 36 | 19.0 | 20.7 | 20.5 | 0.93 | 0.592 | 10.6 | 9.0 | 
+starts with Why | 127 | 40 | 24 | 18.9 | 20.7 | 20.5 | 0.92 | 0.635 | 14.2 | 8.9 | 
+abandoned / forgotten / lost | 233 | 76 | 44 | 18.9 | 20.8 | 20.5 | 0.92 | 0.505 | 8.6 | 9.3 | 
+never / nobody / no one | 199 | 61 | 37 | 18.6 | 20.8 | 20.5 | 0.9 | 0.473 | 10.6 | 9.0 | 
+starts with How | 82 | 25 | 15 | 18.3 | 20.6 | 20.5 | 0.89 | 0.606 | 9.8 | 9.2 | 
+starts with What | 104 | 35 | 19 | 18.3 | 20.7 | 20.5 | 0.89 | 0.555 | 3.8 | 9.5 | 
+first | 11 | 6 | 2 | 18.2 | 20.6 | 20.5 | 0.88 | 0.846 | 0.0 | 9.2 | yes
+two sentences (. ? ! mid-title) | 129 | 39 | 23 | 17.8 | 20.7 | 20.5 | 0.87 | 0.43 | 12.4 | 9.0 | 
+most | 113 | 50 | 19 | 16.8 | 20.8 | 20.5 | 0.82 | 0.312 | 8.0 | 9.3 | 
+question mark | 131 | 38 | 21 | 16.0 | 20.8 | 20.5 | 0.78 | 0.186 | 1.5 | 9.7 | 
+only | 19 | 18 | 3 | 15.8 | 20.6 | 20.5 | 0.77 | 0.606 | 5.3 | 9.2 | yes
+full documentary / documentary | 20 | 5 | 3 | 15.0 | 20.6 | 20.5 | 0.73 | 0.537 | 0.0 | 9.3 | yes
+any of most/biggest/last/first/only | 183 | 75 | 27 | 14.8 | 21.1 | 20.5 | 0.72 | 0.042 | 7.1 | 9.4 | 
+what happened / what they found | 57 | 29 | 8 | 14.0 | 20.7 | 20.5 | 0.68 | 0.217 | 1.8 | 9.4 | 
+last | 24 | 19 | 2 | 8.3 | 20.7 | 20.5 | 0.41 | 0.136 | 8.3 | 9.2 | yes
+biggest / largest | 16 | 13 | 1 | 6.2 | 20.7 | 20.5 | 0.3 | 0.155 | 6.2 | 9.2 | yes
+length under 50 characters | 396 | 78 | 77 | 19.4 | 20.8 | 20.5 | 0.95 | 0.546 | 10.9 | 8.8 | 
+length 50 to 90 characters | 1654 | 103 | 348 | 21.0 | 18.8 | 20.5 | 1.02 | 0.289 | 9.1 | 9.6 | 
+length over 90 characters | 62 | 21 | 9 | 14.5 | 20.7 | 20.5 | 0.71 | 0.233 | 1.6 | 9.4 | 
+video under 15 min | 291 | 46 | 40 | 13.7 | 21.6 | 20.5 | 0.67 | 0.002 | 3.1 | 10.2 | 
+video 15 to 30 min | 982 | 84 | 210 | 21.4 | 19.8 | 20.5 | 1.04 | 0.376 | 9.9 | 8.6 | 
+video 30 to 60 min | 609 | 62 | 132 | 21.7 | 20.1 | 20.5 | 1.05 | 0.415 | 8.5 | 9.4 | 
+video over 60 min | 230 | 21 | 52 | 22.6 | 20.3 | 20.5 | 1.1 | 0.413 | 15.7 | 8.4 | 
+
+Biggest breakouts (by views):
+  732,158 | x10.31  | us_states_places       | Unseen Planet TV           | DRIVING THE LOST HIGHWAY | America's Forgotten Towns
+  521,670 | x28.98  | us_states_places       | Places of the Past         | The History of Minnesota
+  509,894 | x543.6  | us_states_places       | Discoverize USA            | Top 10 US Towns Where Sin is Legal - America's Biggest Sinful Towns
+  448,000 | x298.67 | decades_nostalgia      | Lost America               | 100 Things From 1980s America We'll Never See Again
+  400,119 | x5.64   | us_states_places       | Unseen Planet TV           | Louisiana | The Forgotten World of the Cajun Bayou
+  387,000 | x5.45   | us_states_places       | Unseen Planet TV           | LIVING IN THE OZARKS | America's Forgotten Mountains
+  384,707 | x21.37  | us_states_places       | Places of the Past         | The History of Wisconsin - Part 1
+  379,844 | x90.44  | us_states_places       | Geography Explored         | What’s Hiding In The Deep South Will Catch You Off Guard Even Locals Have No Idea
+  352,000 | x26.1   | us_states_places       | Odd Atlas Files            | Michigan's Upper Peninsula Is More Dangerous Than You Think...
+  351,000 | x26.03  | us_states_places       | Odd Atlas Files            | Wisconsin Is Hiding Something More Dangerous Than You Think...
+  333,550 | x4.7    | us_states_places       | Unseen Planet TV           | Living in West Virginia | The Last Mountain State of Old America
+  325,000 | x19.23  | us_states_places       | Ohio Uncovered             | Ohio Megaprojects That Are Going To Transform the State
+  308,000 | x7.51   | us_states_places       | Ohio Unfiltered            | 12 Legendary Small-Town Ohio Restaurants Locals Drive Hours For
+  293,140 | x23.69  | decades_nostalgia      | Nostalgicologist           | 10 Famous MTV Songs From 1980s People Didn’t Realize Were Filthy
+  285,000 | x16.86  | us_states_places       | Ohio Uncovered             | These 12 New Ohio Laws Are Insane (In A GOOD Way)!
+  283,000 | x21.77  | decades_nostalgia      | Curious Banana             | Inside the American Home: Everyday Life in the 1950s
+  281,000 | x12.54  | us_states_places       | The Texas Retiree          | These 12 New Texas Laws Are Insane (In A GOOD Way)!
+  271,000 | x12.04  | us_states_places       | Unseen Washington          | 10 Washington Towns Where Locals Warn You: “Don’t Even stop for Gas"
+  261,441 | x45.3   | us_states_places       | Andrea Wolenhaupt          | 10 MOST HATED Towns in Washington You Should NEVER Move To
+  257,000 | x31.24  | decades_nostalgia      | The America We Knew        | If You Were Born in 1950 — This Is What Your Life Actually Felt Like
+  256,000 | x18.98  | us_states_places       | Odd Atlas Files            | Lake Superior Is WAY More Dangerous Than People Think...
+  254,102 | x8.62   | decades_nostalgia      | Where America Went for Fun | 40 Secrets of 1970s Carnival Games That Players Never Knew
+  250,000 | x11.16  | us_states_places       | The Texas Retiree          | 10 Places in Dallas the Mob Used to Control
+  240,000 | x3.38   | us_states_places       | Unseen Planet TV           | GREAT SMOKY MOUNTAINS | Living in America's Mountains of Blue Mist
+  233,000 | x370.43 | decades_nostalgia      | Raised on Vinyl            | UNSPOKEN Shaving Tricks Every 1950s Man Knew
+  226,956 | x3.2    | us_states_places       | Unseen Planet TV           | LIVING ON THE GREAT PLAINS | America's Forgotten Heartland
+  216,655 | x12.04  | us_states_places       | Places of the Past         | The History of Michigan - Part 1
+  209,995 | x12.35  | us_states_places       | Redline Geography          | We Drained the Mississippi River. Here’s What Was Hidden at the Bottom.
+  193,747 | x196.9  | decades_nostalgia      | Factstalgia                | 1 HOUR of FACTS About 1970s TV Commercials That Were Lying to You
+  185,909 | x6.31   | decades_nostalgia      | Where America Went for Fun | 40 Things 1970s Carnival Workers Knew That Visitors Never Did
+  182,016 | x3.87   | us_states_places       | The Invisible Map          | How Kentucky Is Building America's Newest Mega City
+  182,000 | x8.08   | us_states_places       | Unseen Washington          | 10 Legendary Small-Town Washington Eateries Worth Driving Hours For
+  180,537 | x10.62  | us_states_places       | Redline Geography          | We Drained the Gulf of Mexico. Here’s What Was Hidden at the Bottom.
+  177,516 | x22.57  | us_states_places       | Ontario Living             | 25 Ontario Companies Everyone Knew in the 1970s, Then Vanished
+  172,213 | x5.66   | decades_nostalgia      | Then Nobody Did            | The Real Reason Americans Stopped Dressing Up (It Wasn’t the Hippies)
+  168,000 | x12.0   | us_states_places       | Hidden New England         | 12 New England Restaurant Chains That Disappeared
+  168,000 | x4.1    | us_states_places       | Ohio Unfiltered            | The WORST Town in Every Northeast Ohio County
+  167,447 | x4.08   | us_states_places       | Ohio Unfiltered            | 25 Ohio Companies Everyone Knew in the 1970s — Then Vanished
+  158,966 | x7.09   | us_states_places       | The Texas Retiree          | 12 Texas Restaurant Chains That Disappeared
+  158,000 | x7.05   | us_states_places       | The Texas Retiree          | Texas Megaprojects That Are Going To Transform the State

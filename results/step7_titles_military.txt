@@ -1,0 +1,80 @@
+[military] channels: 31 | titles: 673 | breakouts: 132 | baseline breakout rate: 19.6% | videos with 50k+ views: 62 (9.2%)
+feature | titles_with | channels_with | breakouts_with | breakout_rate_pct | rate_without_pct | baseline_pct | lift_vs_baseline | p_value | share_with_50k_views_pct | share_50k_without_pct | small_sample
+still | 6 | 2 | 4 | 66.7 | 19.2 | 19.6 | 3.4 | 0.004 | 50.0 | 8.8 | yes
+first | 3 | 2 | 1 | 33.3 | 19.6 | 19.6 | 1.7 | 0.549 | 0.0 | 9.3 | yes
+starts with Why | 32 | 14 | 9 | 28.1 | 19.2 | 19.6 | 1.43 | 0.214 | 6.2 | 9.4 | yes
+hype words | 33 | 11 | 9 | 27.3 | 19.2 | 19.6 | 1.39 | 0.256 | 12.1 | 9.1 | yes
+starts with What | 15 | 8 | 4 | 26.7 | 19.5 | 19.6 | 1.36 | 0.487 | 6.7 | 9.3 | yes
+what happened / what they found | 15 | 8 | 4 | 26.7 | 19.5 | 19.6 | 1.36 | 0.487 | 6.7 | 9.3 | yes
+abandoned / forgotten / lost | 55 | 17 | 14 | 25.5 | 19.1 | 19.6 | 1.3 | 0.255 | 9.1 | 9.2 | 
+most | 28 | 12 | 7 | 25.0 | 19.4 | 19.6 | 1.27 | 0.463 | 14.3 | 9.0 | yes
+full documentary / documentary | 69 | 6 | 17 | 24.6 | 19.0 | 19.6 | 1.26 | 0.267 | 7.2 | 9.4 | 
+danger words | 86 | 27 | 19 | 22.1 | 19.3 | 19.6 | 1.13 | 0.535 | 7.0 | 9.5 | 
+contains 'why' anywhere | 54 | 20 | 12 | 22.2 | 19.4 | 19.6 | 1.13 | 0.615 | 7.4 | 9.4 | 
+truth / real reason / actually / really | 24 | 12 | 5 | 20.8 | 19.6 | 19.6 | 1.06 | 0.878 | 20.8 | 8.8 | yes
+question mark | 40 | 12 | 8 | 20.0 | 19.6 | 19.6 | 1.02 | 0.949 | 0.0 | 9.8 | 
+separator ( : | - or dash ) | 289 | 28 | 57 | 19.7 | 19.5 | 19.6 | 1.01 | 0.951 | 8.3 | 9.9 | 
+america / american / us | 104 | 24 | 20 | 19.2 | 19.7 | 19.6 | 0.98 | 0.915 | 7.7 | 9.5 | 
+a number (not a year) | 231 | 27 | 44 | 19.0 | 19.9 | 19.6 | 0.97 | 0.789 | 11.3 | 8.1 | 
+starts with How | 49 | 10 | 9 | 18.4 | 19.7 | 19.6 | 0.94 | 0.82 | 16.3 | 8.7 | 
+ALL CAPS word (4+ letters) | 81 | 22 | 15 | 18.5 | 19.8 | 19.6 | 0.94 | 0.791 | 7.4 | 9.5 | 
+biggest / largest | 11 | 9 | 2 | 18.2 | 19.6 | 19.6 | 0.93 | 0.904 | 9.1 | 9.2 | yes
+never / nobody / no one | 22 | 15 | 4 | 18.2 | 19.7 | 19.6 | 0.93 | 0.863 | 4.5 | 9.4 | yes
+any of most/biggest/last/first/only | 62 | 24 | 11 | 17.7 | 19.8 | 19.6 | 0.9 | 0.697 | 9.7 | 9.2 | 
+two sentences (. ? ! mid-title) | 104 | 20 | 15 | 14.4 | 20.6 | 19.6 | 0.74 | 0.147 | 6.7 | 9.7 | 
+hiding / hidden / secret | 31 | 15 | 4 | 12.9 | 19.9 | 19.6 | 0.66 | 0.335 | 3.2 | 9.5 | yes
+a year (e.g. 1913) | 73 | 19 | 9 | 12.3 | 20.5 | 19.6 | 0.63 | 0.097 | 5.5 | 9.7 | 
+last | 18 | 11 | 1 | 5.6 | 20.0 | 19.6 | 0.28 | 0.128 | 5.6 | 9.3 | yes
+nobody talks about / no one talks about | 0 | 0 | 0 |  | 19.6 | 19.6 |  |  |  | 9.2 | yes
+only | 3 | 3 | 0 | 0.0 | 19.7 | 19.6 | 0.0 | 0.391 | 0.0 | 9.3 | yes
+a decade (e.g. 1970s) | 2 | 2 | 0 | 0.0 | 19.7 | 19.6 | 0.0 | 0.484 | 0.0 | 9.2 | yes
+for sleep / to fall asleep | 0 | 0 | 0 |  | 19.6 | 19.6 |  |  |  | 9.2 | yes
+length under 50 characters | 121 | 21 | 30 | 24.8 | 18.5 | 19.6 | 1.26 | 0.113 | 19.0 | 7.1 | 
+length 50 to 90 characters | 510 | 30 | 92 | 18.0 | 24.5 | 19.6 | 0.92 | 0.069 | 6.7 | 17.2 | 
+length over 90 characters | 42 | 14 | 10 | 23.8 | 19.3 | 19.6 | 1.21 | 0.479 | 11.9 | 9.0 | 
+video under 15 min | 175 | 18 | 32 | 18.3 | 20.1 | 19.6 | 0.93 | 0.607 | 5.1 | 10.6 | 
+video 15 to 30 min | 169 | 20 | 30 | 17.8 | 20.2 | 19.6 | 0.91 | 0.481 | 13.0 | 7.9 | 
+video 30 to 60 min | 227 | 19 | 57 | 25.1 | 16.8 | 19.6 | 1.28 | 0.01 | 11.0 | 8.3 | 
+video over 60 min | 99 | 9 | 13 | 13.1 | 20.7 | 19.6 | 0.67 | 0.079 | 6.1 | 9.8 | 
+
+Biggest breakouts (by views):
+1,339,312 | x7.23   | military_war           | Lived Inside               | The Real Life Inside a T-34 in the Russian Winter
+  972,675 | x39.22  | military_war           | The Entire War             | The ENTIRE History of the Vietnam War in 17 Minutes
+  960,000 | x27.43  | military_war           | Pure Cold War              | Soviet-Afghan War: The War That Changed the World
+  566,241 | x3.06   | military_war           | Lived Inside               | Three Months Inside a German Tiger Tank
+  530,000 | x643.2  | military_war           | Time Machine               | D-Day’s Giant Guns: The Day the USS Texas Takes On the Atlantic Wall - Full History Documentary
+  515,000 | x14.71  | military_war           | Pure Cold War              | 1967: Six Days in June | Part 2
+  508,000 | x14.51  | military_war           | Pure Cold War              | 1967: Six Days in June | Part 1
+  507,000 | x14.49  | military_war           | Pure Cold War              | Why Soviet Nuclear Reactors Still Lie in the Arctic
+  460,789 | x45.51  | military_war           | Reich on Record            | They Asked Rundstedt What Surprised Germany About Russia. He Named One Thing.
+  402,414 | x32.5   | military_war           | Still Inside               | Workers Dug a Power Line Trench in Germany After 78 Years — An American Soldier Was Still There
+  291,326 | x11.75  | military_war           | The Entire War             | The Korean War Explained in 17 Minutes
+  264,000 | x7.54   | military_war           | Pure Cold War              | Bikini Atoll: From Paradise to Nuclear Wasteland
+  263,000 | x49.62  | military_war           | Sketchy Warfare            | Most Feared Battleship From Every Era Explained
+  234,414 | x47.77  | military_war           | History Picks              | Shocking Cause of Death of Germany’s Concentration Camp Guards
+  223,000 | x148.22 | military_war           | Captive Reality            | German POWs Were Sent to Work on an Alabama Farm. The Farmer Spoke Bavarian
+  220,000 | x266.99 | military_war           | Time Machine               | Yamato: The Giant Battleship Sent on a Suicide Mission - Full History Documentary
+  215,072 | x17.37  | military_war           | Still Inside               | They Tore Down a Building on Tarawa After 75 Years — 30 Marines Were Still Under It
+  213,000 | x28.71  | military_war           | WWII: Untold Stories       | Truk Came Under Attack From 900 American Planes — Japan Faced a Hard Choice
+  204,000 | x41.57  | military_war           | History Picks              | Shocking Cause of Death of Germany's Female Concentration Camp Guards
+  184,000 | x17.64  | military_war           | Warpath                    | How Prisoners Brutally Executed Nazi Guards After The Liberation Of The Camps
+  171,664 | x114.1  | military_war           | Captive Reality            | A German POW Shouted an Insult. The American Guard Answered in Fluent Low German
+  170,791 | x52.68  | military_war           | War X-Ray                  | How Japan Lost the Pacific War: The Full Story
+  163,000 | x4.66   | military_war           | Pure Cold War              | The Stasi: The Secret Police That Targeted Its Own Nation
+  158,630 | x15.67  | military_war           | Reich on Record            | They Asked Rundstedt Why Germany Let the British Army Escape at Dunkirk. He Named One Order.
+  152,000 | x14.57  | military_war           | Warpath                    | The Nazi Who Tortured Thousands… But Begged for Mercy at the End
+  151,000 | x14.47  | military_war           | Warpath                    | Auschwitz: The Most Brutal Nazi Crimes Ever Exposed
+  131,000 | x13.1   | military_war           | Shadows of Conflicts       | We Were the Last Men on the East Bank | The Frozen Hell of Nikopol, 1944 | Ep. 1
+  124,427 | x14.22  | military_war           | All Out Engineering        | HMS Ocean: Inside Britain's Biggest Warship With 1,000 Crew
+  123,000 | x16.58  | military_war           | WWII: Untold Stories       | Why Japan Underestimated Americans During WWII
+  119,000 | x3.4    | military_war           | Pure Cold War              | Alina Castro: Life in Exile and Her Father’s Shadow
+  113,000 | x3.23   | military_war           | Pure Cold War              | U.S. Secretaries of State: From Truman to Kennedy
+  110,631 | x4.46   | military_war           | The Entire War             | The War in Afghanistan Explained in 17 Minutes
+  107,000 | x4.31   | military_war           | The Entire War             | The ENTIRE History of the Afrika Korps in 13 Minutes
+  106,000 | x20.0   | military_war           | Sketchy Warfare            | Best Machine Gun From Every Era Explained
+  105,000 | x3.0    | military_war           | Pure Cold War              | Nazino Island: Exile, Starvation and Cannibalism Under Stalin
+  104,000 | x4.19   | military_war           | The Entire War             | The ENTIRE History of the Luftwaffe in 14 Minutes
+   92,000 | x31.99  | military_war           | Nuvixe                     | Britain's New Tempest Jet Is Shaking America's Fighter Industry
+   87,000 | x17.73  | military_war           | History Picks              | What Happened to Nazi Leaders`Children After World War 2
+   85,000 | x10.76  | military_war           | Forgotten American Weapons | 15 Forgotten American Air Rifles Built to Hunt — Not Just Shoot Tin Cans
+   84,208 | x8.07   | military_war           | Warpath                    | The Darkest Side Of Nazis On Meth

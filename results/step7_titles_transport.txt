@@ -1,0 +1,80 @@
+[transport] channels: 47 | titles: 1002 | breakouts: 219 | baseline breakout rate: 21.9% | videos with 50k+ views: 70 (7.0%)
+feature | titles_with | channels_with | breakouts_with | breakout_rate_pct | rate_without_pct | baseline_pct | lift_vs_baseline | p_value | share_with_50k_views_pct | share_50k_without_pct | small_sample
+a decade (e.g. 1970s) | 13 | 4 | 6 | 46.2 | 21.5 | 21.9 | 2.11 | 0.033 | 15.4 | 6.9 | yes
+for sleep / to fall asleep | 5 | 3 | 2 | 40.0 | 21.8 | 21.9 | 1.83 | 0.325 | 0.0 | 7.0 | yes
+most | 16 | 10 | 6 | 37.5 | 21.6 | 21.9 | 1.72 | 0.127 | 18.8 | 6.8 | yes
+truth / real reason / actually / really | 24 | 15 | 9 | 37.5 | 21.5 | 21.9 | 1.72 | 0.061 | 16.7 | 6.7 | yes
+last | 9 | 8 | 3 | 33.3 | 21.8 | 21.9 | 1.53 | 0.403 | 0.0 | 7.0 | yes
+any of most/biggest/last/first/only | 68 | 32 | 20 | 29.4 | 21.3 | 21.9 | 1.35 | 0.118 | 10.3 | 6.7 | 
+starts with Why | 153 | 25 | 44 | 28.8 | 20.6 | 21.9 | 1.32 | 0.025 | 17.6 | 5.1 | 
+biggest / largest | 25 | 16 | 7 | 28.0 | 21.7 | 21.9 | 1.28 | 0.452 | 8.0 | 7.0 | yes
+contains 'why' anywhere | 175 | 33 | 49 | 28.0 | 20.6 | 21.9 | 1.28 | 0.03 | 15.4 | 5.2 | 
+america / american / us | 84 | 27 | 22 | 26.2 | 21.5 | 21.9 | 1.2 | 0.315 | 4.8 | 7.2 | 
+only | 8 | 8 | 2 | 25.0 | 21.8 | 21.9 | 1.14 | 0.829 | 12.5 | 6.9 | yes
+a year (e.g. 1913) | 99 | 22 | 24 | 24.2 | 21.6 | 21.9 | 1.11 | 0.545 | 8.1 | 6.9 | 
+full documentary / documentary | 25 | 4 | 6 | 24.0 | 21.8 | 21.9 | 1.1 | 0.793 | 4.0 | 7.1 | yes
+what happened / what they found | 64 | 13 | 15 | 23.4 | 21.7 | 21.9 | 1.07 | 0.752 | 3.1 | 7.2 | 
+still | 26 | 13 | 6 | 23.1 | 21.8 | 21.9 | 1.06 | 0.879 | 11.5 | 6.9 | yes
+starts with What | 86 | 24 | 20 | 23.3 | 21.7 | 21.9 | 1.06 | 0.743 | 4.7 | 7.2 | 
+starts with How | 68 | 24 | 15 | 22.1 | 21.8 | 21.9 | 1.01 | 0.967 | 16.2 | 6.3 | 
+question mark | 158 | 28 | 33 | 20.9 | 22.0 | 21.9 | 0.96 | 0.748 | 8.2 | 6.8 | 
+hiding / hidden / secret | 24 | 13 | 5 | 20.8 | 21.9 | 21.9 | 0.95 | 0.902 | 4.2 | 7.1 | yes
+ALL CAPS word (4+ letters) | 101 | 19 | 21 | 20.8 | 22.0 | 21.9 | 0.95 | 0.785 | 1.0 | 7.7 | 
+a number (not a year) | 217 | 42 | 44 | 20.3 | 22.3 | 21.9 | 0.93 | 0.525 | 5.1 | 7.5 | 
+first | 10 | 8 | 2 | 20.0 | 21.9 | 21.9 | 0.92 | 0.886 | 10.0 | 7.0 | yes
+hype words | 50 | 10 | 10 | 20.0 | 22.0 | 21.9 | 0.92 | 0.745 | 12.0 | 6.7 | 
+separator ( : | - or dash ) | 380 | 41 | 74 | 19.5 | 23.3 | 21.9 | 0.89 | 0.154 | 2.1 | 10.0 | 
+never / nobody / no one | 26 | 20 | 5 | 19.2 | 21.9 | 21.9 | 0.88 | 0.743 | 7.7 | 7.0 | yes
+two sentences (. ? ! mid-title) | 162 | 29 | 30 | 18.5 | 22.5 | 21.9 | 0.85 | 0.262 | 3.7 | 7.6 | 
+abandoned / forgotten / lost | 100 | 29 | 16 | 16.0 | 22.5 | 21.9 | 0.73 | 0.135 | 2.0 | 7.5 | 
+danger words | 151 | 38 | 20 | 13.2 | 23.4 | 21.9 | 0.61 | 0.005 | 1.3 | 8.0 | 
+nobody talks about / no one talks about | 1 | 1 | 0 | 0.0 | 21.9 | 21.9 | 0.0 | 0.597 | 0.0 | 7.0 | yes
+length under 50 characters | 252 | 28 | 52 | 20.6 | 22.3 | 21.9 | 0.94 | 0.588 | 8.7 | 6.4 | 
+length 50 to 90 characters | 662 | 46 | 152 | 23.0 | 19.7 | 21.9 | 1.05 | 0.238 | 7.1 | 6.8 | 
+length over 90 characters | 88 | 13 | 15 | 17.0 | 22.3 | 21.9 | 0.78 | 0.253 | 1.1 | 7.5 | 
+video under 15 min | 335 | 27 | 60 | 17.9 | 23.8 | 21.9 | 0.82 | 0.032 | 6.3 | 7.3 | 
+video 15 to 30 min | 421 | 34 | 98 | 23.3 | 20.8 | 21.9 | 1.07 | 0.354 | 7.8 | 6.4 | 
+video 30 to 60 min | 226 | 24 | 51 | 22.6 | 21.6 | 21.9 | 1.03 | 0.769 | 5.3 | 7.5 | 
+video over 60 min | 20 | 8 | 10 | 50.0 | 21.3 | 21.9 | 2.29 | 0.002 | 20.0 | 6.7 | yes
+
+Biggest breakouts (by views):
+  501,000 | x68.71  | great_lakes            | HiddenHistoryForSleep      | Why Lake Erie is the Deadliest of Them All
+  388,151 | x323.46 | railroads              | Rail Mechanics             | Why Railroads Leave Old Ties Lying by the Tracks
+  327,028 | x44.85  | great_lakes            | HiddenHistoryForSleep      | The Real Reason Ships Sink in the Great Lakes
+  307,987 | x9.46   | railroads              | Infrastructure explained   | Every US Railroad Signal Explained in 9 Minutes
+  285,000 | x46.26  | railroads              | Living Engine Aussie       | Why Is Australia Building Brand-New Steam Engines Again?
+  271,000 | x93.19  | ships_maritime         | Final Berth                | Why They Had to Build a Dry Dock Around Battleship North Carolina
+  268,067 | x92.18  | ships_maritime         | Final Berth                | Why Can't USS Yorktown Leave the Mud?
+  225,834 | x6.98   | ships_maritime         | Shaft Alley                | Why Is a 1953 Coal-Burning Steamship Still Carrying Cars Across Lake Michigan?
+  210,000 | x28.8   | great_lakes            | HiddenHistoryForSleep      | Why The Great Lakes Are Deadlier Than The Ocean
+  201,543 | x27.64  | great_lakes            | HiddenHistoryForSleep      | The Terrifying Mountain Hidden Beneath Lake Superior
+  195,979 | x36.91  | railroads              | Right of Way Files.        | In 1961, Two American Railroads Bought German Diesels. By 1968, All 6 Were Retired
+  192,549 | x222.21 | railroads              | Age of Rails               | The Incredible Engineering of Union Pacific's Gas Turbine Locomotives
+  187,000 | x25.64  | great_lakes            | HiddenHistoryForSleep      | What We Would Find If We Drained The Great Lakes
+  185,000 | x154.17 | railroads              | Rail Mechanics             | Why Railroads Leave Rails Lying in the Grass?
+  181,522 | x43.22  | railroads              | Railway Archives           | Main Line Steam Routes - Steam in the 1960s (Volume One) 1988
+  180,727 | x150.61 | railroads              | Rail Mechanics             | Why Railroad Bridges Have Extra Rails Down the Middle
+  157,399 | x4.86   | ships_maritime         | Shaft Alley                | A Civil War Ironclad Sat in River Mud for 102 Years — What Was Still Inside?
+  150,166 | x4.64   | ships_maritime         | Shaft Alley                | What Happened to SS United States’ Record-Breaking Engines?
+  144,000 | x49.52  | ships_maritime         | Final Berth                | How Is a 1912 Battleship Still Firing Her Guns?
+  143,033 | x19.62  | great_lakes            | HiddenHistoryForSleep      | Why the Government Made the Edmund Fitzgerald Off-Limits
+  141,713 | x118.09 | railroads              | Rail Mechanics             | Why Railroads Don't Pick Up Their Old Spikes
+  132,000 | x15.78  | ships_maritime         | Old Sailor Thomas          | The Most Famous Mutiny In Naval History And The Voyage Nobody Should Have Survived
+  131,275 | x3.98   | railroads              | ForSomeReason              | Why Oxford and Cambridge Lost Their Direct Train
+  127,242 | x15.21  | ships_maritime         | Old Sailor Thomas          | How Copper Sheathing Doubled The Speed Of Every Royal Navy Warship
+  126,000 | x43.33  | ships_maritime         | Final Berth                | Why Can't the USS Kidd Go Home?
+  123,000 | x8.79   | railroads              | Wobbly Runner Exploring    | Walking Through the Chesterfield Canal Before the Water Goes In
+  123,000 | x11.18  | ships_maritime         | Black Frigate              | How They Actually Raised Sunken Warships in the Age of Sail
+  121,000 | x45.37  | great_lakes            | Connor Tenold              | Why This Ship Is The Most BEAUTIFUL Ever Built
+  118,424 | x98.69  | railroads              | Rail Mechanics             | Why Brand-New Cars Ride in Rusty-Looking Freight Cars
+  109,723 | x37.73  | ships_maritime         | Final Berth                | What Was Under USS Silversides After 72 Years?
+  105,000 | x3.18   | railroads              | ForSomeReason              | Why These Welsh Trains Have a Tiny Extra Carriage
+  103,000 | x57.16  | railroads              | American Ironworks         | Why Railroads Leave Old Spikes Scattered Beside the Tracks
+  102,901 | x3.12   | railroads              | ForSomeReason              | Why London Wants to Rebuild 500 Metres of Railway
+  100,960 | x201.52 | great_lakes            | Culture Quest with Ian Gra | The Edmund Fitzgerald & The Inland Seas – Full PBS Documentary
+   99,000 | x7.07   | railroads              | Wobbly Runner Exploring    | Built in 2007. Trains Stopped in 2019. What Happened?
+   97,739 | x3.0    | railroads              | Infrastructure explained   | Every European Train Signal Explained in 21 Minutes
+   94,000 | x12.89  | great_lakes            | HiddenHistoryForSleep      | The 'Three Sisters': The Phenomenon That Sinks Giant Ships
+   94,000 | x11.23  | ships_maritime         | Old Sailor Thomas          | How England Built Its Greatest Warship Without Electricity Or Engines
+   87,350 | x59.58  | ships_maritime         | Ship Life                  | How Lighthouse Keepers Stayed Warm Before Modern Heating
+   85,181 | x37.86  | great_lakes            | The Keeper's Logbook       | The Edmund Fitzgerald: From the First Rivet to the Bell

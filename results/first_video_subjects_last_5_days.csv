@@ -1,0 +1,13 @@
+subject,videos,median_views,over_10k,pct_over_10k,over_100k,pct_over_100k,over_10k_on_channels_under_10k_subs,small_sample
+"destroyers, PT boats, small warships",20,85,6,30.0,3,15.0,4,yes
+"nuclear weapons, missiles, silos",50,20,8,16.0,6,12.0,1,
+special forces (SAS and similar),19,1317,5,26.3,2,10.5,4,yes
+battleships,26,75,5,19.2,2,7.7,1,yes
+nuclear submarines,18,76,2,11.1,1,5.6,2,yes
+Australia / Britain / Canada named,111,184,16,14.4,4,3.6,13,
+tanks,132,101,13,9.8,3,2.3,6,
+"submarines, any",107,78,13,12.1,2,1.9,4,
+German soldiers / what Germans thought,94,156,12,12.8,1,1.1,10,
+Vietnam,105,66,5,4.8,1,1.0,2,
+aircraft carriers,19,83,3,15.8,0,0.0,2,yes
+bombers and bomber crews,114,87,7,6.1,0,0.0,4,

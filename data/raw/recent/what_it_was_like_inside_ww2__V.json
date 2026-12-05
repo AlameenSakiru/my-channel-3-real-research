@@ -1,0 +1,36 @@
+{
+"query": "what it was like inside ww2",
+"page": "V",
+"url": "https://www.youtube.com/results?search_query=what+it+was+like+inside+ww2&sp=CAMSBggDEAEYAg%253D%253D&hl=en&gl=US",
+"fetched": "2026-12-05T19:24:44Z",
+"results": [
+{
+"pos": 1,
+"video_id": "dFGk8jI1ogQ",
+"title": "What It Was Like to Freeze at 30,000 Feet in a B-17 Bomber",
+"channel_name": "Mr. Quibblon",
+"channel_id": "UCiwyjGrBi1hcTc7GhPxTCIQ",
+"channel_handle": "/@Mr.Quibblon",
+"views": 106,
+"age_text": "2d ago",
+"age_days_min": 2,
+"age_days_max": 2,
+"length_s": 1725,
+"verified": false
+},
+{
+"pos": 2,
+"video_id": "CE3wBWvRF-I",
+"title": "What It Was Like Inside the 36-Foot Higgins Boat \u2014 Facing 1,200 Rounds a Minute?",
+"channel_name": "Clyde Stories",
+"channel_id": "UCmTOjy04ITM9MtFcBOvpjaA",
+"channel_handle": "/@ClydeStoriesOne",
+"views": 1,
+"age_text": "1d ago",
+"age_days_min": 1,
+"age_days_max": 1,
+"length_s": 1417,
+"verified": false
+}
+]
+}

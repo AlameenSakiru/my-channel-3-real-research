@@ -1,0 +1,6 @@
+channel_subscribers,videos,median_views,over_10k,over_50k,over_100k,over_500k,best
+under 10k,135,11435,71,24,12,0,410478
+10k to 100k,39,25953,33,14,8,0,313531
+100k to 1m,61,36848,55,25,14,2,696226
+over 1m,17,66696,16,10,5,3,786777
+unknown,1370,43,19,5,3,0,276599

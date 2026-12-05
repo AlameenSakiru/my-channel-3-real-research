@@ -1,0 +1,27 @@
+pattern,videos,median_views,pct_over_10k,pct_over_10k_without,pct_over_100k,pct_over_100k_without,over_100k,small_sample
+'laughed' / 'mocked' / 'ignored' / 'thought',26,502,26.9,11.7,7.7,2.5,2,yes
+starts with Why (question),23,117,26.1,11.8,17.4,2.4,4,yes
+question mark,175,79,17.1,11.3,6.3,2.1,11,
+two sentences or a dash twist,381,79,14.7,11.1,2.9,2.5,11,
+'the real reason' / 'truth' / 'really' / 'actually',112,88,14.3,11.8,4.5,2.5,5,
+ALL CAPS word (4+ letters),347,66,13.8,11.5,2.6,2.6,9,
+"ships, boats and submarines",276,86,12.7,11.8,3.3,2.5,9,
+German / Nazi / SS in title,299,144,12.4,11.9,2.0,2.7,6,
+starts with How,123,59,12.2,11.9,3.3,2.5,4,
+contains 'inside',119,100,11.8,12.0,1.7,2.7,2,
+'how N men lived / ate / slept / survived',34,89,11.8,12.0,5.9,2.5,2,yes
+'they' as first word,17,112,11.8,12.0,0.0,2.6,0,yes
+aircraft and aircrew,189,127,11.6,12.0,1.1,2.8,2,
+'life inside / life aboard / real life',26,146,11.5,12.0,7.7,2.5,2,yes
+"nuclear, missiles, Cold War",152,22,10.5,12.1,4.6,2.4,7,
+tanks,132,101,9.8,12.1,2.3,2.6,3,
+starts with What,138,97,9.4,12.2,2.2,2.6,3,
+'documentary' in title,101,42,8.9,12.2,3.0,2.6,3,
+'ranked' / 'every ... ranked',34,113,8.8,12.0,2.9,2.6,1,yes
+a number of men or a crew size,58,81,8.6,12.1,3.4,2.6,2,
+starts with Why (statement),108,103,8.3,12.2,3.7,2.5,4,
+starts with 'Every',37,26,8.1,12.1,2.7,2.6,1,yes
+"named machine (tank, ship or aircraft model)",258,103,8.1,12.7,1.6,2.8,4,
+"'until' / 'then' twist (X did Y, until Z)",52,22,7.7,12.1,3.8,2.5,2,
+Vietnam,105,66,4.8,12.5,1.0,2.7,1,
+'24 hours' / 'a day' / 'one night',79,36,3.8,12.4,0.0,2.7,0,

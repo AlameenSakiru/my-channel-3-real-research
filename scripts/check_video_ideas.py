@@ -89,9 +89,27 @@ IDEAS_LIFE = [  # second round: "life inside the machine" subjects (the topic ty
     ("Cold War missile cruiser / aircraft carrier 1960s", "life aboard a 1960s navy aircraft carrier vietnam yankee station", r"carrier|yankee station"),
     ("Soviet submarine crew", "life aboard a soviet submarine crew cold war", r"soviet|submarine|k-19|k-\d+"),
 ]
+IDEAS_FIRST = [  # third round, for the first video. NOT RUN: YouTube showed a bot check on 5 Dec 2026 before this could start, so collection stopped.
+    ("Minuteman launch crews, still on 24-hour alert", "minuteman missile launch crew 24 hour alert underground", r"minuteman|missileer|launch (control|crew|officer)|silo|nuclear missile"),
+    ("Submarine crews sharing bunks (hot racking)", "why submarine crews share beds hot racking", r"submarine|hot.?rack|bunk"),
+    ("Missile submarines with two crews (Blue and Gold)", "why ballistic missile submarines have two crews blue gold", r"submarine|blue (and|&) gold|two crews|boomer"),
+    ("USS Constitution, still crewed by the Navy", "uss constitution still commissioned navy crew why", r"constitution|old ironsides"),
+    ("USCGC Eagle, the German-built Coast Guard ship", "uscgc eagle coast guard german ship horst wessel", r"eagle|horst wessel|coast guard"),
+    ("Iowa-class 16-inch turret and its crew", "iowa class battleship 16 inch gun turret crew inside", r"turret|16.inch|battleship|iowa"),
+    ("Wooden Navy minesweepers (Avenger class)", "why us navy minesweepers are made of wood avenger class", r"minesweeper|mine countermeasure|avenger|wooden"),
+    ("B-52 crews today", "why b-52 still flying crew inside", r"b-52|stratofortress"),
+    ("E-4B / Looking Glass airborne command post crews", "e-4b nightwatch doomsday plane crew alert", r"e-4b|nightwatch|doomsday|looking glass|e-6"),
+    ("USS Pueblo, still commissioned", "uss pueblo still commissioned north korea", r"pueblo"),
+    ("Icebreaker Polar Star, still the only heavy one", "polar star icebreaker 50 years old only heavy icebreaker", r"polar star|icebreaker"),
+    ("USS Blue Ridge, oldest deployed Navy ship", "uss blue ridge oldest ship navy still in service", r"blue ridge|oldest"),
+    ("How a carrier feeds 5,000 crew", "how aircraft carrier feeds 5000 crew", r"carrier"),
+    ("Why battleships needed 2,700 crew", "why battleship needed 2700 crew", r"battleship"),
+]
 OUTNAME = "extra_video_idea_demand_check.csv"
 if len(sys.argv) > 1 and sys.argv[1] == "life":
     IDEAS = IDEAS_LIFE; OUTNAME = "extra_video_idea_demand_check_life_inside.csv"
+if len(sys.argv) > 1 and sys.argv[1] == "first":
+    IDEAS = IDEAS_FIRST; OUTNAME = "first_video_candidate_demand_check.csv"
 PAGES = {"A": "", "B": "&sp=EgYIBBABGAI%253D"}
 slug = lambda s: re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
 out = []

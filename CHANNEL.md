@@ -57,31 +57,34 @@ Why it is written this way:
 
 | Playlist | First videos in it |
 |---|---|
+| Ships, boats and submarines | Battleship turret, submarine bunks, aircraft carrier, PT boat |
+| Cold War: missiles and radar | Minuteman, Titan II, Texas Tower |
 | Tank crews | Churchill |
-| Ships, boats and submarines | River patrol boat, aircraft carrier, PT boat |
-| Bomber and aircraft crews | B-52 airborne alert, B-24 |
-| Cold War: missiles, bombers and radar | Minuteman, Titan II, Texas Tower, B-52 |
-| Vietnam | River patrol boat |
+| Bomber and aircraft crews | B-24 |
 
 ## 6. The first 14 days
 
-The plan is 3 videos on day 1, then one every 2 days: 6 by day 7 and 9 by day 13. Each is 20 to 30 minutes. Day 1 uses the three subjects whose recent uploads got the most views in the demand check.
+The plan is 3 videos on day 1, then one every 2 days: 6 by day 7 and 9 by day 13. Each is 20 to 30 minutes.
 
-That ranking rests on only 2 to 5 videos per subject, so treat it as a tie-breaker, not a forecast.
+**Changed on 5 December 2026** after the first-video research in [FIRST_VIDEO.md](FIRST_VIDEO.md):
 
-| Day | Title | Subject | Recent long uploads on it (median views) | Existing videos over 100k |
-|---|---|---|---|---|
-| 1 | Twelve Months Inside a River Patrol Boat in the Mekong Delta | US Navy PBR crews, Vietnam | 2 (11,637) | 7 |
-| 1 | 24 Hours Inside a B-52 on Nuclear Airborne Alert | Strategic Air Command airborne alert, 1960s | 4 (4,902) | 6 |
-| 1 | Life Below the Flight Deck of an Essex-Class Aircraft Carrier | WW2 carrier crew | 5 (2,445) | 6 |
-| 3 | Why Two Officers Spent 24 Hours Locked in a Minuteman Launch Capsule | Minuteman launch control crews | 4 (1,281) | 7 |
-| 5 | Five Men Inside a Churchill Tank in Normandy | British tank crew, 1944 | 2 (390) | 8 |
-| 7 | Life Aboard a PT Boat on a Night Patrol in the Solomon Islands | US Navy PT boat crews | 4 (58) | 7 |
-| 9 | Four Men Inside a Titan II Silo on a 24-Hour Alert | Titan II launch crews | 2 (243) | 8 |
-| 11 | One Mission Inside a B-24 Liberator | B-24 bomber crew | 2 (161) | 4 |
-| 13 | Why the Air Force Put Radar Crews on Platforms in the North Atlantic | The Texas Towers | 3 (36) | 4 |
+- **Title form:** "Why…?" questions built on one odd, sourced number did best this week (4 of 23 passed 100,000 views, against 2.6% of all videos; small sample). "24 hours inside" and "life inside" titles were flooded (0 of 79 "24 hours" titles passed 100,000).
+- **Day 1:** all three earlier day-1 subjects were uploaded by other channels this week, so day 1 now uses the battleship turret and the two runner-up subjects.
+- **Dropped:** the river patrol boat (Vietnam was the weakest subject this week: 5 of 105 videos passed 10,000) and the B-52 airborne alert (one channel already has a 515,023-view video on it, and five others on the subject have under 5,000).
 
-*Files: results/extra_video_idea_demand_check_life_inside.csv and results/extra_video_idea_demand_check.csv. The "existing videos over 100k" column counts on-topic videos on the default search page, mostly old and often from large channels.*
+| Day | Title | Subject | Fact to confirm before publishing |
+|---|---|---|---|
+| 1 | Why Did One Battleship Turret Need 77 Men to Fire 3 Guns? | Iowa-class 16-inch turret crew | Navy handbook OP 769: minimum crew 1 officer and 76 men |
+| 1 | Why Do Sailors on America's Nuclear Submarines Still Share Beds? | Shared bunks on attack submarines | Needs a second, recent source; otherwise change "still" to "did" |
+| 1 | Why Does the Air Force Still Lock Two Officers Underground With 10 Nuclear Missiles? | Minuteman III launch crews | Air Force Minuteman III fact sheet |
+| 3 | Draft: Why Did a Titan II Need Four Crew When a Minuteman Needed Two? | Titan II launch crews | Crew sizes for both systems |
+| 5 | Draft: Why Did an Aircraft Carrier Need 3,000 Men to Fly 90 Planes? | Essex-class carrier crew | Complement and air group size for one named ship and year |
+| 7 | Title to be written in the same form | British tank crew, Churchill | |
+| 9 | Title to be written in the same form | US Navy PT boat crews | A PT boat video got 145,542 views this week, so find a different question |
+| 11 | Title to be written in the same form | B-24 bomber crew | |
+| 13 | Why Did the Air Force Put Radar Crews on Platforms in the North Atlantic? | The Texas Towers | |
+
+*The subjects for days 3 to 13 come from the earlier demand check (results/extra_video_idea_demand_check_life_inside.csv). I could not re-check them this week, because YouTube showed a bot check and I stopped. Titles marked "Draft" contain numbers I have not verified.*
 
 **Held back:** "Life in the Engine Room of a Fletcher-Class Destroyer". It passes the demand rule, but Lived Inside, the leading channel in this format, published a destroyer video in late November.
 
@@ -89,8 +92,9 @@ That ranking rests on only 2 to 5 videos per subject, so treat it as a tie-break
 
 | If this does well | Next subjects to use |
 |---|---|
-| River patrol boat or anything Vietnam | Life on a Vietnam firebase (3 recent uploads); M113 armoured carrier crew (0 recent) |
-| B-52, Minuteman, Titan II or Texas Tower | Nike missile battery crew (0 recent); DEW Line radar station crew (2 recent) |
+| Battleship turret | Another part of the same ship: the engine rooms, or the 5-inch gun mounts and their crew of 13 |
+| Submarine bunks | Why missile submarines have two complete crews (Blue and Gold) |
+| Minuteman, Titan II or Texas Tower | Nike missile battery crew (0 recent); DEW Line radar station crew (2 recent) |
 | Aircraft carrier or PT boat | Fletcher-class destroyer; LST landing ship (4 recent) |
 | B-24 | B-29 Superfortress crew (4 recent) |
 | Churchill tank | Another tank only if it is not Sherman, Tiger or Panther (10 to 14 recent uploads each) |
@@ -159,7 +163,7 @@ Narration: synthetic voice. Researched and written by Full Crew.
 - [ ] No atrocity, execution or body-count framing in the title, thumbnail or script.
 - [ ] No graphic footage of dead or injured people.
 - [ ] AI pictures are illustrations, not fake photographs, and the disclosure box is ticked when needed.
-- [ ] The title follows the title rules in REPORT.md: names the real thing, one sentence, no question mark.
+- [ ] The title names the real thing and is one sentence. A "Why…?" question is fine: it was the best form in the week of 5 December 2026 (see FIRST_VIDEO.md), which outweighs the older no-question-mark rule in REPORT.md.
 - [ ] The title and structure differ from the previous video.
 - [ ] Chapters, sources and picture credits are in the description.
 

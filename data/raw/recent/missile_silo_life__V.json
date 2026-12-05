@@ -1,0 +1,36 @@
+{
+"query": "missile silo life",
+"page": "V",
+"url": "https://www.youtube.com/results?search_query=missile+silo+life&sp=CAMSBggDEAEYAg%253D%253D&hl=en&gl=US",
+"fetched": "2026-12-05T19:02:23Z",
+"results": [
+{
+"pos": 1,
+"video_id": "49rvG_-_Mx8",
+"title": "Inside a Titan II Silo: How Crews Ate, Slept and Held the Keys to the End of the World (4K)",
+"channel_name": "Lunch Pail History",
+"channel_id": "UCSSMx02G1QgdTPloWJLxYfA",
+"channel_handle": "/@LunchPailHistory",
+"views": 34,
+"age_text": "3d ago",
+"age_days_min": 3,
+"age_days_max": 3,
+"length_s": 1375,
+"verified": false
+},
+{
+"pos": 2,
+"video_id": "whCi6ieS9K8",
+"title": "Your Life at Every Level of Buying an Abandoned Nuclear Missile Silo",
+"channel_name": "Bargain Deed and 10 more",
+"channel_id": "",
+"channel_handle": "",
+"views": 11,
+"age_text": "3d ago",
+"age_days_min": 3,
+"age_days_max": 3,
+"length_s": 1479,
+"verified": false
+}
+]
+}

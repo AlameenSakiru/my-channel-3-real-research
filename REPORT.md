@@ -714,16 +714,9 @@ It is recommended because it is the only niche where a meaningful share of genui
 
 ### Channel names
 
-None of these matches any of the 5,925 channel names in the sample. I did not check YouTube handle availability or trademarks; do that before choosing.
+**Use "Full Crew", handle @FullCrewHistory.** Full setup is in [CHANNEL.md](CHANNEL.md).
 
-| Name | What it promises |
-|---|---|
-| **Still on Station** | Things that are still where they were left. My first choice: short, and it fits ships, aircraft and bases. |
-| **Left in Place** | Machines and sites that were never removed. |
-| **Stood Down** | What happened after the unit, ship or base was retired. |
-| **Mothballed** | Stored fleets, parked aircraft, sealed bunkers. |
-| **Cold Iron Files** | Navy slang for a ship with its plant shut down; suits a ships and machines focus. |
-| **Blast Door** | Bunkers and missile sites; narrower. |
+The first names suggested in this report (Still on Station, Left in Place, Stood Down, Mothballed, Cold Iron Files, Blast Door) matched nothing in the sample. A later check on YouTube itself found that "Still on Station" is now a channel and that several other candidates' handles are taken. "Full Crew" also fits the "life inside the machine" topic type better than the site-focused names did. On 5 December 2026 @FullCrewHistory had no page (probably free) and no channel was called "Full Crew"; only YouTube's handle picker can confirm availability (results/extra_channel_name_check.csv). Trademarks were not checked.
 
 The fast-growing new channels have two- or three-word names that state one idea (Lived Inside, Final Berth, Shaft Alley, Then Nobody Did, The Entire War). That is an observation, not something I tested.
 

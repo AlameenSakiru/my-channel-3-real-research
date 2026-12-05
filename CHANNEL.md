@@ -49,7 +49,7 @@ Why it is written this way:
 ## 4. Look of the channel (not measured)
 
 - **Banner:** a real archive photograph of a crew beside its machine, darkened, with the text "Life inside the machines of war". Smaller text: "New video every 2 days".
-- **Profile picture:** a simple stencil-style "FC" mark, or a hatch or porthole outline, in olive drab and off-white.
+- **Profile picture:** a stencil-style "FC" mark in olive drab and off-white. Ready-made files and AI prompts are in [BRANDING.md](BRANDING.md).
 - **Never use official unit insignia, service emblems or branch logos.** They are not covered by the public-domain rule for government photographs, and the US services restrict their use.
 - **Channel keywords:** military history, WW2, Vietnam War, Cold War, tank crew, submarine, bomber crew, navy history, life inside, documentary
 
